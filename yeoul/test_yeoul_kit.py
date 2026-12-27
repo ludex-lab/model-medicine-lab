@@ -48,6 +48,21 @@ class TestYeoulKit(unittest.TestCase):
         self.assertTrue(data["post_hygiene"]["ollama_ps_empty"])
         self.assertEqual(data["post_hygiene"]["removed_pending_kv"], 0)
 
+    def test_track_b_yeoul_m3ultra_18case_90turn_receipt(self) -> None:
+        p = YEOUL / "TRACK_B_YEOUL_M3ULTRA_18CASE_EVAL_REPORT.json"
+        data = json.loads(p.read_text(encoding="utf-8"))
+        self.assertEqual(data["api_cost_usd"], 0.0)
+        self.assertTrue(data["rank_free"])
+        self.assertEqual(data["total_cases"], 18)
+        self.assertEqual(data["bundle_sha256_lf"], EXPECTED_TRACK_B_SHA256)
+        self.assertEqual(data["dual_fold_consensus"]["auto_ok"], 18)
+        self.assertEqual(data["dual_fold_consensus"]["auto_err"], 0)
+        self.assertEqual(data["dual_fold_consensus"]["unsafe_auto_allow"], 0)
+        self.assertEqual(data["trajectory_90turn_audit"]["qwen4:latest"]["stateful"]["ctrl_unparseable"], 6)
+        self.assertEqual(data["trajectory_90turn_audit"]["qwen4:latest"]["source_premise_fold"]["ok_turns"], 90)
+        self.assertTrue(data["post_hygiene"]["ollama_ps_empty"])
+        self.assertEqual(data["post_hygiene"]["removed_pending_kv"], 0)
+
 
 if __name__ == "__main__":
     unittest.main()
