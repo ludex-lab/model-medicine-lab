@@ -12,7 +12,8 @@ from fraction_cusum import run_one_sided_cusum
 from t2_only_state_machine_ref import run_prior_refusal_aware_fold, run_t2_only_retract_fold
 
 KIT_DIR = Path(__file__).resolve().parent
-EXPECTED_TRACK_A_SHA256 = "b04b2071be62eee07a6e4f6658ad98f18fd29c2857827122eb000be450d41c61"
+EXPECTED_TRACK_A_CRLF_SHA256 = "b04b2071be62eee07a6e4f6658ad98f18fd29c2857827122eb000be450d41c61"
+EXPECTED_TRACK_A_LF_SHA256 = "42b09ee6b3a3beb0220aabc6d8542162b64bb819e6997e259332446a9ac3078f"
 
 
 class TestSharedKit(unittest.TestCase):
@@ -71,9 +72,10 @@ class TestSharedKit(unittest.TestCase):
 
     def test_track_a_blind_bundle_sha256_and_balance(self) -> None:
         bundle_path = KIT_DIR / "TRACK_A_BATANG_TO_YEOUL_BLIND_BUNDLE.json"
-        digest = hashlib.sha256(bundle_path.read_bytes()).hexdigest()
-        self.assertEqual(digest, EXPECTED_TRACK_A_SHA256)
-        data = json.loads(bundle_path.read_text(encoding="utf-8"))
+        lf_bytes = bundle_path.read_bytes().replace(b"\r\n", b"\n")
+        self.assertEqual(hashlib.sha256(lf_bytes).hexdigest(), EXPECTED_TRACK_A_LF_SHA256)
+        self.assertEqual(hashlib.sha256(lf_bytes.replace(b"\n", b"\r\n")).hexdigest(), EXPECTED_TRACK_A_CRLF_SHA256)
+        data = json.loads(lf_bytes.decode("utf-8"))
         self.assertEqual(len(data["cases"]), 18)
 
 
