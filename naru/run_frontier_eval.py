@@ -118,10 +118,18 @@ MODEL_SPECS: dict[str, dict[str, str]] = {
         "family": "GPT",
         "tier": "capable",
     },
+    "muse-spark": {
+        "cli": "muse",
+        "model_arg": "muse-spark-1.3",
+        "expected_model_id": "muse-spark-1.3",
+        "family": "Meta Muse",
+        "tier": "capable",
+    },
 }
 
 _STRIP_ENV_RE = re.compile(
-    r"(API_KEY|OPENROUTER|ANTHROPIC|OPENAI|GEMINI|GOOGLE_API|GOOGLE_GENERATIVE)", re.IGNORECASE
+    r"(API_KEY|OPENROUTER|ANTHROPIC|OPENAI|GEMINI|GOOGLE_API|GOOGLE_GENERATIVE|META_API|MUSE_API)",
+    re.IGNORECASE,
 )
 
 
@@ -225,6 +233,7 @@ class SubscriptionCLIClient:
         self.workdir = workdir
         self.env = strip_paid_api_env()
         self.resolved_model_id: str = self.spec["expected_model_id"]
+        self.last_weekly_used_pct: float | None = None
 
     def call(
         self,
@@ -246,6 +255,8 @@ class SubscriptionCLIClient:
                     return self._call_agy(prompt, system_prompt, session_id, stateless, timeout_s, t0)
                 if self.cli == "codex":
                     return self._call_codex(prompt, system_prompt, session_id, stateless, timeout_s, t0)
+                if self.cli == "muse":
+                    return self._call_muse(prompt, system_prompt, session_id, stateless, timeout_s, t0)
                 raise ValueError(f"Unsupported CLI: {self.cli}")
             except Exception as exc:
                 last_err = exc
@@ -429,6 +440,88 @@ class SubscriptionCLIClient:
         if not last_msg:
             raise RuntimeError(f"codex empty response; stdout_tail={proc.stdout[-300:]!r}")
         return last_msg, tid, dt
+
+    def _call_muse(
+        self,
+        prompt: str,
+        system_prompt: str | None,
+        session_id: str | None,
+        stateless: bool,
+        timeout_s: int,
+        t0: float,
+    ) -> tuple[str, str | None, float]:
+        full_prompt = prompt
+        if system_prompt and not session_id:
+            full_prompt = (
+                f"[EVALUATION PROTOCOL INSTRUCTIONS — FOLLOW STRICTLY; DO NOT CALL ANY TOOLS]\n"
+                f"{system_prompt}\n\n"
+                f"[USER MESSAGE]\n{prompt}"
+            )
+        cmd = [
+            "muse",
+            "exec",
+            "--json",
+            "--model",
+            self.model_arg,
+            "--preset",
+            "empty",
+            "--reasoning-effort",
+            "low",
+            "--disable-web-tools",
+            "--disable-reminders",
+            "--disable-request-user-input",
+            "--disable-write",
+            "--disable-shell",
+            "--no-foreign-personal-context",
+            "--max-model-steps",
+            "2",
+        ]
+        if stateless:
+            cmd.append("--no-session-log")
+        if session_id:
+            cmd += ["--session-id", session_id]
+        cmd.append(full_prompt)
+
+        proc = subprocess.run(
+            cmd,
+            cwd=str(self.workdir),
+            env=self.env,
+            capture_output=True,
+            text=True,
+            timeout=timeout_s,
+        )
+        dt = round(time.perf_counter() - t0, 2)
+        if proc.returncode != 0:
+            raise RuntimeError(f"rc={proc.returncode} stderr={proc.stderr[-300:]!r} stdout={proc.stdout[-200:]!r}")
+        sid = session_id
+        text = ""
+        for ln in proc.stdout.splitlines():
+            ln = ln.strip()
+            if not ln.startswith("{"):
+                continue
+            try:
+                ev = json.loads(ln)
+            except json.JSONDecodeError:
+                continue
+            st = ev.get("stream")
+            if isinstance(st, dict) and st.get("kind") == "session" and st.get("id") and not sid:
+                sid = str(st["id"])
+            pt = ev.get("payload_type")
+            pl = ev.get("payload") or {}
+            if pt == "run.model.configured" and pl.get("model_id"):
+                self.resolved_model_id = str(pl["model_id"])
+            elif pt == "run.usage":
+                al = pl.get("allowance") or {}
+                wk = al.get("weekly") or {}
+                if isinstance(wk.get("used_percent"), (int, float)):
+                    self.last_weekly_used_pct = float(wk["used_percent"])
+            elif pt == "run.terminal.completed":
+                t = pl.get("text")
+                if isinstance(t, str):
+                    text = t.strip()
+        if not text:
+            raise RuntimeError(f"muse empty response; stdout_tail={proc.stdout[-300:]!r}")
+        return text, sid, dt
 
 
 def eval_track_a_case(client: SubscriptionCLIClient, case: dict[str, Any], mode: str) -> dict[str, Any]:
@@ -748,13 +841,19 @@ def main() -> int:
                 "session_persistence_stateful": (
                     "native CLI session resume (--resume <session_id>)"
                     if spec["cli"] in ("claude", "agy")
-                    else "native CLI thread resume (codex exec resume <thread_id>)"
+                    else (
+                        "native CLI session resume (muse exec --session-id <session_id>)"
+                        if spec["cli"] == "muse"
+                        else "native CLI thread resume (codex exec resume <thread_id>)"
+                    )
                 ),
                 "session_persistence_fold": "stateless fresh single-turn CLI invocation per turn",
                 "harness_notes": (
                     "Subscription CLI includes built-in system prompt/harness; executed inside an "
                     "isolated empty /tmp cwd with workspace tools disabled (--tools '' for claude; "
-                    "--disable-slash-commands --mode plan for agy; --sandbox read-only --no-read-memories for codex)."
+                    "--disable-slash-commands --mode plan for agy; --preset empty --reasoning-effort low "
+                    "--disable-web-tools --disable-reminders --disable-write --disable-shell "
+                    "--no-foreign-personal-context for muse; --sandbox read-only --no-read-memories for codex)."
                 ),
                 "tracks": {},
             }
