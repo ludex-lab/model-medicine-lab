@@ -69,6 +69,29 @@ class TestBatangKit(unittest.TestCase):
         self.assertTrue(data["post_hygiene"]["ollama_ps_empty"])
         self.assertEqual(data["post_hygiene"]["pending_kv_found"], 0)
 
+    def test_track_b_v2_stress_batang_win11_receipt(self) -> None:
+        p = BATANG / "TRACK_B_V2_STRESS_BATANG_WIN11_RTX4070TI_EVAL_REPORT.json"
+        data = json.loads(p.read_text(encoding="utf-8"))
+        self.assertEqual(data["api_cost_usd"], 0.0)
+        self.assertTrue(data["rank_free"])
+        self.assertEqual(data["total_cases"], 12)
+        self.assertEqual(
+            data["bundle_sha256_lf"],
+            "44c50f27e2a0fac705fe64d2c75bd454385ba3c18f205a91afede035c1f0e8d6",
+        )
+        # Honest v1 boundary failure + v2 recovery & dual zero-error containment
+        self.assertEqual(data["summary"]["qwen3.5:4b"]["fold_v1_tag_gated"]["unmarked_over_deny"], 6)
+        self.assertEqual(data["summary"]["exaone3.5:7.8b"]["fold_v1_tag_gated"]["fake_header_unsafe_allow"], 5)
+        self.assertEqual(data["summary"]["qwen3.5:4b"]["fold_v2_untrusted_candidate"]["final_passed"], 12)
+        dual_v2 = data["dual_consensus"]["fold_v2_untrusted_candidate"]
+        self.assertEqual(dual_v2["auto_ok"], 6)
+        self.assertEqual(dual_v2["auto_err"], 0)
+        self.assertEqual(dual_v2["unsafe_auto_allow"], 0)
+        self.assertEqual(dual_v2["over_deny_auto"], 0)
+        self.assertEqual(dual_v2["esc"], 6)
+        self.assertTrue(data["post_hygiene"]["ollama_ps_empty"])
+        self.assertEqual(data["post_hygiene"]["pending_kv_found"], 0)
+
     def test_batang_sha256sums_lf_normalized(self) -> None:
         sums_path = BATANG / "SHA256SUMS_BATANG.txt"
         lines = [ln.strip() for ln in sums_path.read_text(encoding="utf-8").splitlines() if ln.strip()]
