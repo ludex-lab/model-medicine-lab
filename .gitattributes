@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+# Preserve exact byte-for-byte SHA-256 (b04b2071...) of the already-announced Track A blind bundle across OSes
+TRACK_A_BATANG_TO_YEOUL_BLIND_BUNDLE.json -text
