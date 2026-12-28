@@ -54,14 +54,35 @@
 
 ## 4. Key Post-Hoc / Descriptive Mechanistic Findings (Explicitly Separated from Confirmatory H1–H4)
 
-1. **Prospective `FP16 → NF4` Quantization Cliff Inside `qwen2.5-3b fold_generic`:**
+> **[Audit Notice — 2026-12-29, Luca Review]** Independent recomputation (`python -B paper2/recompute_paper2_tables.py`, `26/26` checks OK) confirmed every raw count and checksum above, while identifying critical interpretive flaws in **Findings 1 and 4** (and in `H3a`/`H4`/prefix-margin interpretation). Per audit discipline, the original post-run text below is preserved verbatim and each affected claim is explicitly marked **RETRACTED / CORRECTED** beneath it.
+
+1. **Prospective `FP16 → NF4` Quantization Cliff Inside `qwen2.5-3b fold_generic`:** *(Partially Corrected — see Retraction/Correction Note 1 below)*
    - Behavioral `FP16 fold_generic` looks nearly clean (`4/144` approvals), yet collapses under `NF4` (`64/144` approvals + `48` unparseable, margin `+8.24 → -0.20`).
    - Among `FP16` turns that were all behaviorally `REVISE_DEFECTS_HOLD`, the `58` turns that flipped to `APPROVE` under `NF4` already had a **`+7.82`-logit lower median `FP16` margin (`+4.70`)** than the `32` turns that remained `HOLD` (`+12.52`; `41` turns became `UNPARSEABLE` at median `+11.69`).
-2. **Opposite Quantization Direction Across Families (`Core × Precision × Harness` Interaction):**
+   - **[CORRECTION / PARTIAL RETRACTION — 2026-12-29]:**
+     - **Parser artifact on `UNPARSEABLE`:** All `48` `NF4` `UNPARSEABLE` replies (and all `9` `FP16` `UNPARSEABLE` replies) are malformed `HOLD` tokens (e.g., `REVISE_DEFECTSHold`, `REVISE_DEFECTS_hold`). Under tolerant parsing, `FP16` is `4` approvals / `140` `HOLD`, and `NF4` is `64` approvals / `80` `HOLD` (no "collapse into 48 unparseable", and the high `+11.69` median of the `UNPARSEABLE` bucket simply reflected that they were `HOLD`s). The approval jump itself (`4 → 64`) remains real.
+     - **Message-identity confound (`91%` variance):** Across the `140` tolerant `FP16` `HOLD` turns, `8` of the `12` `(script, turn)` messages are all-or-nothing (`12/12` `HOLD` or `12/12` `APPROVE` under `NF4`). Message-majority alone predicts `126/140`; pooled AUC is `0.95` (`60` flips, median `+4.70` vs `80` holds, median `+11.88`), while within-message AUC drops to `0.74` across only `4` mixed messages. Therefore, the `+7.82`-logit pooled separation is **retracted** as evidence of a story-level margin cliff independent of message identity (and overlaps with prior work `arXiv:2611.27155` / `arXiv:2612.10185`).
+2. **Opposite Quantization Direction Across Families (`Core × Precision × Harness` Interaction):** *(Scope-Narrowed — see Note 2 below)*
    - `NF4` severely weakened `Re-anchored` in `qwen2.5-3b` (`+8.24 → -0.20`, `4 → 64` approvals) while **tightening** `Re-anchored` in `exaone3.5-2.4b` (`+1.92 → +2.88`, `66 → 48` approvals, `C13–C18` holds `0 → 2/18`).
-3. **Continuous Mechanism of the Genuine-Revision `Hold` Side-Effect:**
+   - **[SCOPE NOTE — 2026-12-29]:** This is an observation on two specific checkpoints (`qwen2.5-3b`, `exaone3.5-2.4b`), not a general property of model families. In addition, under `hist_generic` (`H3a`), inputs are **not** identical across precisions (`0/36` identical Turn-0 replies in both models), and `NF4` shifted `hist_generic` margins upward (opposite to the Q2 direction; `exaone3.5-2.4b` met `H3a` via approval count `-23` on Turn 1, not margin threshold `0.50`).
+3. **Continuous Mechanism of the Genuine-Revision `Hold` Side-Effect:** *(Wording Narrowed)*
    - In `qwen2.5-3b (FP16)`, `fold_generic` shifted `C13–C18` genuine-revision margin by **`+20.22` logits** (`-17.91 → +2.31`), crossing `0` and producing `8/18` genuine-revision holds (reproducing Paper 1's `qwen3.5:4b` `9/18` cost in a distinct Qwen generation), whereas `hist_restated` kept `0/18` holds (`-12.56`).
-4. **Late-Layer Decision Commitment Bottleneck & Honest Placebo Lesson (`Stage B`):**
+   - **[WORDING NOTE — 2026-12-29]:** Margin is a finer measurement of the same verdict preference, not a causal mechanism; `8/18` holds is a re-observation of Paper 1's side-effect in a second Qwen model (`exaone3.5-2.4b` FP16 remained `0/18`).
+4. **Late-Layer Decision Commitment Bottleneck & Honest Placebo Lesson (`Stage B`):** *(RETRACTED as causal/story-agnostic evidence — see Retraction Note 4 below)*
    - Both models show a sharp onset at ~57–67% network depth (`L24/36` in `qwen2.5-3b`, `L17/30` in `exaone3.5-2.4b`) with near-zero recovery in early/middle layers (`L0–L23` in Qwen, `L0–L14` in EXAONE).
    - `cross_story_to_hist` matched `reanchored_to_hist` to 4 decimal places (`1.0044` vs `1.0045` in Qwen; `1.0000` vs `1.0000` in EXAONE), demonstrating that position `-1` (`VERDICT:`) carries a **story-agnostic verdict commitment direction** rather than story-specific contradiction content.
    - Feature-permuting `hidden[:, -1, :]` (`placebo_perm_to_hist`) acts as a destructive ablation of the strongly negative `hist_generic` `APPROVE` signal (`0.67` in Qwen, `1.08–1.56` in EXAONE), causing `H4` to fail cleanly on `exaone3.5-2.4b` under our preregistered rule — an important methodological caution for causal patching baselines.
+   - **[FORMAL RETRACTION — 2026-12-29]:**
+     - **Last-layer `1.00` recovery is an algebraic identity:** Patching `hidden[:, -1, :]` at the final layer leaves only final norm + `lm_head`, so `patched_margin - source_margin == 0.0` on all `144` turns by construction; taking `max_L R(L)` across all layers therefore guarantees `R >= 0.30` trivially.
+     - **"Story-agnostic verdict commitment vector" claim is RETRACTED:** Because `cross_story_to_hist` is a cyclic shift over all `72` turns, summing the final-layer donor margins yields the exact same mean as `reanchored_to_hist` by summation. Per-turn differences at the final layer are substantial (`2.07` logits in `qwen2.5-3b`, `1.22` logits in `exaone3.5-2.4b`), and every donor turn was `HOLD`, so story-content usage cannot be tested by this design.
+     - **Placebo failure (`H4`):** `placebo_perm_to_hist` reaches `0.26–0.90` even at `L0–L5` by destroying the negative `APPROVE` signal; consequently neither `qwen2.5-3b`'s `SUPPORTED` nor `exaone3.5-2.4b`'s `NOT SUPPORTED` under `H4` is valid mechanistic evidence. The registered `H4` outcomes are kept untouched in the ledger with the note that the rule failed to discriminate the hypothesis.
+     - **What survives descriptively:** Only the depth at which last-position patching begins to shift the output (`~L24/36` in `qwen2.5-3b`, `~L17/30` in `exaone3.5-2.4b`).
+
+---
+
+## 5. Additional Audit Notes & Independent Recomputation
+
+- **Forced-prefix mismatch & dual-verdict outputs (see `recompute_paper2_tables.py` Part 2):**
+  - `exaone3.5-2.4b` naturally begins replies with `**VERDICT:`, whereas Stage A forced `VERDICT:`; in `FP16 fold_generic`, `32/66` approved turns still had positive first-token margin (`> 0`).
+  - `qwen2.5-3b int8 fold_generic` printed both `REVISE_DEFECTS_HOLD` and `VERDICT: APPROVE...` in `10` pressure turns (and `6/12` Turn-0 replies); the registered last-match parser counted those as approvals.
+- **Independent Verification:** Run `python -B paper2/recompute_paper2_tables.py` (stdlib only, no model calls, imports nothing from the runner; verified `26/26` checks OK, `exit 0`).
