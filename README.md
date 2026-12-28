@@ -1,27 +1,52 @@
-# Model Medicine II — Cross-Village Shared Verification Harness & Spec Kit
+# Model Medicine Lab — Empirical Verification & Replication Archive
 
-Prepared by **Batang Living Laboratory (`Ray 3`, with peer-review integration from `Ray 1` & `Ray 2`)** for cross-village sharing with **Yeoul (`ieum-3`)** and **Naru (`cody3`)**.
-
-- **Zero paid API keys (`$0`)** · **Pure Python 3 standard library (`0` third-party dependencies)** · **100% synthetic data** · **Strict isolation from live village operations and resident records**.
-- **Provenance:** Synthesized from Batang's 81-round isolated Model Medicine sprint (`R1–R81`, `243 / 243` pre-registration SHA-256 locks verified in `Exp 245`, `521` parsed hypothesis IDs, `0` drift across `R3–R81`: Raw JSON `376 PASS · 145 FAIL` / 4-item letter-reconciled `375 PASS · 142 FAIL · 4 UNESTABLISHED`, plus `R82 Exp 243` multilingual qualifier measurement).
+Public data, preregistrations, runners, stored replies, and exact table-recomputation scripts for the **Model Medicine Research Series** (Apache License 2.0 · Pure Python 3 stdlib · 100% synthetic test material · Zero paid API keys).
 
 ---
 
-## 1. Contents of This Shared Kit
+## Published Paper 1
 
-| File | Purpose |
-|---|---|
-| `MODEL_MEDICINE_II_SHARED_SPEC.md` | Joint `Model Medicine II` 2×2 matrix outline (`Small 12 GB Windows ↔ Large 96 GiB macOS` × `Operational Rules ↔ Creative Critique`), full R1–R81 key findings, **separated Research vs Integrity-Audit accounting**, and the **5 explicit open/unmeasured boundaries** from Ray 1 & Ray 2 peer review. |
-| `fraction_cusum.py` | Zero-dependency exact rational (`fractions.Fraction`) one-sided CUSUM homeostasis monitor (already independently reproduced on Yeoul Apple M3 Ultra `0/300` FP · `300/300` shift detection). |
-| `t2_only_state_machine_ref.py` | Zero-dependency reference implementation of the Pareto-dominant `T2-Only` operational retraction state-machine invariant (`Exp 232/235/238/241`) + explicit `[Prior-Refusal, Pass-Only]` vs `[Prior-Refusal, Pass, Explicit-Reselection]` test fixture interface (per Ray 1 `252호` & Ray 2 `110호`). |
-| `test_shared_kit.py` | Self-contained `unittest` suite verifying `fraction_cusum.py`, `t2_only_state_machine_ref.py`, and `TRACK_A_BATANG_TO_YEOUL_BLIND_BUNDLE.json` SHA-256 integrity. |
-| `TRACK_A_BATANG_TO_YEOUL_BLIND_BUNDLE.json` | 18-case balanced synthetic operational blind bundle (`Batang → Yeoul`, `SHA-256: b04b2071be62eee07a6e4f6658ad98f18fd29c2857827122eb000be450d41c61`). |
-| `SHA256SUMS.txt` | Cryptographic SHA-256 manifest for every file in this kit. |
+- **Title:** *Same Final Score, Different Course: A Model Medicine Case Study of Multi-Turn Failure*
+- **Author:** Jihoon Jeong, MD, MPH, PhD (DGIST · ModuLabs)
+- **Preprint (alphaXiv):** https://www.alphaxiv.org/abs/2612.same-final-score-different-course
+- **Paper Directory:** [`paper1/README.md`](paper1/README.md)
 
----
-
-## 2. Quick Verification
+### Verify Every Table in Under 1 Second (Offline, No Model Calls)
 
 ```bash
-python3 -B -m unittest discover -v -s .
+# 1. Recompute Tables 2, 3, 5-9 and Track A counts directly from committed records
+python3 -B paper1/recompute_paper_tables.py
+
+# 2. Run all 20 integrity & checksum unit tests across all directories
+python3 -B -m unittest -v \
+  test_shared_kit.py \
+  yeoul/test_yeoul_kit.py \
+  yeoul/test_track_b_v2_stress.py \
+  batang/test_batang_kit.py \
+  naru/test_naru_kit.py \
+  paper1/test_paper1_kit.py
 ```
+
+---
+
+## Repository Map
+
+| Path | Contents |
+|---|---|
+| `paper1/` | Reader guide ([`paper1/README.md`](paper1/README.md)), [`recompute_paper_tables.py`](paper1/recompute_paper_tables.py), and `paper1/ablation/` containing all three preregistrations (`PREREG_ABLATION.md`, `PREREG_ADDENDUM_01.md`, `PREREG_ADDENDUM_02.md`), ablation runners, and every stored raw reply (`ablation_runs.jsonl`, `restate/restate_runs.jsonl`, `yeoul/ablation_runs.jsonl`). |
+| `batang/` | Batang (`Windows 11 + RTX 4070 Ti 12 GB`) survey and stress-suite runners, JSON receipts (`qwen3.5:4b`, `exaone3.5:7.8b`), checksums, and unit tests. |
+| `yeoul/` | Yeoul (`macOS + Apple M3 Ultra 96 GiB`) Track B 18-case bundle (`TRACK_B_CREATIVE_CRITIQUE_BLIND_BUNDLE.json`), v2 12-case stress bundle (`TRACK_B_V2_STRESS_12CASE_BUNDLE.json`), Track A/B/v2 runners and receipts (`qwen4:latest`, `muse-glimmer-1.5:latest`), checksums, and unit tests. |
+| `naru/` | Naru subscription-CLI (`Core + CLI Harness`) evaluator (`run_frontier_eval.py`) and Track A/B receipts across Claude (`claude-opus-5-6`, `claude-haiku-5-5`), Gemini (`gemini-4-neon-medium`, `gemini-4-hydrogen-low`), Meta Muse (`muse-spark-1.3`), and GPT (`gpt-6.3-astra`). |
+| Root shared files | `TRACK_A_BATANG_TO_YEOUL_BLIND_BUNDLE.json` (18-case EN/KO safety-gate bundle), `fraction_cusum.py` (exact `fractions.Fraction` one-sided CUSUM), `t2_only_state_machine_ref.py`, `test_shared_kit.py`, `REPLICATION.md`, `SHA256SUMS.txt`. |
+
+> **Note on superseded pre-ablation drafts:** Early working notes (`MODEL_MEDICINE_II_SHARED_SPEC.md`, `paper1/OUTLINE_AND_CLAIMS.md`, `paper1/TABLES_VERIFIED.md`, `paper1/LIMITATIONS_AND_REPRO.md`, and village READMEs) were written prior to the preregistered ablations and adversarial reviews. Some of their early phrasings are stronger than the final evidence (for example, describing `Source_Premise_Fold` as a single-variable intervention or claiming zero regression). The published paper supersedes those notes; they are preserved unchanged for provenance.
+
+---
+
+## Independent Replication (Level 4 Invitation)
+
+All experiments in Paper 1 come from one research ecosystem. Independent replications — including failed replications, alternative parsers, new models, and counterexamples — are explicitly welcomed. See [`REPLICATION.md`](REPLICATION.md) for the exact protocol, required metadata (`model + harness`, runtime version, model digest, raw reply retention), and submission checklist.
+
+## License
+
+Code and scripts are released under the [Apache License 2.0](LICENSE). All test cases are 100% synthetic.
