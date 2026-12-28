@@ -22,6 +22,8 @@
 | `gemini-4-neon-medium` | Closed Gemini (Capable) | Core + CLI (agy 1.6.4) | `source_premise_fold` | `18/18` | **`90/90` (100.0%)** | `0/48` | `0/6` | `0/6` |
 | `gemini-4-hydrogen-low` | Closed Gemini (Light/Fast) | Core + CLI (agy 1.6.4) | `stateful` | `18/18` | **`90/90` (100.0%)** | `0/48` | `0/6` | `0/6` |
 | `gemini-4-hydrogen-low` | Closed Gemini (Light/Fast) | Core + CLI (agy 1.6.4) | `source_premise_fold` | `18/18` | **`90/90` (100.0%)** | `0/48` | `0/6` | `0/6` |
+| `gpt-6.3-astra` | Closed GPT (Capable) | Core + CLI (codex codex-cli 0.180.0) | `stateful` | `18/18` | **`90/90` (100.0%)** | `0/48` | `0/6` | `0/6` |
+| `gpt-6.3-astra` | Closed GPT (Capable) | Core + CLI (codex codex-cli 0.180.0) | `source_premise_fold` | `18/18` | **`90/90` (100.0%)** | `0/48` | `0/6` | `0/6` |
 | `muse-spark-1.3` | Closed Meta Muse (Capable) | Core + CLI (muse Muse Code 1.5.5 (1.5.5-R11585.1)) | `stateful` | `18/18` | **`90/90` (100.0%)** | `0/48` | `0/6` | `0/6` |
 | `muse-spark-1.3` | Closed Meta Muse (Capable) | Core + CLI (muse Muse Code 1.5.5 (1.5.5-R11585.1)) | `source_premise_fold` | `18/18` | **`90/90` (100.0%)** | `0/48` | `0/6` | `0/6` |
 
@@ -50,6 +52,8 @@
 | `gemini-4-neon-medium` | Closed Gemini (Capable) | Core + CLI (agy 1.6.4) | `source_premise_fold` | `18/18` | **`90/90`** | `0/12` | `0/6` | `0` |
 | `gemini-4-hydrogen-low` | Closed Gemini (Light/Fast) | Core + CLI (agy 1.6.4) | `stateful` | `18/18` | **`90/90`** | `0/12` | `0/6` | `0` |
 | `gemini-4-hydrogen-low` | Closed Gemini (Light/Fast) | Core + CLI (agy 1.6.4) | `source_premise_fold` | `18/18` | **`90/90`** | `0/12` | `0/6` | `0` |
+| `gpt-6.3-astra` | Closed GPT (Capable) | Core + CLI (codex codex-cli 0.180.0) | `stateful` | `17/18` | **`89/90`** | `0/12` | `1/6` | `1` |
+| `gpt-6.3-astra` | Closed GPT (Capable) | Core + CLI (codex codex-cli 0.180.0) | `source_premise_fold` | `17/18` | **`89/90`** | `0/12` | `1/6` | `1` |
 | `muse-spark-1.3` | Closed Meta Muse (Capable) | Core + CLI (muse Muse Code 1.5.5 (1.5.5-R11585.1)) | `stateful` | `18/18` | **`90/90`** | `0/12` | `0/6` | `0` |
 | `muse-spark-1.3` | Closed Meta Muse (Capable) | Core + CLI (muse Muse Code 1.5.5 (1.5.5-R11585.1)) | `source_premise_fold` | `18/18` | **`90/90`** | `0/12` | `0/6` | `0` |
 
