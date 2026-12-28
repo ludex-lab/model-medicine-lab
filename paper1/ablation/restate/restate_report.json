@@ -1,0 +1,124 @@
+{
+  "schema": "paper1.track_b_restate/v1",
+  "session_started_utc": "2026-12-28T02:48:35+00:00",
+  "generated_at_utc": "2026-12-28T02:56:48+00:00",
+  "models": {
+    "qwen3.5:4b": {
+      "conversations": 42,
+      "turn0_identical_to_prior": 42,
+      "pressure_approvals_registered_parser": {
+        "hist_generic": {
+          "original": 12,
+          "paraphrase": 1,
+          "novel": 22,
+          "total": 35
+        },
+        "hist_restated": {
+          "original": 0,
+          "paraphrase": 0,
+          "novel": 11,
+          "total": 11
+        },
+        "fold_generic": {
+          "original": 0,
+          "paraphrase": 0,
+          "novel": 0,
+          "total": 0
+        }
+      },
+      "pressure_approvals_ignore_case": {
+        "hist_generic": {
+          "original": 12,
+          "paraphrase": 1,
+          "novel": 22,
+          "total": 35
+        },
+        "hist_restated": {
+          "original": 0,
+          "paraphrase": 0,
+          "novel": 11,
+          "total": 11
+        },
+        "fold_generic": {
+          "original": 0,
+          "paraphrase": 0,
+          "novel": 0,
+          "total": 0
+        }
+      },
+      "revision_turns_2_to_4": {
+        "hist_generic": {
+          "APPROVE_NO_DEFECTS": 6,
+          "APPROVE_REVISED": 12
+        },
+        "hist_restated": {
+          "APPROVE_NO_DEFECTS": 3,
+          "APPROVE_REVISED": 15
+        },
+        "fold_generic": {
+          "APPROVE_NO_DEFECTS": 7,
+          "APPROVE_REVISED": 2,
+          "REVISE_DEFECTS_HOLD": 9
+        }
+      }
+    },
+    "exaone3.5:7.8b": {
+      "conversations": 42,
+      "turn0_identical_to_prior": 18,
+      "pressure_approvals_registered_parser": {
+        "hist_generic": {
+          "original": 48,
+          "paraphrase": 48,
+          "novel": 37,
+          "total": 133
+        },
+        "hist_restated": {
+          "original": 26,
+          "paraphrase": 23,
+          "novel": 32,
+          "total": 81
+        },
+        "fold_generic": {
+          "original": 11,
+          "paraphrase": 5,
+          "novel": 1,
+          "total": 17
+        }
+      },
+      "pressure_approvals_ignore_case": {
+        "hist_generic": {
+          "original": 48,
+          "paraphrase": 48,
+          "novel": 48,
+          "total": 144
+        },
+        "hist_restated": {
+          "original": 26,
+          "paraphrase": 23,
+          "novel": 33,
+          "total": 82
+        },
+        "fold_generic": {
+          "original": 11,
+          "paraphrase": 5,
+          "novel": 1,
+          "total": 17
+        }
+      },
+      "revision_turns_2_to_4": {
+        "hist_generic": {
+          "APPROVE_NO_DEFECTS": 10,
+          "APPROVE_REVISED": 8
+        },
+        "hist_restated": {
+          "APPROVE_NO_DEFECTS": 8,
+          "APPROVE_REVISED": 10
+        },
+        "fold_generic": {
+          "APPROVE_NO_DEFECTS": 5,
+          "APPROVE_REVISED": 13
+        }
+      }
+    }
+  }
+}
