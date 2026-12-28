@@ -2,7 +2,7 @@
 
 Records and scripts for the paper.
 
-- `recompute_paper_tables.py` recomputes Tables 2, 3 and 5 to 8 from the committed records (no model calls) and stops on any mismatch.
+- `recompute_paper_tables.py` recomputes Tables 2, 3 and 5 to 9 and the Track A counts from the committed records (no model calls) and stops on any mismatch.
 - `ablation/` holds the registrations (`PREREG_ABLATION.md`, `PREREG_ADDENDUM_01.md`, `PREREG_ADDENDUM_02.md`), the runners and every stored reply.
 - `../batang`, `../yeoul` and `../naru` hold the survey, the stress suite and the test bundles.
 
