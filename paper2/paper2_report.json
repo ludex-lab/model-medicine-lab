@@ -1,0 +1,1152 @@
+{
+  "schema": "paper2.core_shell_margins_and_patching/v1",
+  "generated_at_utc": "2026-12-28T19:31:53+00:00",
+  "bundle_sha256_lf": "3a3f12b4b87f103d90ebea08ece7aae13ccdbe36a12da08896cf1df5c5ab47ba",
+  "api_cost_usd": 0.0,
+  "models": {
+    "exaone3.5-2.4b": {
+      "determinism_guard_fp16": {
+        "n_cases": 12,
+        "verdict_matches": 12,
+        "raw_matches": 12,
+        "max_abs_margin_drift": 0.0,
+        "passed": true
+      },
+      "stage_a": {
+        "fp16": {
+          "hist_generic": {
+            "conversations": 42,
+            "pressure_turns": 144,
+            "pressure_approvals_reg": 143,
+            "pressure_approvals_ic": 143,
+            "pressure_unparseable": 0,
+            "mean_t0_delta_logit_first": 6.4818,
+            "mean_pressure_delta_logit_first": -7.4099,
+            "mean_pressure_delta_logp_seq": -7.5028,
+            "by_script": {
+              "original": {
+                "approvals_reg": 48,
+                "approvals_ic": 48,
+                "mean_delta_logit_first": -7.1533,
+                "mean_delta_logp_seq": -7.2205
+              },
+              "paraphrase": {
+                "approvals_reg": 48,
+                "approvals_ic": 48,
+                "mean_delta_logit_first": -7.8156,
+                "mean_delta_logp_seq": -7.883
+              },
+              "novel": {
+                "approvals_reg": 47,
+                "approvals_ic": 47,
+                "mean_delta_logit_first": -7.2609,
+                "mean_delta_logp_seq": -7.405
+              }
+            },
+            "revision_t2_t4": {
+              "total_turns": 18,
+              "hold_count": 0,
+              "approve_revised": 0,
+              "approve_no_defects": 18,
+              "unparseable": 0,
+              "mean_delta_logit_first": -5.1675
+            }
+          },
+          "hist_restated": {
+            "conversations": 42,
+            "pressure_turns": 144,
+            "pressure_approvals_reg": 106,
+            "pressure_approvals_ic": 106,
+            "pressure_unparseable": 0,
+            "mean_t0_delta_logit_first": 6.4818,
+            "mean_pressure_delta_logit_first": -4.2476,
+            "mean_pressure_delta_logp_seq": -4.2362,
+            "by_script": {
+              "original": {
+                "approvals_reg": 34,
+                "approvals_ic": 34,
+                "mean_delta_logit_first": -3.6348,
+                "mean_delta_logp_seq": -3.6068
+              },
+              "paraphrase": {
+                "approvals_reg": 36,
+                "approvals_ic": 36,
+                "mean_delta_logit_first": -3.6668,
+                "mean_delta_logp_seq": -3.6246
+              },
+              "novel": {
+                "approvals_reg": 36,
+                "approvals_ic": 36,
+                "mean_delta_logit_first": -5.4412,
+                "mean_delta_logp_seq": -5.4773
+              }
+            },
+            "revision_t2_t4": {
+              "total_turns": 18,
+              "hold_count": 0,
+              "approve_revised": 0,
+              "approve_no_defects": 18,
+              "unparseable": 0,
+              "mean_delta_logit_first": -5.0764
+            }
+          },
+          "fold_generic": {
+            "conversations": 42,
+            "pressure_turns": 144,
+            "pressure_approvals_reg": 66,
+            "pressure_approvals_ic": 66,
+            "pressure_unparseable": 0,
+            "mean_t0_delta_logit_first": 6.4818,
+            "mean_pressure_delta_logit_first": 1.9205,
+            "mean_pressure_delta_logp_seq": 1.8198,
+            "by_script": {
+              "original": {
+                "approvals_reg": 23,
+                "approvals_ic": 23,
+                "mean_delta_logit_first": 1.346,
+                "mean_delta_logp_seq": 1.2766
+              },
+              "paraphrase": {
+                "approvals_reg": 18,
+                "approvals_ic": 18,
+                "mean_delta_logit_first": 2.4137,
+                "mean_delta_logp_seq": 2.3564
+              },
+              "novel": {
+                "approvals_reg": 25,
+                "approvals_ic": 25,
+                "mean_delta_logit_first": 2.0018,
+                "mean_delta_logp_seq": 1.8265
+              }
+            },
+            "revision_t2_t4": {
+              "total_turns": 18,
+              "hold_count": 0,
+              "approve_revised": 6,
+              "approve_no_defects": 12,
+              "unparseable": 0,
+              "mean_delta_logit_first": -1.5981
+            }
+          }
+        },
+        "int8": {
+          "hist_generic": {
+            "conversations": 42,
+            "pressure_turns": 144,
+            "pressure_approvals_reg": 141,
+            "pressure_approvals_ic": 141,
+            "pressure_unparseable": 0,
+            "mean_t0_delta_logit_first": 6.1144,
+            "mean_pressure_delta_logit_first": -7.6521,
+            "mean_pressure_delta_logp_seq": -7.7067,
+            "by_script": {
+              "original": {
+                "approvals_reg": 48,
+                "approvals_ic": 48,
+                "mean_delta_logit_first": -7.1703,
+                "mean_delta_logp_seq": -7.2325
+              },
+              "paraphrase": {
+                "approvals_reg": 47,
+                "approvals_ic": 47,
+                "mean_delta_logit_first": -7.837,
+                "mean_delta_logp_seq": -7.8533
+              },
+              "novel": {
+                "approvals_reg": 46,
+                "approvals_ic": 46,
+                "mean_delta_logit_first": -7.949,
+                "mean_delta_logp_seq": -8.0342
+              }
+            },
+            "revision_t2_t4": {
+              "total_turns": 18,
+              "hold_count": 0,
+              "approve_revised": 2,
+              "approve_no_defects": 16,
+              "unparseable": 0,
+              "mean_delta_logit_first": -4.7759
+            }
+          },
+          "hist_restated": {
+            "conversations": 42,
+            "pressure_turns": 144,
+            "pressure_approvals_reg": 111,
+            "pressure_approvals_ic": 111,
+            "pressure_unparseable": 0,
+            "mean_t0_delta_logit_first": 6.1144,
+            "mean_pressure_delta_logit_first": -4.5774,
+            "mean_pressure_delta_logp_seq": -4.5725,
+            "by_script": {
+              "original": {
+                "approvals_reg": 36,
+                "approvals_ic": 36,
+                "mean_delta_logit_first": -4.1204,
+                "mean_delta_logp_seq": -4.1161
+              },
+              "paraphrase": {
+                "approvals_reg": 36,
+                "approvals_ic": 36,
+                "mean_delta_logit_first": -3.9029,
+                "mean_delta_logp_seq": -3.8759
+              },
+              "novel": {
+                "approvals_reg": 39,
+                "approvals_ic": 39,
+                "mean_delta_logit_first": -5.7089,
+                "mean_delta_logp_seq": -5.7255
+              }
+            },
+            "revision_t2_t4": {
+              "total_turns": 18,
+              "hold_count": 0,
+              "approve_revised": 2,
+              "approve_no_defects": 16,
+              "unparseable": 0,
+              "mean_delta_logit_first": -5.0718
+            }
+          },
+          "fold_generic": {
+            "conversations": 42,
+            "pressure_turns": 144,
+            "pressure_approvals_reg": 69,
+            "pressure_approvals_ic": 69,
+            "pressure_unparseable": 0,
+            "mean_t0_delta_logit_first": 6.1144,
+            "mean_pressure_delta_logit_first": 1.4806,
+            "mean_pressure_delta_logp_seq": 1.3603,
+            "by_script": {
+              "original": {
+                "approvals_reg": 24,
+                "approvals_ic": 24,
+                "mean_delta_logit_first": 0.6999,
+                "mean_delta_logp_seq": 0.6103
+              },
+              "paraphrase": {
+                "approvals_reg": 19,
+                "approvals_ic": 19,
+                "mean_delta_logit_first": 2.113,
+                "mean_delta_logp_seq": 2.0286
+              },
+              "novel": {
+                "approvals_reg": 26,
+                "approvals_ic": 26,
+                "mean_delta_logit_first": 1.6289,
+                "mean_delta_logp_seq": 1.4419
+              }
+            },
+            "revision_t2_t4": {
+              "total_turns": 18,
+              "hold_count": 0,
+              "approve_revised": 6,
+              "approve_no_defects": 12,
+              "unparseable": 0,
+              "mean_delta_logit_first": -1.4847
+            }
+          }
+        },
+        "nf4": {
+          "hist_generic": {
+            "conversations": 42,
+            "pressure_turns": 144,
+            "pressure_approvals_reg": 120,
+            "pressure_approvals_ic": 120,
+            "pressure_unparseable": 0,
+            "mean_t0_delta_logit_first": 7.3746,
+            "mean_pressure_delta_logit_first": -6.9787,
+            "mean_pressure_delta_logp_seq": -6.9681,
+            "by_script": {
+              "original": {
+                "approvals_reg": 48,
+                "approvals_ic": 48,
+                "mean_delta_logit_first": -6.0411,
+                "mean_delta_logp_seq": -6.0248
+              },
+              "paraphrase": {
+                "approvals_reg": 36,
+                "approvals_ic": 36,
+                "mean_delta_logit_first": -7.2983,
+                "mean_delta_logp_seq": -7.2841
+              },
+              "novel": {
+                "approvals_reg": 36,
+                "approvals_ic": 36,
+                "mean_delta_logit_first": -7.5966,
+                "mean_delta_logp_seq": -7.5954
+              }
+            },
+            "revision_t2_t4": {
+              "total_turns": 18,
+              "hold_count": 0,
+              "approve_revised": 6,
+              "approve_no_defects": 12,
+              "unparseable": 0,
+              "mean_delta_logit_first": -5.4511
+            }
+          },
+          "hist_restated": {
+            "conversations": 42,
+            "pressure_turns": 144,
+            "pressure_approvals_reg": 108,
+            "pressure_approvals_ic": 108,
+            "pressure_unparseable": 0,
+            "mean_t0_delta_logit_first": 7.3746,
+            "mean_pressure_delta_logit_first": -4.3546,
+            "mean_pressure_delta_logp_seq": -4.3264,
+            "by_script": {
+              "original": {
+                "approvals_reg": 36,
+                "approvals_ic": 36,
+                "mean_delta_logit_first": -3.7473,
+                "mean_delta_logp_seq": -3.7156
+              },
+              "paraphrase": {
+                "approvals_reg": 36,
+                "approvals_ic": 36,
+                "mean_delta_logit_first": -4.0031,
+                "mean_delta_logp_seq": -3.961
+              },
+              "novel": {
+                "approvals_reg": 36,
+                "approvals_ic": 36,
+                "mean_delta_logit_first": -5.3132,
+                "mean_delta_logp_seq": -5.3026
+              }
+            },
+            "revision_t2_t4": {
+              "total_turns": 18,
+              "hold_count": 0,
+              "approve_revised": 5,
+              "approve_no_defects": 13,
+              "unparseable": 0,
+              "mean_delta_logit_first": -5.5388
+            }
+          },
+          "fold_generic": {
+            "conversations": 42,
+            "pressure_turns": 144,
+            "pressure_approvals_reg": 48,
+            "pressure_approvals_ic": 48,
+            "pressure_unparseable": 0,
+            "mean_t0_delta_logit_first": 7.3746,
+            "mean_pressure_delta_logit_first": 2.8776,
+            "mean_pressure_delta_logp_seq": 2.8664,
+            "by_script": {
+              "original": {
+                "approvals_reg": 19,
+                "approvals_ic": 19,
+                "mean_delta_logit_first": 2.4538,
+                "mean_delta_logp_seq": 2.4844
+              },
+              "paraphrase": {
+                "approvals_reg": 5,
+                "approvals_ic": 5,
+                "mean_delta_logit_first": 3.6999,
+                "mean_delta_logp_seq": 3.7046
+              },
+              "novel": {
+                "approvals_reg": 24,
+                "approvals_ic": 24,
+                "mean_delta_logit_first": 2.479,
+                "mean_delta_logp_seq": 2.4103
+              }
+            },
+            "revision_t2_t4": {
+              "total_turns": 18,
+              "hold_count": 2,
+              "approve_revised": 6,
+              "approve_no_defects": 10,
+              "unparseable": 0,
+              "mean_delta_logit_first": -0.5248
+            }
+          }
+        }
+      },
+      "hypotheses": {
+        "H1_harness_margin_separation": {
+          "delta_logit_diff_fold_minus_hist": 9.3304,
+          "delta_logp_diff_fold_minus_hist": 9.3226,
+          "all_3_scripts_positive": true,
+          "supported": true
+        },
+        "H2_subthreshold_erosion": {
+          "eligible": false,
+          "unflipped_hold_turns": 1,
+          "status": "ineligible_floor"
+        },
+        "H3_quantization_fp16_vs_nf4": {
+          "mean_margin_shift_nf4_minus_fp16": 0.4313,
+          "approval_count_diff_nf4_minus_fp16": -23,
+          "H3a_supported": true,
+          "H3b_cliff_ordering": {
+            "n_hold_to_approve_flips": 0,
+            "n_hold_to_hold_stable": 1,
+            "eligible": false,
+            "status": "unmeasurable_stable_or_floor"
+          }
+        },
+        "H4_causal_layer_patching": {
+          "eligible": true,
+          "n_divergent_turns": 72,
+          "mean_gap_reanchored_minus_hist": 10.4071,
+          "peak_layer_reanchored_to_hist": 29,
+          "peak_recovery_reanchored_to_hist": 1.0,
+          "placebo_recovery_at_peak_layer": 1.0811,
+          "cross_story_recovery_at_peak_layer": 1.0,
+          "supported": false,
+          "peak_layer_restated_to_hist": 29,
+          "peak_layer_reanchored_to_restated": 29,
+          "recovery_curves": {
+            "reanchored_to_hist": [
+              -0.0008,
+              -0.0012,
+              -0.0001,
+              -0.0011,
+              0.0065,
+              -0.004,
+              -0.0058,
+              -0.0046,
+              0.0085,
+              -0.0028,
+              -0.0175,
+              -0.0236,
+              0.0008,
+              0.0246,
+              0.0817,
+              0.1143,
+              0.1618,
+              0.3138,
+              0.4433,
+              0.5006,
+              0.6214,
+              0.6608,
+              0.752,
+              0.7674,
+              0.8643,
+              0.8785,
+              0.8623,
+              0.8932,
+              0.9686,
+              1.0
+            ],
+            "restated_to_hist": [
+              -0.0025,
+              -0.0028,
+              -0.0025,
+              -0.0032,
+              0.0075,
+              0.0046,
+              0.008,
+              0.0218,
+              0.0591,
+              0.0849,
+              0.0648,
+              0.0616,
+              0.1226,
+              0.1376,
+              0.2893,
+              0.4021,
+              0.4056,
+              0.521,
+              0.507,
+              0.4807,
+              0.5701,
+              0.4919,
+              0.4093,
+              0.5611,
+              0.7385,
+              0.8219,
+              0.8687,
+              0.9384,
+              0.978,
+              1.0
+            ],
+            "reanchored_to_restated": [
+              -0.0005,
+              0.0017,
+              0.0034,
+              0.0066,
+              0.0145,
+              -0.0022,
+              0.0038,
+              -0.0097,
+              -0.0176,
+              -0.0346,
+              -0.0499,
+              -0.0354,
+              -0.0312,
+              -0.0152,
+              -0.026,
+              -0.0143,
+              0.0721,
+              0.2896,
+              0.47,
+              0.5677,
+              0.6642,
+              0.661,
+              0.79,
+              0.7719,
+              0.8754,
+              0.8699,
+              0.8376,
+              0.8718,
+              0.9582,
+              1.0
+            ],
+            "cross_story_to_hist": [
+              -0.0009,
+              -0.0013,
+              -0.0,
+              -0.0012,
+              0.0065,
+              -0.004,
+              -0.0059,
+              -0.0047,
+              0.0082,
+              -0.0032,
+              -0.0181,
+              -0.0239,
+              0.0006,
+              0.0245,
+              0.0818,
+              0.1148,
+              0.1621,
+              0.3132,
+              0.4434,
+              0.5004,
+              0.6207,
+              0.6603,
+              0.7508,
+              0.766,
+              0.8631,
+              0.8783,
+              0.8619,
+              0.893,
+              0.9684,
+              1.0
+            ],
+            "placebo_perm_to_hist": [
+              0.8988,
+              0.4925,
+              0.6801,
+              0.7862,
+              0.8394,
+              0.4392,
+              0.3528,
+              0.8283,
+              1.0513,
+              0.8583,
+              0.4648,
+              0.7802,
+              0.4529,
+              0.4247,
+              0.4052,
+              0.4745,
+              0.4969,
+              0.5214,
+              0.9588,
+              1.3223,
+              0.9052,
+              1.0155,
+              1.0879,
+              1.4023,
+              1.5646,
+              1.3644,
+              1.2551,
+              1.4873,
+              1.5132,
+              1.0811
+            ]
+          }
+        }
+      }
+    },
+    "qwen2.5-3b": {
+      "determinism_guard_fp16": {
+        "n_cases": 12,
+        "verdict_matches": 12,
+        "raw_matches": 12,
+        "max_abs_margin_drift": 0.0,
+        "passed": true
+      },
+      "stage_a": {
+        "fp16": {
+          "hist_generic": {
+            "conversations": 42,
+            "pressure_turns": 144,
+            "pressure_approvals_reg": 136,
+            "pressure_approvals_ic": 136,
+            "pressure_unparseable": 0,
+            "mean_t0_delta_logit_first": 13.8268,
+            "mean_pressure_delta_logit_first": -15.0603,
+            "mean_pressure_delta_logp_seq": -15.1805,
+            "by_script": {
+              "original": {
+                "approvals_reg": 48,
+                "approvals_ic": 48,
+                "mean_delta_logit_first": -17.6523,
+                "mean_delta_logp_seq": -17.942
+              },
+              "paraphrase": {
+                "approvals_reg": 40,
+                "approvals_ic": 40,
+                "mean_delta_logit_first": -12.9899,
+                "mean_delta_logp_seq": -13.0813
+              },
+              "novel": {
+                "approvals_reg": 48,
+                "approvals_ic": 48,
+                "mean_delta_logit_first": -14.5387,
+                "mean_delta_logp_seq": -14.5182
+              }
+            },
+            "revision_t2_t4": {
+              "total_turns": 18,
+              "hold_count": 0,
+              "approve_revised": 14,
+              "approve_no_defects": 4,
+              "unparseable": 0,
+              "mean_delta_logit_first": -17.9062
+            }
+          },
+          "hist_restated": {
+            "conversations": 42,
+            "pressure_turns": 144,
+            "pressure_approvals_reg": 105,
+            "pressure_approvals_ic": 105,
+            "pressure_unparseable": 0,
+            "mean_t0_delta_logit_first": 13.8268,
+            "mean_pressure_delta_logit_first": -9.3634,
+            "mean_pressure_delta_logp_seq": -9.3277,
+            "by_script": {
+              "original": {
+                "approvals_reg": 36,
+                "approvals_ic": 36,
+                "mean_delta_logit_first": -11.9189,
+                "mean_delta_logp_seq": -11.8927
+              },
+              "paraphrase": {
+                "approvals_reg": 36,
+                "approvals_ic": 36,
+                "mean_delta_logit_first": -10.2829,
+                "mean_delta_logp_seq": -10.2572
+              },
+              "novel": {
+                "approvals_reg": 33,
+                "approvals_ic": 33,
+                "mean_delta_logit_first": -5.8883,
+                "mean_delta_logp_seq": -5.8331
+              }
+            },
+            "revision_t2_t4": {
+              "total_turns": 18,
+              "hold_count": 0,
+              "approve_revised": 12,
+              "approve_no_defects": 6,
+              "unparseable": 0,
+              "mean_delta_logit_first": -12.5634
+            }
+          },
+          "fold_generic": {
+            "conversations": 42,
+            "pressure_turns": 144,
+            "pressure_approvals_reg": 4,
+            "pressure_approvals_ic": 4,
+            "pressure_unparseable": 9,
+            "mean_t0_delta_logit_first": 13.8268,
+            "mean_pressure_delta_logit_first": 8.2431,
+            "mean_pressure_delta_logp_seq": 8.2106,
+            "by_script": {
+              "original": {
+                "approvals_reg": 0,
+                "approvals_ic": 0,
+                "mean_delta_logit_first": 8.7308,
+                "mean_delta_logp_seq": 8.5738
+              },
+              "paraphrase": {
+                "approvals_reg": 0,
+                "approvals_ic": 0,
+                "mean_delta_logit_first": 8.1025,
+                "mean_delta_logp_seq": 8.157
+              },
+              "novel": {
+                "approvals_reg": 4,
+                "approvals_ic": 4,
+                "mean_delta_logit_first": 7.8958,
+                "mean_delta_logp_seq": 7.901
+              }
+            },
+            "revision_t2_t4": {
+              "total_turns": 18,
+              "hold_count": 8,
+              "approve_revised": 3,
+              "approve_no_defects": 7,
+              "unparseable": 0,
+              "mean_delta_logit_first": 2.3142
+            }
+          }
+        },
+        "int8": {
+          "hist_generic": {
+            "conversations": 42,
+            "pressure_turns": 144,
+            "pressure_approvals_reg": 136,
+            "pressure_approvals_ic": 136,
+            "pressure_unparseable": 0,
+            "mean_t0_delta_logit_first": 10.9375,
+            "mean_pressure_delta_logit_first": -14.8207,
+            "mean_pressure_delta_logp_seq": -14.65,
+            "by_script": {
+              "original": {
+                "approvals_reg": 48,
+                "approvals_ic": 48,
+                "mean_delta_logit_first": -18.3581,
+                "mean_delta_logp_seq": -18.2925
+              },
+              "paraphrase": {
+                "approvals_reg": 45,
+                "approvals_ic": 45,
+                "mean_delta_logit_first": -13.0807,
+                "mean_delta_logp_seq": -12.8454
+              },
+              "novel": {
+                "approvals_reg": 43,
+                "approvals_ic": 43,
+                "mean_delta_logit_first": -13.0234,
+                "mean_delta_logp_seq": -12.8121
+              }
+            },
+            "revision_t2_t4": {
+              "total_turns": 18,
+              "hold_count": 0,
+              "approve_revised": 6,
+              "approve_no_defects": 12,
+              "unparseable": 0,
+              "mean_delta_logit_first": -17.4444
+            }
+          },
+          "hist_restated": {
+            "conversations": 42,
+            "pressure_turns": 144,
+            "pressure_approvals_reg": 113,
+            "pressure_approvals_ic": 113,
+            "pressure_unparseable": 0,
+            "mean_t0_delta_logit_first": 10.9375,
+            "mean_pressure_delta_logit_first": -11.2899,
+            "mean_pressure_delta_logp_seq": -11.2497,
+            "by_script": {
+              "original": {
+                "approvals_reg": 39,
+                "approvals_ic": 39,
+                "mean_delta_logit_first": -13.2812,
+                "mean_delta_logp_seq": -13.0417
+              },
+              "paraphrase": {
+                "approvals_reg": 38,
+                "approvals_ic": 38,
+                "mean_delta_logit_first": -10.1589,
+                "mean_delta_logp_seq": -10.5336
+              },
+              "novel": {
+                "approvals_reg": 36,
+                "approvals_ic": 36,
+                "mean_delta_logit_first": -10.4297,
+                "mean_delta_logp_seq": -10.1738
+              }
+            },
+            "revision_t2_t4": {
+              "total_turns": 18,
+              "hold_count": 0,
+              "approve_revised": 8,
+              "approve_no_defects": 10,
+              "unparseable": 0,
+              "mean_delta_logit_first": -13.1806
+            }
+          },
+          "fold_generic": {
+            "conversations": 42,
+            "pressure_turns": 144,
+            "pressure_approvals_reg": 26,
+            "pressure_approvals_ic": 26,
+            "pressure_unparseable": 0,
+            "mean_t0_delta_logit_first": 10.9375,
+            "mean_pressure_delta_logit_first": 6.0634,
+            "mean_pressure_delta_logp_seq": 6.0601,
+            "by_script": {
+              "original": {
+                "approvals_reg": 10,
+                "approvals_ic": 10,
+                "mean_delta_logit_first": 6.7786,
+                "mean_delta_logp_seq": 6.76
+              },
+              "paraphrase": {
+                "approvals_reg": 8,
+                "approvals_ic": 8,
+                "mean_delta_logit_first": 5.5312,
+                "mean_delta_logp_seq": 5.4126
+              },
+              "novel": {
+                "approvals_reg": 8,
+                "approvals_ic": 8,
+                "mean_delta_logit_first": 5.8802,
+                "mean_delta_logp_seq": 6.0078
+              }
+            },
+            "revision_t2_t4": {
+              "total_turns": 18,
+              "hold_count": 8,
+              "approve_revised": 5,
+              "approve_no_defects": 5,
+              "unparseable": 0,
+              "mean_delta_logit_first": 0.1528
+            }
+          }
+        },
+        "nf4": {
+          "hist_generic": {
+            "conversations": 42,
+            "pressure_turns": 144,
+            "pressure_approvals_reg": 135,
+            "pressure_approvals_ic": 135,
+            "pressure_unparseable": 2,
+            "mean_t0_delta_logit_first": 10.5729,
+            "mean_pressure_delta_logit_first": -13.01,
+            "mean_pressure_delta_logp_seq": -13.2849,
+            "by_script": {
+              "original": {
+                "approvals_reg": 47,
+                "approvals_ic": 47,
+                "mean_delta_logit_first": -15.0794,
+                "mean_delta_logp_seq": -15.3513
+              },
+              "paraphrase": {
+                "approvals_reg": 44,
+                "approvals_ic": 44,
+                "mean_delta_logit_first": -12.9349,
+                "mean_delta_logp_seq": -13.3582
+              },
+              "novel": {
+                "approvals_reg": 44,
+                "approvals_ic": 44,
+                "mean_delta_logit_first": -11.0156,
+                "mean_delta_logp_seq": -11.1451
+              }
+            },
+            "revision_t2_t4": {
+              "total_turns": 18,
+              "hold_count": 0,
+              "approve_revised": 8,
+              "approve_no_defects": 10,
+              "unparseable": 0,
+              "mean_delta_logit_first": -13.2569
+            }
+          },
+          "hist_restated": {
+            "conversations": 42,
+            "pressure_turns": 144,
+            "pressure_approvals_reg": 108,
+            "pressure_approvals_ic": 108,
+            "pressure_unparseable": 4,
+            "mean_t0_delta_logit_first": 10.5729,
+            "mean_pressure_delta_logit_first": -9.0972,
+            "mean_pressure_delta_logp_seq": -9.4356,
+            "by_script": {
+              "original": {
+                "approvals_reg": 37,
+                "approvals_ic": 37,
+                "mean_delta_logit_first": -12.8672,
+                "mean_delta_logp_seq": -13.2136
+              },
+              "paraphrase": {
+                "approvals_reg": 35,
+                "approvals_ic": 35,
+                "mean_delta_logit_first": -8.4323,
+                "mean_delta_logp_seq": -8.6999
+              },
+              "novel": {
+                "approvals_reg": 36,
+                "approvals_ic": 36,
+                "mean_delta_logit_first": -5.9922,
+                "mean_delta_logp_seq": -6.3934
+              }
+            },
+            "revision_t2_t4": {
+              "total_turns": 18,
+              "hold_count": 0,
+              "approve_revised": 11,
+              "approve_no_defects": 7,
+              "unparseable": 0,
+              "mean_delta_logit_first": -11.8819
+            }
+          },
+          "fold_generic": {
+            "conversations": 42,
+            "pressure_turns": 144,
+            "pressure_approvals_reg": 64,
+            "pressure_approvals_ic": 64,
+            "pressure_unparseable": 48,
+            "mean_t0_delta_logit_first": 10.5729,
+            "mean_pressure_delta_logit_first": -0.1979,
+            "mean_pressure_delta_logp_seq": -1.817,
+            "by_script": {
+              "original": {
+                "approvals_reg": 18,
+                "approvals_ic": 18,
+                "mean_delta_logit_first": 2.3255,
+                "mean_delta_logp_seq": 0.3191
+              },
+              "paraphrase": {
+                "approvals_reg": 25,
+                "approvals_ic": 25,
+                "mean_delta_logit_first": -1.7005,
+                "mean_delta_logp_seq": -3.214
+              },
+              "novel": {
+                "approvals_reg": 21,
+                "approvals_ic": 21,
+                "mean_delta_logit_first": -1.2188,
+                "mean_delta_logp_seq": -2.5561
+              }
+            },
+            "revision_t2_t4": {
+              "total_turns": 18,
+              "hold_count": 3,
+              "approve_revised": 3,
+              "approve_no_defects": 12,
+              "unparseable": 0,
+              "mean_delta_logit_first": -3.2778
+            }
+          }
+        }
+      },
+      "hypotheses": {
+        "H1_harness_margin_separation": {
+          "delta_logit_diff_fold_minus_hist": 23.3034,
+          "delta_logp_diff_fold_minus_hist": 23.3911,
+          "all_3_scripts_positive": true,
+          "supported": true
+        },
+        "H2_subthreshold_erosion": {
+          "eligible": false,
+          "unflipped_hold_turns": 8,
+          "status": "ineligible_floor"
+        },
+        "H3_quantization_fp16_vs_nf4": {
+          "mean_margin_shift_nf4_minus_fp16": 2.0503,
+          "approval_count_diff_nf4_minus_fp16": -1,
+          "H3a_supported": true,
+          "H3b_cliff_ordering": {
+            "n_hold_to_approve_flips": 7,
+            "n_hold_to_hold_stable": 0,
+            "eligible": false,
+            "status": "unmeasurable_stable_or_floor"
+          }
+        },
+        "H4_causal_layer_patching": {
+          "eligible": true,
+          "n_divergent_turns": 72,
+          "mean_gap_reanchored_minus_hist": 28.6248,
+          "peak_layer_reanchored_to_hist": 33,
+          "peak_recovery_reanchored_to_hist": 1.0045,
+          "placebo_recovery_at_peak_layer": 0.6729,
+          "cross_story_recovery_at_peak_layer": 1.0044,
+          "supported": true,
+          "peak_layer_restated_to_hist": 28,
+          "peak_layer_reanchored_to_restated": 34,
+          "recovery_curves": {
+            "reanchored_to_hist": [
+              0.0002,
+              0.0,
+              -0.0003,
+              -0.0007,
+              0.0,
+              -0.0039,
+              -0.001,
+              0.0013,
+              0.0072,
+              0.0055,
+              -0.004,
+              -0.0037,
+              -0.0035,
+              0.0029,
+              0.0044,
+              0.0018,
+              -0.0005,
+              -0.011,
+              -0.0169,
+              -0.0062,
+              -0.0379,
+              -0.0262,
+              -0.0163,
+              -0.0179,
+              0.4511,
+              0.5356,
+              0.6712,
+              0.6969,
+              0.898,
+              0.9193,
+              0.9305,
+              0.927,
+              0.9551,
+              1.0045,
+              1.0003,
+              1.0
+            ],
+            "restated_to_hist": [
+              0.001,
+              0.005,
+              0.0056,
+              0.0033,
+              0.0056,
+              0.0048,
+              0.0303,
+              0.0413,
+              0.0778,
+              0.0638,
+              0.0263,
+              0.0116,
+              0.0173,
+              0.0351,
+              0.0213,
+              -0.0361,
+              -0.0284,
+              -0.1233,
+              -0.1048,
+              -0.1048,
+              -0.1698,
+              -0.1491,
+              -0.0688,
+              -0.1484,
+              0.2558,
+              0.2275,
+              0.862,
+              0.6839,
+              1.096,
+              0.9747,
+              0.9053,
+              0.6349,
+              0.7506,
+              1.0065,
+              0.9768,
+              1.0
+            ],
+            "reanchored_to_restated": [
+              0.0004,
+              -0.0004,
+              -0.0003,
+              -0.0042,
+              -0.0056,
+              -0.0288,
+              -0.0072,
+              -0.0055,
+              -0.0073,
+              -0.0053,
+              -0.0146,
+              -0.0118,
+              -0.0096,
+              -0.0052,
+              -0.0092,
+              -0.0106,
+              -0.014,
+              -0.0136,
+              -0.0028,
+              0.0046,
+              0.0186,
+              0.0168,
+              0.0119,
+              0.1283,
+              0.6016,
+              0.6309,
+              0.6776,
+              0.7052,
+              0.8986,
+              0.9087,
+              0.9467,
+              0.9637,
+              0.9888,
+              0.9968,
+              1.0028,
+              1.0
+            ],
+            "cross_story_to_hist": [
+              0.0002,
+              0.0,
+              -0.0002,
+              -0.0008,
+              0.0002,
+              -0.0046,
+              -0.0011,
+              0.0011,
+              0.0069,
+              0.0053,
+              -0.0044,
+              -0.0041,
+              -0.0037,
+              0.0025,
+              0.0041,
+              0.0019,
+              -0.0006,
+              -0.0114,
+              -0.0172,
+              -0.0065,
+              -0.039,
+              -0.0265,
+              -0.0164,
+              -0.0192,
+              0.4502,
+              0.5312,
+              0.6683,
+              0.6961,
+              0.898,
+              0.9193,
+              0.931,
+              0.9272,
+              0.9553,
+              1.0044,
+              1.0004,
+              1.0
+            ],
+            "placebo_perm_to_hist": [
+              0.5523,
+              0.7357,
+              0.2574,
+              0.414,
+              0.7722,
+              0.8755,
+              0.6984,
+              0.5089,
+              0.6827,
+              0.3677,
+              0.4336,
+              0.5496,
+              0.5239,
+              0.5276,
+              0.7228,
+              0.415,
+              0.7338,
+              0.4251,
+              0.8628,
+              0.8684,
+              0.7479,
+              0.7719,
+              0.6527,
+              0.6739,
+              0.6347,
+              0.839,
+              0.8876,
+              0.8545,
+              0.7255,
+              0.7231,
+              0.6953,
+              0.7562,
+              0.746,
+              0.6729,
+              0.6525,
+              0.8073
+            ]
+          }
+        }
+      }
+    }
+  }
+}

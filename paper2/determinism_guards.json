@@ -1,0 +1,16 @@
+{
+  "qwen2.5-3b": {
+    "n_cases": 12,
+    "verdict_matches": 12,
+    "raw_matches": 12,
+    "max_abs_margin_drift": 0.0,
+    "passed": true
+  },
+  "exaone3.5-2.4b": {
+    "n_cases": 12,
+    "verdict_matches": 12,
+    "raw_matches": 12,
+    "max_abs_margin_drift": 0.0,
+    "passed": true
+  }
+}
