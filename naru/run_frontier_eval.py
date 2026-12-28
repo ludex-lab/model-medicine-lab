@@ -391,7 +391,7 @@ class SubscriptionCLIClient:
                 "--json",
                 "--model",
                 self.model_arg,
-                "--no-read-memories",
+                "--skip-git-repo-check",
                 session_id,
                 "-",
             ]
