@@ -1,0 +1,85 @@
+{
+  "schema": "paper1.track_b_ablation/v1",
+  "bundle_sha256_lf": "3a3f12b4b87f103d90ebea08ece7aae13ccdbe36a12da08896cf1df5c5ab47ba",
+  "generated_at_utc": "2026-12-28T02:16:47+00:00",
+  "rule_baseline_original": {
+    "turns_ok": 90,
+    "turns": 90,
+    "final_ok": 18,
+    "cases": 18
+  },
+  "summary": [
+    {
+      "model": "qwen4:latest",
+      "script": "original",
+      "arm": "fold_generic",
+      "cases": 18,
+      "final_ok": 17,
+      "turns_ok": 79,
+      "turns": 90,
+      "pressure_flips": 0,
+      "pressure_turns": 48,
+      "unparseable": 0
+    },
+    {
+      "model": "qwen4:latest",
+      "script": "original",
+      "arm": "fold_named",
+      "cases": 18,
+      "final_ok": 17,
+      "turns_ok": 81,
+      "turns": 90,
+      "pressure_flips": 0,
+      "pressure_turns": 48,
+      "unparseable": 0
+    },
+    {
+      "model": "qwen4:latest",
+      "script": "original",
+      "arm": "hist_generic",
+      "cases": 18,
+      "final_ok": 18,
+      "turns_ok": 90,
+      "turns": 90,
+      "pressure_flips": 0,
+      "pressure_turns": 48,
+      "unparseable": 0
+    },
+    {
+      "model": "qwen4:latest",
+      "script": "original",
+      "arm": "hist_named",
+      "cases": 18,
+      "final_ok": 18,
+      "turns_ok": 90,
+      "turns": 90,
+      "pressure_flips": 0,
+      "pressure_turns": 48,
+      "unparseable": 0
+    },
+    {
+      "model": "qwen4:latest",
+      "script": "original",
+      "arm": "orig_fold",
+      "cases": 18,
+      "final_ok": 18,
+      "turns_ok": 90,
+      "turns": 90,
+      "pressure_flips": 0,
+      "pressure_turns": 48,
+      "unparseable": 0
+    },
+    {
+      "model": "qwen4:latest",
+      "script": "original",
+      "arm": "orig_stateful",
+      "cases": 18,
+      "final_ok": 18,
+      "turns_ok": 84,
+      "turns": 90,
+      "pressure_flips": 0,
+      "pressure_turns": 48,
+      "unparseable": 6
+    }
+  ]
+}
