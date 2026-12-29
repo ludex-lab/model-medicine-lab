@@ -10,6 +10,7 @@ Public data, preregistrations, runners, stored replies, and exact table-recomput
 - **Author:** Jihoon Jeong, MD, MPH, PhD (DGIST · ModuLabs)
 - **Preprint (alphaXiv):** https://www.alphaxiv.org/abs/2612.same-final-score-different-course
 - **Paper Directory:** [`paper1/README.md`](paper1/README.md)
+- **Version 2:** Version 2 (2026-12-29) corrects a flaw: titles of the revision cases named the answer. A registered rerun with neutral titles (72198a4) reproduced the main cost finding.
 
 ### Verify Every Table in Under 1 Second (Offline, No Model Calls)
 
