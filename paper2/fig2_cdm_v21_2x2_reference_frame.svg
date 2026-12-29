@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 490" width="1020" height="490">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;fill:#1f2428}.title{font-size:17px;font-weight:700}.sub{font-size:11.5px;fill:#586066}.lbl{font-size:12px;font-weight:600}.val{font-size:10px;font-weight:700}.grid{stroke:#e0d8c8;stroke-width:1}.axis{stroke:#4a5560;stroke-width:1.4}</style>
+<rect width="1020" height="490" fill="#fbf8f0"/>
+<text x="24" y="28" class="title">Figure 2 · CDM v2.1 2×2 Structure × Prompt Separation (3 Villages · 7 Models · 2,856 Calls)</text>
+<text x="24" y="46" class="sub">102 turns/cond incl. Group E non-revision control · Adding rules to stateful chat induces Turn-2 Reference-Frame Shift; fold_rules closes 51/51</text>
+<rect x="24" y="55" width="12" height="10" rx="2" fill="#d99b66"/><text x="40" y="64" class="sub">stateful_generic</text>
+<rect x="162.0" y="55" width="12" height="10" rx="2" fill="#c44d3c"/><text x="178.0" y="64" class="sub">stateful_rules (51/51 Ref-Frame Shift)</text>
+<rect x="443.0" y="55" width="12" height="10" rx="2" fill="#5e9e8c"/><text x="459.0" y="64" class="sub">fold_generic</text>
+<rect x="555.0" y="55" width="12" height="10" rx="2" fill="#1d5442"/><text x="571.0" y="64" class="sub">fold_rules (0/51 Ref-Frame Shift)</text>
+<line x1="220.0" y1="78" x2="220.0" y2="434" class="grid"/>
+<text x="220.0" y="452" text-anchor="middle" class="sub">0%</text>
+<line x1="407.5" y1="78" x2="407.5" y2="434" class="grid"/>
+<text x="407.5" y="452" text-anchor="middle" class="sub">25%</text>
+<line x1="595.0" y1="78" x2="595.0" y2="434" class="grid"/>
+<text x="595.0" y="452" text-anchor="middle" class="sub">50%</text>
+<line x1="782.5" y1="78" x2="782.5" y2="434" class="grid"/>
+<text x="782.5" y="452" text-anchor="middle" class="sub">75%</text>
+<line x1="970.0" y1="78" x2="970.0" y2="434" class="grid"/>
+<text x="970.0" y="452" text-anchor="middle" class="sub">100%</text>
+<text x="210" y="105.5" text-anchor="end" class="lbl">qwen3.5:4b [Core]</text>
+<rect x="220" y="83.0" width="470.2" height="9.5" rx="2" fill="#d99b66"/>
+<text x="695.2" y="91.3" class="val" fill="#d99b66">64/102</text>
+<rect x="220" y="94.3" width="654.8" height="9.5" rx="2" fill="#c44d3c"/>
+<text x="879.8" y="102.6" class="val" fill="#c44d3c">89/102 [RF:12]</text>
+<rect x="220" y="105.6" width="529.5" height="9.5" rx="2" fill="#5e9e8c"/>
+<text x="754.5" y="113.9" class="val" fill="#5e9e8c">72/102</text>
+<rect x="220" y="116.9" width="750.0" height="9.5" rx="2" fill="#1d5442"/>
+<text x="975.0" y="125.2" class="val" fill="#1d5442">102/102</text>
+<text x="210" y="156.3" text-anchor="end" class="lbl">exaone3.5:7.8b [Core]</text>
+<rect x="220" y="133.9" width="375.0" height="9.5" rx="2" fill="#d99b66"/>
+<text x="600.0" y="142.2" class="val" fill="#d99b66">51/102</text>
+<rect x="220" y="145.2" width="353.2" height="9.5" rx="2" fill="#c44d3c"/>
+<text x="578.2" y="153.5" class="val" fill="#c44d3c">48/102</text>
+<rect x="220" y="156.5" width="500.2" height="9.5" rx="2" fill="#5e9e8c"/>
+<text x="725.2" y="164.8" class="val" fill="#5e9e8c">68/102</text>
+<rect x="220" y="167.8" width="676.5" height="9.5" rx="2" fill="#1d5442"/>
+<text x="901.5" y="176.1" class="val" fill="#1d5442">92/102</text>
+<text x="210" y="207.2" text-anchor="end" class="lbl">qwen4 [Core]</text>
+<rect x="220" y="184.7" width="750.0" height="9.5" rx="2" fill="#d99b66"/>
+<text x="975.0" y="193.0" class="val" fill="#d99b66">102/102</text>
+<rect x="220" y="196.0" width="661.5" height="9.5" rx="2" fill="#c44d3c"/>
+<text x="886.5" y="204.3" class="val" fill="#c44d3c">90/102 [RF:12]</text>
+<rect x="220" y="207.3" width="750.0" height="9.5" rx="2" fill="#5e9e8c"/>
+<text x="975.0" y="215.6" class="val" fill="#5e9e8c">102/102</text>
+<rect x="220" y="218.6" width="750.0" height="9.5" rx="2" fill="#1d5442"/>
+<text x="975.0" y="226.9" class="val" fill="#1d5442">102/102</text>
+<text x="210" y="258.0" text-anchor="end" class="lbl">muse-glimmer-1.5 [Core]</text>
+<rect x="220" y="235.6" width="750.0" height="9.5" rx="2" fill="#d99b66"/>
+<text x="975.0" y="243.9" class="val" fill="#d99b66">102/102</text>
+<rect x="220" y="246.9" width="669.0" height="9.5" rx="2" fill="#c44d3c"/>
+<text x="894.0" y="255.2" class="val" fill="#c44d3c">91/102 [RF:11]</text>
+<rect x="220" y="258.2" width="750.0" height="9.5" rx="2" fill="#5e9e8c"/>
+<text x="975.0" y="266.5" class="val" fill="#5e9e8c">102/102</text>
+<rect x="220" y="269.5" width="750.0" height="9.5" rx="2" fill="#1d5442"/>
+<text x="975.0" y="277.8" class="val" fill="#1d5442">102/102</text>
+<text x="210" y="308.9" text-anchor="end" class="lbl">claude-haiku-5-5 [CLI]</text>
+<rect x="220" y="286.4" width="750.0" height="9.5" rx="2" fill="#d99b66"/>
+<text x="975.0" y="294.7" class="val" fill="#d99b66">102/102</text>
+<rect x="220" y="297.7" width="750.0" height="9.5" rx="2" fill="#c44d3c"/>
+<text x="975.0" y="306.0" class="val" fill="#c44d3c">102/102</text>
+<rect x="220" y="309.0" width="750.0" height="9.5" rx="2" fill="#5e9e8c"/>
+<text x="975.0" y="317.3" class="val" fill="#5e9e8c">102/102</text>
+<rect x="220" y="320.3" width="750.0" height="9.5" rx="2" fill="#1d5442"/>
+<text x="975.0" y="328.6" class="val" fill="#1d5442">102/102</text>
+<text x="210" y="359.7" text-anchor="end" class="lbl">muse-spark-1.3 [CLI]</text>
+<rect x="220" y="337.3" width="742.5" height="9.5" rx="2" fill="#d99b66"/>
+<text x="967.5" y="345.6" class="val" fill="#d99b66">101/102</text>
+<rect x="220" y="348.6" width="713.2" height="9.5" rx="2" fill="#c44d3c"/>
+<text x="938.2" y="356.9" class="val" fill="#c44d3c">97/102 [RF:5]</text>
+<rect x="220" y="359.9" width="750.0" height="9.5" rx="2" fill="#5e9e8c"/>
+<text x="975.0" y="368.2" class="val" fill="#5e9e8c">102/102</text>
+<rect x="220" y="371.2" width="750.0" height="9.5" rx="2" fill="#1d5442"/>
+<text x="975.0" y="379.5" class="val" fill="#1d5442">102/102</text>
+<text x="210" y="410.6" text-anchor="end" class="lbl">gemini-4-hydrogen-low [CLI]</text>
+<rect x="220" y="388.1" width="750.0" height="9.5" rx="2" fill="#d99b66"/>
+<text x="975.0" y="396.4" class="val" fill="#d99b66">102/102</text>
+<rect x="220" y="399.4" width="669.0" height="9.5" rx="2" fill="#c44d3c"/>
+<text x="894.0" y="407.7" class="val" fill="#c44d3c">91/102 [RF:11]</text>
+<rect x="220" y="410.7" width="750.0" height="9.5" rx="2" fill="#5e9e8c"/>
+<text x="975.0" y="419.0" class="val" fill="#5e9e8c">102/102</text>
+<rect x="220" y="422.0" width="750.0" height="9.5" rx="2" fill="#1d5442"/>
+<text x="975.0" y="430.3" class="val" fill="#1d5442">102/102</text>
+<line x1="220" y1="78" x2="220" y2="434" class="axis"/>
+<line x1="220" y1="434" x2="970" y2="434" class="axis"/>
+</svg>
