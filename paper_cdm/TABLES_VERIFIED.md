@@ -1,6 +1,6 @@
-# Paper 2 Verified Tables — Creative Direction Medicine (`CDM v2.0` + `CDM v2.1 2×2`)
+# Verified Tables — Creative Direction Medicine (`CDM v2.0` + `CDM v2.1 2×2`)
 
-> **Auto-generated directly from 6 raw 3-village JSON result files** (`build_paper2_artifacts.py`). Zero hand-typed numbers.
+> **Auto-generated directly from 6 raw 3-village JSON result files** (`paper_cdm/build_paper_cdm_artifacts.py`). Zero hand-typed numbers.
 > **Grand Total Verified Calls:** **`4,536`** (`CDM v2.0`: `1,680` turns across `10` models; `CDM v2.1 2×2`: `2,856` calls across `7` models) · **API Cost:** `$0.00`.
 > **Measurement Units Strictly Separated:** `Core (Ollama)` (bare local weights) vs `Core + CLI Harness` (subscription-authenticated frontier CLIs).
 

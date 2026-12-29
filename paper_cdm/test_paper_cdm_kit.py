@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Unit tests for the Paper 2 (Creative Direction Medicine) 3-Village Luca Handoff Package."""
+"""Unit tests for the Creative Direction Medicine (`paper_cdm/`) 3-Village Luca Handoff Package."""
 from __future__ import annotations
 
 import hashlib
@@ -15,7 +15,7 @@ def sha256_lf(path: Path) -> str:
     return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 
-class TestPaper2Kit(unittest.TestCase):
+class TestPaperCdmKit(unittest.TestCase):
     def test_totals_and_51_reference_frame_shifts(self) -> None:
         data = json.loads((P2 / "FIGURES_DATA.json").read_text(encoding="utf-8"))
         t = data["totals"]
@@ -28,8 +28,8 @@ class TestPaper2Kit(unittest.TestCase):
         self.assertEqual(t["ref_frame_shift_fold_rules_total"], 0)
         self.assertEqual(len(data["reference_frame_shift_5model_audit"]), 5)
 
-    def test_sha256sums_paper2_lf_crlf_parity(self) -> None:
-        sums_path = P2 / "SHA256SUMS_PAPER2.txt"
+    def test_sha256sums_paper_cdm_lf_crlf_parity(self) -> None:
+        sums_path = P2 / "SHA256SUMS_PAPER_CDM.txt"
         self.assertTrue(sums_path.exists())
         lines = [ln.strip() for ln in sums_path.read_text(encoding="utf-8").splitlines() if ln.strip()]
         self.assertGreaterEqual(len(lines), 8)
@@ -45,10 +45,10 @@ class TestPaper2Kit(unittest.TestCase):
             self.assertTrue(txt.startswith("<svg "), f"{fn} missing <svg")
             self.assertTrue(txt.strip().endswith("</svg>"), f"{fn} missing </svg>")
 
-    def test_no_internal_private_leaks_in_paper2(self) -> None:
+    def test_no_internal_private_leaks_in_paper_cdm(self) -> None:
         forbidden = ["/Users/", "ludex-private", "ieum-2", "ieum-3", "ieum-claude"]
         for p in sorted(P2.glob("*")):
-            if p.is_file() and p.name != "test_paper2_kit.py":
+            if p.is_file() and p.name != "test_paper_cdm_kit.py":
                 txt = p.read_text(encoding="utf-8")
                 for bad in forbidden:
                     self.assertNotIn(bad, txt, f"Internal token {bad!r} leaked into {p.name}")

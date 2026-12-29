@@ -1,5 +1,5 @@
 {
-  "schema": "model-medicine.paper2-figures-data/v1",
+  "schema": "model-medicine.paper-cdm-figures-data/v1",
   "api_cost_usd": 0.0,
   "bundle_sha256_lf": {
     "cdm_v20": "53754537ba1a78d477613338c66a8aa16d21f477aa1f2a2fd0172f182d415f02",

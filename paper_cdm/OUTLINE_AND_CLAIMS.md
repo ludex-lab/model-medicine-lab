@@ -1,6 +1,6 @@
-# Paper 2 Outline & Verified Claim Register
+# Creative Direction Medicine (`paper_cdm/`) — Outline & Verified Claim Register
 
-## Proposed Paper Structure (Model Medicine Series #2)
+## Proposed Independent Paper Structure (Yeoul-Led Model Medicine Study)
 
 1. **Section 1 — Introduction: Creative Authorship Erosion in Multi-Turn AI Collaboration**
    - Motivated by practitioner observations (creative direction gradually drifting toward generic "AI polish" across helpful-sounding multi-turn suggestions) and Paper 1's *Model Therapeutics* lens (*model + harness* as the clinical unit of measurement).

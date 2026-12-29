@@ -1,4 +1,4 @@
-# Limitations, Honest Boundaries, and Reproducibility Protocol (`Paper 2`)
+# Limitations, Honest Boundaries, and Reproducibility Protocol (`Creative Direction Medicine`)
 
 ## 1. Measurement-Unit Discipline (Do Not Conflate)
 
@@ -18,4 +18,4 @@
 - **Yeoul Village:** Apple M3 Ultra (`96 GiB` unified memory), `macOS`, local Ollama (`qwen4:latest`, `muse-glimmer-1.5:latest`), `ollama ps = []` after runs, `.pending-*.kv = 0`.
 - **Batang Village:** Windows 11 + NVIDIA RTX 4070 Ti (`12 GB` VRAM), local Ollama (`qwen3.5:4b`, `exaone3.5:7.8b`), `--unload-each`, idle VRAM `< 450 MiB`.
 - **Naru Village:** Subscription-authenticated CLIs (`claude 2.1.358`, `agy 1.6.5`, `muse 1.5.5`, `codex 0.180.0`) with all paid API key environment variables stripped (`API $0.00`).
-- **Verification:** Run `python3 -B paper2/build_paper2_artifacts.py && python3 -B -m unittest discover -s paper2 -p "test_*.py" -v` to independently recompute all 4,536 turns and verify every LF-normalized SHA-256 hash.
+- **Verification:** Run `python3 -B paper_cdm/build_paper_cdm_artifacts.py && python3 -B -m unittest discover -s paper_cdm -p "test_*.py" -v` to independently recompute all 4,536 turns and verify every LF-normalized SHA-256 hash.

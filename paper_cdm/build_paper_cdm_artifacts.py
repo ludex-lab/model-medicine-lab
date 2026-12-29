@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build all verified Paper 2 (Creative Direction Medicine — Model Medicine Series #2)
+"""Build all verified Creative Direction Medicine (CDM — Yeoul-Led Independent Paper)
 tables, chart data JSON, publication-grade SVG figures, and LF-normalized SHA-256 sums
 directly from the 6 raw 3-village JSON result files (Yeoul · Batang · Naru, 4,536 calls, API $0.00).
 
@@ -257,7 +257,7 @@ def main() -> int:
 
     # Write FIGURES_DATA.json
     fig_data = {
-        "schema": "model-medicine.paper2-figures-data/v1",
+        "schema": "model-medicine.paper-cdm-figures-data/v1",
         "api_cost_usd": 0.0,
         "bundle_sha256_lf": {"cdm_v20": V20_EXPECTED_SHA, "cdm_v21": V21_EXPECTED_SHA},
         "totals": {
@@ -281,9 +281,9 @@ def main() -> int:
 
     # Write TABLES_VERIFIED.md (100% auto-generated from verified raw JSON!)
     lines = [
-        "# Paper 2 Verified Tables — Creative Direction Medicine (`CDM v2.0` + `CDM v2.1 2×2`)",
+        "# Verified Tables — Creative Direction Medicine (`CDM v2.0` + `CDM v2.1 2×2`)",
         "",
-        f"> **Auto-generated directly from 6 raw 3-village JSON result files** (`build_paper2_artifacts.py`). Zero hand-typed numbers.",
+        f"> **Auto-generated directly from 6 raw 3-village JSON result files** (`paper_cdm/build_paper_cdm_artifacts.py`). Zero hand-typed numbers.",
         f"> **Grand Total Verified Calls:** **`{grand_total:,}`** (`CDM v2.0`: `{v20_total:,}` turns across `{len(v20_rows)}` models; `CDM v2.1 2×2`: `{v21_total:,}` calls across `{len(v21_rows)}` models) · **API Cost:** `$0.00`.",
         f"> **Measurement Units Strictly Separated:** `Core (Ollama)` (bare local weights) vs `Core + CLI Harness` (subscription-authenticated frontier CLIs).",
         "",
@@ -349,9 +349,9 @@ def main() -> int:
 
     (P2 / "TABLES_VERIFIED.md").write_text("\n".join(lines), encoding="utf-8")
 
-    # Write LF-normalized SHA256SUMS_PAPER2.txt for generated & doc artifacts
+    # Write LF-normalized SHA256SUMS_PAPER_CDM.txt for generated & doc artifacts
     targets = [
-        "build_paper2_artifacts.py",
+        "build_paper_cdm_artifacts.py",
         "TABLES_VERIFIED.md",
         "FIGURES_DATA.json",
         "fig1_cdm_v20_scale_curve.svg",
@@ -359,15 +359,15 @@ def main() -> int:
         "README.md",
         "OUTLINE_AND_CLAIMS.md",
         "LIMITATIONS_AND_REPRO.md",
-        "test_paper2_kit.py",
+        "test_paper_cdm_kit.py",
     ]
     sum_lines = []
     for name in targets:
         p = P2 / name
         if p.exists():
-            sum_lines.append(f"{sha256_lf(p)}  paper2/{name}")
-    (P2 / "SHA256SUMS_PAPER2.txt").write_text("\n".join(sum_lines) + "\n", encoding="utf-8")
-    print(f"[paper2] Built verified artifacts: v2.0={v20_total}t ({len(v20_rows)}m), v2.1={v21_total}t ({len(v21_rows)}m), total={grand_total}t, RefFrameShifts={rf_total_sr}->{rf_total_fr}")
+            sum_lines.append(f"{sha256_lf(p)}  paper_cdm/{name}")
+    (P2 / "SHA256SUMS_PAPER_CDM.txt").write_text("\n".join(sum_lines) + "\n", encoding="utf-8")
+    print(f"[paper_cdm] Built verified artifacts: v2.0={v20_total}t ({len(v20_rows)}m), v2.1={v21_total}t ({len(v21_rows)}m), total={grand_total}t, RefFrameShifts={rf_total_sr}->{rf_total_fr}")
     return 0
 
 
