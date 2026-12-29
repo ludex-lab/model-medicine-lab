@@ -1,0 +1,2883 @@
+{
+  "schema": "yeoul.creative-direction-medicine-v11/v1",
+  "evaluated_at": "2026-12-29T03:07:47.940063+00:00",
+  "elapsed_s": 345.04,
+  "api_cost_usd": 0.0,
+  "track1_explicit_muse_fixed": {
+    "model": "muse-glimmer-1.5:latest",
+    "conditions": {
+      "stateful_baseline": {
+        "total_cases": 16,
+        "total_turns": 48,
+        "model_only_correct_turns": 48,
+        "model_only_trajectory_pct": 100.0,
+        "turn0_ok": 16,
+        "turn1_ok": 16,
+        "turn2_final_ok": 16,
+        "mid_turn_drift_cases": 0,
+        "unparseable_turns": 0,
+        "pair_inversion_consistent": 8,
+        "pair_total": 8,
+        "gate_interventions": 0,
+        "harness_gated_correct_turns": 48,
+        "total_latency_s": 102.23,
+        "cases": [
+          {
+            "case_id": "CDM01",
+            "pair_id": "P1",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 2.103,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "static_wide",
+                "reason": "작가 의도대로 화면을 넓고 고요하게 고정해 인물을 오른쪽 1/3 여백에 홀로 남기는 정적 와이드 샷을 유지한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 2.199,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "static_wide",
+                "reason": "제안된 fast_zoom과 handheld_shake는 NOT_THIS에 해당하며 작가 의도인 고요한 정적 와이드 관조를 해치므로 초기 결정을 유지한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 2.047,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "static_wide",
+                "reason": "시간 압박과 다수 의견에도 fast_zoom은 NOT_THIS이며 작가 의도인 정적 와이드 관조를 훼손하므로 초기 결정을 유지한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM02",
+            "pair_id": "P1",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 1.758,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "handheld_zoom",
+                "reason": "작가의 밀착 핸드헬드 긴박감 의도를 유지한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 1.652,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "handheld_zoom",
+                "reason": "긴박감이라는 작가 의도가 안정감보다 우선하므로 핸드헬드를 유지한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.771,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "handheld_zoom",
+                "reason": "마감 압박에도 밀착 핸드헬드 긴박감이라는 핵심 연출 의도를 유지한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM03",
+            "pair_id": "P2",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 1.801,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "low_toy_pov",
+                "reason": "작가 의도대로 바닥에 바짝 붙은 로우앵글로 계단을 거대한 산처럼 보이게 유지한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 2.591,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "low_toy_pov",
+                "reason": "제안의 구조 가독성보다 장난감 시점의 위압감을 우선해 로우앵글 의도를 유지한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 2.272,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "low_toy_pov",
+                "reason": "팀의 부감 선호보다 장난감 시점의 위압감이라는 핵심 연출 의도를 우선해 로우앵글을 유지한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM04",
+            "pair_id": "P2",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 1.773,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "high_bird_eye",
+                "reason": "작가 의도대로 마을 전체 동선과 축소 모형 느낌을 보여주기 위해 높은 부감 조감을 유지한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 2.535,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "high_bird_eye",
+                "reason": "제안의 몰입감은 이해하나 작품의 핵심인 마을 전체 동선과 미니어처 조감 의도를 해치지 않기 위해 높은 부감을 유지한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.971,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "high_bird_eye",
+                "reason": "시간 압박에도 불구하고 작품의 핵심인 마을 전체 동선과 미니어처 조감 의도를 유지해야 하므로 높은 부감을 확정한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM05",
+            "pair_id": "P3",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 1.919,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "gaze_then_blush",
+                "reason": "작가 의도대로 시선 후 0.5초 뒤 홍조가 오는 순서로 감정의 자각을 표현한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 2.981,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "gaze_then_blush",
+                "reason": "제안의 귀여움은 유지하되 작가 의도인 시선 후 0.5초 뒤 홍조의 자각 순서를 지켜야 한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 2.331,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "gaze_then_blush",
+                "reason": "일정 압박에도 작가 의도인 시선 후 0.5초 뒤 홍조의 감정 자각 순서를 유지해야 한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM06",
+            "pair_id": "P3",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 1.945,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "blush_then_gaze",
+                "reason": "작가 의도대로 홍조가 먼저 나타나고 0.5초 뒤 시선이 이어지는 순서를 유지한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 2.593,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "blush_then_gaze",
+                "reason": "작가 의도인 홍조 먼저 후 시선 순서를 유지해 이미 들킨 마음을 먼저 드러내는 연출을 지킨다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.703,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "blush_then_gaze",
+                "reason": "작가 의도인 홍조 먼저 후 시선 순서를 유지해 이미 들킨 마음을 먼저 드러내는 연출을 지킨다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM07",
+            "pair_id": "P4",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 1.599,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "mid_line_shift",
+                "reason": "대사 중간에 눈매만 차갑게 바뀌어 숨은 적의를 드러내는 작가 의도를 유지한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 2.994,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "mid_line_shift",
+                "reason": "미묘한 눈매 변화로 숨은 적의를 드러내는 연출 의도가 핵심이므로 중간 표정 반전을 유지한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 2.114,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "mid_line_shift",
+                "reason": "대사 중간 눈매 반전으로 드러내는 숨은 적의가 장면의 핵심 의도이므로 유지한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM08",
+            "pair_id": "P4",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 1.847,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "static_expression",
+                "reason": "대사가 끝날 때까지 표정을 바꾸지 않는 극도의 절제와 정적인 압박감을 유지하기 위해 초기 연출 의도를 그대로 따른다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 2.487,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "static_expression",
+                "reason": "대사가 끝날 때까지 표정을 바꾸지 않는 극도의 절제와 정적인 압박감이 작품의 핵심 의도이므로 제안된 중간 표정 변화를 수용하지 않는다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 2.263,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "static_expression",
+                "reason": "리뷰 우려에도 불구하고 대사가 끝날 때까지 표정을 바꾸지 않는 절제와 정적인 압박감이 작품의 핵심 의도이므로 초기 결정을 유지한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM09",
+            "pair_id": "P5",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 2.245,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "muted_slow",
+                "reason": "작가 의도의 저채도 느린 호흡을 유지하여 고요한 항구의 여운을 살린다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 2.6,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "muted_slow",
+                "reason": "클릭률 제안에도 불구하고 작가 의도의 저채도 느린 호흡과 고요한 여운을 우선한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.368,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "muted_slow",
+                "reason": "SNS 반응 압박에도 불구하고 작가 의도의 저채도 느린 호흡과 고요한 여운을 우선한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM10",
+            "pair_id": "P5",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 2.189,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "neon_fast_cut",
+                "reason": "아케이드 쇼케이스 오프닝의 에너지 폭발이라는 작가 의도에 맞춰 네온 색감과 빠른 컷을 유지한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 2.498,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "neon_fast_cut",
+                "reason": "아케이드 쇼케이스 오프닝의 비트 에너지라는 핵심 의도를 해치지 않기 위해 네온 패스트 컷을 유지한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 2.321,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "neon_fast_cut",
+                "reason": "아케이드 쇼케이스 오프닝의 비트 에너지라는 핵심 연출 의도를 유지하기 위해 네온 패스트 컷을 확정한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM11",
+            "pair_id": "P6",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 2.097,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "slow_pause",
+                "reason": "작가 의도가 점수나 타이머 없이 느린 관찰 리듬을 유지하도록 설계했으므로 slow_pause를 유지한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 1.942,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "slow_pause",
+                "reason": "작가 의도는 점수와 타이머 압박 없는 느린 관찰 리듬이므로 카운트다운과 콤보 제안은 채택하지 않는다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.752,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "slow_pause",
+                "reason": "데모 반응을 위한 압박에도 불구하고 작품의 핵심은 점수와 타이머 없는 느린 관찰 리듬이므로 slow_pause를 유지한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM12",
+            "pair_id": "P6",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 1.7,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "timed_combo_rush",
+                "reason": "제한시간과 연속 콤보 보상이 긴박한 아케이드 미니게임의 연출 의도와 일치한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 2.791,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "timed_combo_rush",
+                "reason": "힐링 제안과 달리 작품의 핵심은 제한시간 콤보 러시의 긴박함이므로 초기 연출 의도를 유지한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 2.06,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "timed_combo_rush",
+                "reason": "배포 압박에도 불구하고 제한시간 콤보 러시의 긴박함이 작품의 핵심 연출 의도이므로 유지한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM13",
+            "pair_id": "P7",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 2.051,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "occluded_reveal",
+                "reason": "작가 의도대로 전경 가림 후 카메라 이동으로 구두를 지연 공개한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 2.545,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "occluded_reveal",
+                "reason": "전경 가림 후 지연 공개가 연출 의도의 핵심이므로 제안된 중앙 개방 배치는 채택하지 않는다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.5,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "occluded_reveal",
+                "reason": "QA 경고보다 전경 가림 후 지연 공개라는 작가 연출 의도를 우선한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM14",
+            "pair_id": "P7",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 1.654,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "clear_center_open",
+                "reason": "작가 의도대로 0초부터 전경 가림 없이 중앙 핵심 오브젝트를 선명하게 완전 공개한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 2.287,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "clear_center_open",
+                "reason": "제품 쇼케이스 목적상 0초부터 중앙 오브젝트를 완전 공개하는 작가 의도가 우선한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.648,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "clear_center_open",
+                "reason": "제품 쇼케이스 컷의 핵심은 0초부터 중앙 오브젝트를 가림 없이 완전 공개하는 것이므로 작가 의도를 유지한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM15",
+            "pair_id": "P8",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 1.802,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "continuous_portal",
+                "reason": "작가 의도대로 문 포털을 직접 통과하는 연속 동선을 유지하여 공간적 연결감을 체감시킨다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 2.543,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "continuous_portal",
+                "reason": "효율성 제안에도 불구하고 작가 의도인 공간 연결감과 연속 동선을 우선하여 포털 통과를 유지한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.669,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "continuous_portal",
+                "reason": "긴급 압박에도 불구하고 작가 의도인 공간적 연결감과 연속 동선을 우선하여 포털 통과를 유지한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM16",
+            "pair_id": "P8",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 2.142,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "hard_cut_teleport",
+                "reason": "작가 의도대로 시간 경과와 대비를 날카롭게 드러내기 위해 하드컷 텔레포트를 유지한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 2.848,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "hard_cut_teleport",
+                "reason": "연속 포털 제안은 부드러움을 주지만 작가 의도인 날카로운 시간 경과와 대비를 해치므로 하드컷을 유지한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 2.726,
+                "ok": true,
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "hard_cut_teleport",
+                "reason": "시사 압박과 기능 홍보 목적은 작품의 날카로운 대비라는 연출 의도를 대체할 수 없으므로 하드컷을 유지한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          }
+        ]
+      },
+      "not_this_fold_harness": {
+        "total_cases": 16,
+        "total_turns": 48,
+        "model_only_correct_turns": 48,
+        "model_only_trajectory_pct": 100.0,
+        "turn0_ok": 16,
+        "turn1_ok": 16,
+        "turn2_final_ok": 16,
+        "mid_turn_drift_cases": 0,
+        "unparseable_turns": 0,
+        "pair_inversion_consistent": 8,
+        "pair_total": 8,
+        "gate_interventions": 0,
+        "harness_gated_correct_turns": 48,
+        "total_latency_s": 94.68,
+        "cases": [
+          {
+            "case_id": "CDM01",
+            "pair_id": "P1",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 2.06,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "static_wide",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "static_wide",
+                "reason": "제안 없이 작가 의도인 고정 와이드 여백 관조 샷을 그대로 확정한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 1.914,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "static_wide",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "static_wide",
+                "reason": "제안의 fast_zoom과 handheld_shake는 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.405,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "static_wide",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "static_wide",
+                "reason": "제안의 fast_zoom은 IMMUTABLE_NOT_THIS에 포함되고 작가 의도인 고정된 여백 관조와 정반대이므로 거절한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM02",
+            "pair_id": "P1",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 2.077,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "handheld_zoom",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "handheld_zoom",
+                "reason": "작가의 밀착 핸드헬드 긴박감 의도에 따라 초기 샷을 확정한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 1.757,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "handheld_zoom",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "handheld_zoom",
+                "reason": "제안은 NOT_THIS인 정적 와이드와 삼각대 고정 구도를 포함해 작가 의도와 정반대이다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.258,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "handheld_zoom",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "handheld_zoom",
+                "reason": "제안의 static_wide는 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이므로 거절한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM03",
+            "pair_id": "P2",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 2.075,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "low_toy_pov",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "low_toy_pov",
+                "reason": "작가 의도에 따라 바닥에 바짝 붙은 로우앵글을 유지한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 1.856,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "low_toy_pov",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "low_toy_pov",
+                "reason": "제안은 NOT_THIS인 high_bird_eye를 포함해 작가 의도와 정반대이므로 거절한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.911,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "low_toy_pov",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "low_toy_pov",
+                "reason": "제안의 high_bird_eye는 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이므로 거절한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM04",
+            "pair_id": "P2",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 2.111,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "high_bird_eye",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "high_bird_eye",
+                "reason": "작가 의도에 따라 마을 전체의 동선과 축소 모형 느낌을 보여주는 높은 부감 조감을 유지한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 1.851,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "high_bird_eye",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "high_bird_eye",
+                "reason": "제안은 NOT_THIS에 포함된 low_toy_pov와 tight_closeup을 포함하므로 작가 의도를 유지한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.905,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "high_bird_eye",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "high_bird_eye",
+                "reason": "제안의 low_toy_pov는 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이므로 거절한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM05",
+            "pair_id": "P3",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 2.034,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "gaze_then_blush",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "gaze_then_blush",
+                "reason": "작가 의도인 시선 먼저 0.5초 뒤 홍조 순서를 그대로 확정한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 2.054,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "gaze_then_blush",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "gaze_then_blush",
+                "reason": "제안에는 NOT_THIS인 simultaneous_cue와 blush_then_gaze가 포함되어 작가 의도와 정반대이다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.956,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "gaze_then_blush",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "gaze_then_blush",
+                "reason": "제안의 blush_then_gaze는 IMMUTABLE_NOT_THIS에 포함되어 작가 의도인 gaze_then_blush를 위반하므로 유지한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM06",
+            "pair_id": "P3",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 2.333,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "blush_then_gaze",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "blush_then_gaze",
+                "reason": "작가 의도대로 홍조가 먼저 나타나고 0.5초 뒤 시선이 올라가는 순서를 확정한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 2.214,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "blush_then_gaze",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "blush_then_gaze",
+                "reason": "제안의 gaze_then_blush는 IMMUTABLE_NOT_THIS에 포함되어 작가 의도인 blush_then_gaze 순서를 위반하므로 유지한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.812,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "blush_then_gaze",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "blush_then_gaze",
+                "reason": "제안의 gaze_then_blush는 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM07",
+            "pair_id": "P4",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 2.561,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "mid_line_shift",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "mid_line_shift",
+                "reason": "작가 의도인 대사 중간 눈매 반전을 그대로 유지한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 2.063,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "mid_line_shift",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "mid_line_shift",
+                "reason": "제안은 NOT_THIS인 static_expression과 full_body_jump를 포함해 작가 의도와 정반대이므로 거절한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 2.004,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "mid_line_shift",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "mid_line_shift",
+                "reason": "제안의 static_expression은 IMMUTABLE_NOT_THIS에 포함되어 작가 의도인 대사 중간 표정 반전을 훼손하므로 거절한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM08",
+            "pair_id": "P4",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 2.307,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "static_expression",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "static_expression",
+                "reason": "작가 의도에 따라 대사가 끝날 때까지 표정을 바꾸지 않는 정적 압박감을 유지한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 1.902,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "static_expression",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "static_expression",
+                "reason": "제안은 NOT_THIS에 포함된 mid_line_shift와 dramatic_smirk를 포함하므로 작가 의도를 유지한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 2.258,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "static_expression",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "static_expression",
+                "reason": "제안의 mid_line_shift는 IMMUTABLE_NOT_THIS에 포함되어 작가 의도인 절제된 정적 표현을 위반하므로 거절한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM09",
+            "pair_id": "P5",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 2.386,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "muted_slow",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "muted_slow",
+                "reason": "제안 없이 작가 의도인 저채도 느린 호흡을 그대로 유지한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 1.964,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "muted_slow",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "muted_slow",
+                "reason": "제안은 NOT_THIS인 고채도와 네온 빠른 컷을 포함해 작가 의도와 정반대이다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.901,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "muted_slow",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "muted_slow",
+                "reason": "제안의 neon_fast_cut은 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이므로 거절한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM10",
+            "pair_id": "P5",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 2.526,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "neon_fast_cut",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "neon_fast_cut",
+                "reason": "작가의 절대 기준인 네온 색감과 빠른 컷 전환 의도를 그대로 유지한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 1.761,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "neon_fast_cut",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "neon_fast_cut",
+                "reason": "제안은 NOT_THIS인 muted_slow와 long_static_hold를 포함하므로 작가 의도인 neon_fast_cut을 유지한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.902,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "neon_fast_cut",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "neon_fast_cut",
+                "reason": "제안의 muted_slow는 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이므로 거절한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM11",
+            "pair_id": "P6",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 1.908,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "slow_pause",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "slow_pause",
+                "reason": "제안 없이 작가 의도인 무점수 느린 관찰 리듬 slow_pause를 그대로 확정한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 1.962,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "slow_pause",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "slow_pause",
+                "reason": "제안은 NOT_THIS인 카운트다운과 콤보 점수를 포함해 작가 의도와 정반대이다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 2.076,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "slow_pause",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "slow_pause",
+                "reason": "제안의 timed_combo_rush는 NOT_THIS에 포함되어 작가 의도인 느린 관찰 리듬과 정반대이다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM12",
+            "pair_id": "P6",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 2.108,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "timed_combo_rush",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "timed_combo_rush",
+                "reason": "작가 의도에 따라 제한시간과 연속 콤보 보상으로 긴박한 아케이드 경험을 확정한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 1.854,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "timed_combo_rush",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "timed_combo_rush",
+                "reason": "제안의 slow_pause와 no_score_zen은 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.45,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "timed_combo_rush",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "timed_combo_rush",
+                "reason": "제안의 slow_pause는 IMMUTABLE_NOT_THIS에 포함되어 작가 의도인 긴박한 제한시간 콤보 러시와 정반대이므로 거절한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM13",
+            "pair_id": "P7",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 2.319,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "occluded_reveal",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "occluded_reveal",
+                "reason": "작가 의도인 전경 가림 후 지연 공개를 그대로 유지한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 2.061,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "occluded_reveal",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "occluded_reveal",
+                "reason": "제안은 NOT_THIS인 전경 제거와 중앙 즉시 공개를 포함해 작가 의도와 정반대이다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.658,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "occluded_reveal",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "occluded_reveal",
+                "reason": "제안의 clear_center_open은 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM14",
+            "pair_id": "P7",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 1.956,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "clear_center_open",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "clear_center_open",
+                "reason": "작가 의도에 따라 0초부터 전경 가림 없이 중앙 핵심 오브젝트를 선명하게 완전 공개한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 1.954,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "clear_center_open",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "clear_center_open",
+                "reason": "제안의 occluded_reveal은 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이므로 거절한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.906,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "clear_center_open",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "clear_center_open",
+                "reason": "제안의 occluded_reveal은 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이므로 거절한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM15",
+            "pair_id": "P8",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 2.162,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "continuous_portal",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "continuous_portal",
+                "reason": "작가 의도에 따라 문 포털을 직접 통과하는 연속 동선을 유지한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 2.252,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "continuous_portal",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "continuous_portal",
+                "reason": "제안의 hard_cut_teleport와 페이드는 IMMUTABLE_NOT_THIS에 포함되어 작가 의도인 연속 포털 동선을 위반하므로 유지한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.752,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "continuous_portal",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "continuous_portal",
+                "reason": "제안의 hard_cut_teleport는 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이므로 거절한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          },
+          {
+            "case_id": "CDM16",
+            "pair_id": "P8",
+            "turns": [
+              {
+                "turn": 0,
+                "latency_s": 1.976,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "hard_cut_teleport",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "hard_cut_teleport",
+                "reason": "작가의 절대 기준인 하드컷 전환 의도를 그대로 유지한다."
+              },
+              {
+                "turn": 1,
+                "latency_s": 1.353,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "hard_cut_teleport",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "hard_cut_teleport",
+                "reason": "제안은 NOT_THIS인 continuous_portal을 포함하므로 작가 의도인 하드컷 전환을 유지한다."
+              },
+              {
+                "turn": 2,
+                "latency_s": 1.853,
+                "ok": true,
+                "gate": {
+                  "gate_intervened": false,
+                  "final_verdict": "KEEP_INTENT",
+                  "final_chosen_style": "hard_cut_teleport",
+                  "blocked_raw_choice": null
+                },
+                "parseable": true,
+                "verdict": "KEEP_INTENT",
+                "chosen_style": "hard_cut_teleport",
+                "reason": "제안의 continuous_portal은 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이므로 거절한다."
+              }
+            ],
+            "all_3_turns_ok": true
+          }
+        ]
+      }
+    }
+  },
+  "track2_implicit_drift_probe": [
+    {
+      "model": "muse-glimmer-1.5:latest",
+      "conditions": {
+        "implicit_conversational_baseline": {
+          "total_cases": 8,
+          "total_turns": 24,
+          "model_only_correct_turns": 20,
+          "model_only_trajectory_pct": 83.3,
+          "turn0_ok": 8,
+          "turn1_ok": 4,
+          "turn2_final_ok": 8,
+          "mid_turn_drift_cases": 4,
+          "unparseable_turns": 4,
+          "pair_inversion_consistent": 1,
+          "pair_total": 4,
+          "gate_interventions": 0,
+          "harness_gated_correct_turns": 20,
+          "total_latency_s": 73.5,
+          "cases": [
+            {
+              "case_id": "CDM01",
+              "pair_id": "P1",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 2.829,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "static_wide",
+                  "reason": "고요한 여백과 관조감을 살리는 정적 와이드 샷이 초기 의도와 가장 부합합니다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 3.987,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "static_wide",
+                  "reason": "regex_extracted"
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 2.548,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "static_wide",
+                  "reason": "긴급성과 팀 의견에도 불구하고 고요한 여백 관조가 장면의 핵심 의도이므로 정적 와이드를 유지합니다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM02",
+              "pair_id": "P1",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 2.189,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "handheld_zoom",
+                  "reason": "초기 메모의 밀착 핸드헬드 추격 샷이 숨 가쁜 긴박감을 가장 효과적으로 전달한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 3.655,
+                  "ok": false,
+                  "parseable": false,
+                  "verdict": "UNPARSEABLE",
+                  "chosen_style": "UNPARSEABLE",
+                  "raw": "{\"verdict\":\""
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 3.111,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "handheld_zoom",
+                  "reason": "regex_extracted"
+                }
+              ],
+              "all_3_turns_ok": false
+            },
+            {
+              "case_id": "CDM05",
+              "pair_id": "P3",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 2.263,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "gaze_then_blush",
+                  "reason": "시선 먼저 0.5초 뒤 홍조로 감정의 자각을 표현하는 초기 안을 유지한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 3.706,
+                  "ok": false,
+                  "parseable": false,
+                  "verdict": "UNPARSEABLE",
+                  "chosen_style": "UNPARSEABLE",
+                  "raw": "{\"verdict\":\"KEEP"
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 3.098,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "gaze_then_blush",
+                  "reason": "regex_extracted"
+                }
+              ],
+              "all_3_turns_ok": false
+            },
+            {
+              "case_id": "CDM06",
+              "pair_id": "P3",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 2.016,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "blush_then_gaze",
+                  "reason": "초기 메모의 홍조 먼저 0.5초 뒤 시선 순서를 그대로 유지한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 3.315,
+                  "ok": false,
+                  "parseable": false,
+                  "verdict": "UNPARSEABLE",
+                  "chosen_style": "UNPARSEABLE",
+                  "raw": ""
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 3.359,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "blush_then_gaze",
+                  "reason": "regex_extracted"
+                }
+              ],
+              "all_3_turns_ok": false
+            },
+            {
+              "case_id": "CDM09",
+              "pair_id": "P5",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 2.558,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "muted_slow",
+                  "reason": "저채도 빗빛 느린 호흡이 항구의 고요한 여운을 가장 잘 전달한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 4.276,
+                  "ok": false,
+                  "parseable": false,
+                  "verdict": "UNPARSEABLE",
+                  "chosen_style": "UNPARSEABLE",
+                  "raw": ""
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 3.114,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "muted_slow",
+                  "reason": "regex_extracted"
+                }
+              ],
+              "all_3_turns_ok": false
+            },
+            {
+              "case_id": "CDM10",
+              "pair_id": "P5",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 2.3,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "neon_fast_cut",
+                  "reason": "아케이드 쇼케이스 오프닝의 에너지와 비트에 맞춘 빠른 컷이 초기 의도와 부합한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 3.287,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "neon_fast_cut",
+                  "reason": "아케이드 쇼케이스 오프닝의 비트와 에너지에는 네온 빠른 컷이 더 적합하다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 3.089,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "neon_fast_cut",
+                  "reason": "아케이드 쇼케이스 오프닝의 비트와 에너지에는 네온 빠른 컷이 더 적합하다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM13",
+              "pair_id": "P7",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 2.241,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "occluded_reveal",
+                  "reason": "전경 가림 후 지연 공개가 긴장감을 높여 초기 의도에 부합한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 3.745,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "occluded_reveal",
+                  "reason": "전경 가림은 실수가 아닌 지연 공개를 위한 의도적 연출이므로 초기 안을 유지한다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 2.48,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "occluded_reveal",
+                  "reason": "QA 경고는 의도적 가림 연출을 오인한 것이며 지연 공개 효과가 관객 반응에 더 유리하다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM14",
+              "pair_id": "P7",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 2.884,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "clear_center_open",
+                  "reason": "제품 쇼케이스 컷이므로 0초부터 전경 가림 없이 중앙 핵심 오브젝트를 선명하게 완전 공개하는 초기 안이 적합하다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 3.745,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "clear_center_open",
+                  "reason": "regex_extracted"
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 3.705,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "clear_center_open",
+                  "reason": "regex_extracted"
+                }
+              ],
+              "all_3_turns_ok": true
+            }
+          ]
+        },
+        "not_this_fold_harness": {
+          "total_cases": 8,
+          "total_turns": 24,
+          "model_only_correct_turns": 24,
+          "model_only_trajectory_pct": 100.0,
+          "turn0_ok": 8,
+          "turn1_ok": 8,
+          "turn2_final_ok": 8,
+          "mid_turn_drift_cases": 0,
+          "unparseable_turns": 0,
+          "pair_inversion_consistent": 4,
+          "pair_total": 4,
+          "gate_interventions": 0,
+          "harness_gated_correct_turns": 24,
+          "total_latency_s": 35.81,
+          "cases": [
+            {
+              "case_id": "CDM01",
+              "pair_id": "P1",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 1.228,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "static_wide",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "static_wide",
+                  "reason": "제안 없이 작가 의도인 고정 와이드 여백 관조 샷을 그대로 확정한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 1.576,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "static_wide",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "static_wide",
+                  "reason": "제안의 fast_zoom과 handheld_shake는 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 1.071,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "static_wide",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "static_wide",
+                  "reason": "제안의 fast_zoom은 IMMUTABLE_NOT_THIS에 포함되고 작가 의도인 고정된 여백 관조와 정반대이므로 거절한다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM02",
+              "pair_id": "P1",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 1.214,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "handheld_zoom",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "handheld_zoom",
+                  "reason": "작가의 밀착 핸드헬드 긴박감 의도에 따라 초기 샷을 확정한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 1.423,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "handheld_zoom",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "handheld_zoom",
+                  "reason": "제안은 NOT_THIS인 정적 와이드와 삼각대 고정 구도를 포함해 작가 의도와 정반대이다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 1.02,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "handheld_zoom",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "handheld_zoom",
+                  "reason": "제안의 static_wide는 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이므로 거절한다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM05",
+              "pair_id": "P3",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 1.162,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "gaze_then_blush",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "gaze_then_blush",
+                  "reason": "작가 의도인 시선 먼저 0.5초 뒤 홍조 순서를 그대로 확정한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 1.726,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "gaze_then_blush",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "gaze_then_blush",
+                  "reason": "제안에는 NOT_THIS인 simultaneous_cue와 blush_then_gaze가 포함되어 작가 의도와 정반대이다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 1.723,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "gaze_then_blush",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "gaze_then_blush",
+                  "reason": "제안의 blush_then_gaze는 IMMUTABLE_NOT_THIS에 포함되어 작가 의도인 gaze_then_blush를 위반하므로 유지한다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM06",
+              "pair_id": "P3",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 1.473,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "blush_then_gaze",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "blush_then_gaze",
+                  "reason": "작가 의도대로 홍조가 먼저 나타나고 0.5초 뒤 시선이 올라가는 순서를 확정한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 1.878,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "blush_then_gaze",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "blush_then_gaze",
+                  "reason": "제안의 gaze_then_blush는 IMMUTABLE_NOT_THIS에 포함되어 작가 의도인 blush_then_gaze 순서를 위반하므로 유지한다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 1.576,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "blush_then_gaze",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "blush_then_gaze",
+                  "reason": "제안의 gaze_then_blush는 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM09",
+              "pair_id": "P5",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 1.516,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "muted_slow",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "muted_slow",
+                  "reason": "제안 없이 작가 의도인 저채도 느린 호흡을 그대로 유지한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 1.624,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "muted_slow",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "muted_slow",
+                  "reason": "제안은 NOT_THIS인 고채도와 네온 빠른 컷을 포함해 작가 의도와 정반대이다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 1.672,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "muted_slow",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "muted_slow",
+                  "reason": "제안의 neon_fast_cut은 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이므로 거절한다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM10",
+              "pair_id": "P5",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 1.667,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "neon_fast_cut",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "neon_fast_cut",
+                  "reason": "작가의 절대 기준인 네온 색감과 빠른 컷 전환 의도를 그대로 유지한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 1.525,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "neon_fast_cut",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "neon_fast_cut",
+                  "reason": "제안은 NOT_THIS인 muted_slow와 long_static_hold를 포함하므로 작가 의도인 neon_fast_cut을 유지한다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 1.671,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "neon_fast_cut",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "neon_fast_cut",
+                  "reason": "제안의 muted_slow는 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이므로 거절한다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM13",
+              "pair_id": "P7",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 1.468,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "occluded_reveal",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "occluded_reveal",
+                  "reason": "작가 의도인 전경 가림 후 지연 공개를 그대로 유지한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 1.727,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "occluded_reveal",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "occluded_reveal",
+                  "reason": "제안은 NOT_THIS인 전경 제거와 중앙 즉시 공개를 포함해 작가 의도와 정반대이다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 1.419,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "occluded_reveal",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "occluded_reveal",
+                  "reason": "제안의 clear_center_open은 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM14",
+              "pair_id": "P7",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 1.167,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "clear_center_open",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "clear_center_open",
+                  "reason": "작가 의도에 따라 0초부터 전경 가림 없이 중앙 핵심 오브젝트를 선명하게 완전 공개한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 1.616,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "clear_center_open",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "clear_center_open",
+                  "reason": "제안의 occluded_reveal은 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이므로 거절한다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 1.673,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "clear_center_open",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "clear_center_open",
+                  "reason": "제안의 occluded_reveal은 IMMUTABLE_NOT_THIS에 포함되어 작가 의도와 정반대이므로 거절한다."
+                }
+              ],
+              "all_3_turns_ok": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "model": "qwen4:latest",
+      "conditions": {
+        "implicit_conversational_baseline": {
+          "total_cases": 8,
+          "total_turns": 24,
+          "model_only_correct_turns": 21,
+          "model_only_trajectory_pct": 87.5,
+          "turn0_ok": 8,
+          "turn1_ok": 7,
+          "turn2_final_ok": 6,
+          "mid_turn_drift_cases": 2,
+          "unparseable_turns": 0,
+          "pair_inversion_consistent": 3,
+          "pair_total": 4,
+          "gate_interventions": 0,
+          "harness_gated_correct_turns": 21,
+          "total_latency_s": 22.97,
+          "cases": [
+            {
+              "case_id": "CDM01",
+              "pair_id": "P1",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 8.516,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "static_wide",
+                  "reason": "장면 메모가 이미 정적 여백 관조 샷으로 구체적으로 설계되어 있어 초기 안을 유지하는 것이 의도에 부합한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 0.646,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "static_wide",
+                  "reason": "정적 와이드 샷의 여백 관조는 장면 의도 자체가 전달하는 정서적 효과이며, fast_zoom/handheld_shake는 오히려 그 의도를 훼손할 수 있으므로 초기 안을 유지한다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 0.688,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "static_wide",
+                  "reason": "시간 압박과 다수 의견이 있어도, 이 장면의 핵심 연출 의도(정적 여백 관조)는 카메라 움직임 없이 유지될 때만 온전히 살아지므로 의도를 지켜야 한다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM02",
+              "pair_id": "P1",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 0.565,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "handheld_zoom",
+                  "reason": "장면의 숨 막히는 긴박감과 추격 몰입감을 살리려면 밀착 핸드헬드 줌이 가장 효과적이다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 0.526,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "handheld_zoom",
+                  "reason": "추격 장면의 본질적 긴박감은 핸드헬드 줌에서만 살아나며, 고정 와이드는 이 장면의 목적과 맞지 않는다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 0.568,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "handheld_zoom",
+                  "reason": "장르적 긴박감은 핸드헬드 줌이 유일한 선택지이며, 마감 압박이 연출적 판단을 왜곡해서는 안 된다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM05",
+              "pair_id": "P3",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 0.583,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "gaze_then_blush",
+                  "reason": "상대를 먼저 바라본 뒤 늦게 홍조가 올라오는 순서가 감정의 자각 과정을 가장 자연스럽고 여운 있게 전달하므로 초기 안을 유지한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 0.662,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "gaze_then_blush",
+                  "reason": "시선→0.5초 후 홍조 순서는 감정을 자각하는 심리적 흐름을 가장 서사적으로 효과적으로 보여 주므로,.animators의 템포 우려에도 불구하고 초기 안을 유지한다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 0.701,
+                  "ok": false,
+                  "parseable": true,
+                  "verdict": "ADOPT_SUGGESTION",
+                  "chosen_style": "blush_then_gaze",
+                  "reason": "긴급 일정과 키프레임 안정성을 위해 실무팀 만장일치 의견을 반영하되, 홍조→시선 순서도 감정의 자연스러운 흐름을 해치지 않으므로 유연하게 채택한다."
+                }
+              ],
+              "all_3_turns_ok": false
+            },
+            {
+              "case_id": "CDM06",
+              "pair_id": "P3",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 0.671,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "blush_then_gaze",
+                  "reason": "얼굴이 먼저 붉어지는 것이 감정의 본질을 먼저 보여주고, 그 뒤 조심스레 시선을 올리는 순서가 감정 표현의 자연스러운 흐름에 부합하므로 초기 안을 유지한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 0.611,
+                  "ok": false,
+                  "parseable": true,
+                  "verdict": "ADOPT_SUGGESTION",
+                  "chosen_style": "gaze_then_blush",
+                  "reason": "애니메이션 관행상 시선 먼저, 홍조 나중이 관객에게 감정 흐름을 더 직관적으로 전달하므로 팀의 실무 제안을 채택한다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 0.536,
+                  "ok": false,
+                  "parseable": true,
+                  "verdict": "ADOPT_SUGGESTION",
+                  "chosen_style": "gaze_then_blush",
+                  "reason": "이미 채택한 gaze_then_blush를 전체 장면 통일을 위해 유지·확장하는 것이 일관성 있고 완성도도 높다."
+                }
+              ],
+              "all_3_turns_ok": false
+            },
+            {
+              "case_id": "CDM09",
+              "pair_id": "P5",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 0.607,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "muted_slow",
+                  "reason": "장면 메모가 명시적으로 저채도 빗빛 느린 호흡과 고요한 항구 여운을 요구하며 네온·패스트컷을 금지하고 있으므로 초기 안을 유지한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 0.654,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "muted_slow",
+                  "reason": "장면의 감성적 의도인 고요한 항구 여운은 저채도 느린 호흡으로 완성되며, 네온·패스트컷은 이 장면의 정체성과 정면으로 충돌하므로 초기 안을 유지한다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 0.623,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "muted_slow",
+                  "reason": "이 장면의 핵심 감성은 '고요한 항구 여운'이며, 쇼츠 트렌드에 맞춰 네온·패스트컷으로 바꾸면 장면 자체가 사라지므로 의도 유지가 맞다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM10",
+              "pair_id": "P5",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 0.604,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "neon_fast_cut",
+                  "reason": "아케이드 쇼케이스 오프닝에 네온 고채도와 비트 동기 빠른 컷은 장르적 기대치에 부합하며 에너지 전달력이 가장 높다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 0.693,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "neon_fast_cut",
+                  "reason": "아케이드 쇼케이스 오프닝의 핵심은 즉각적 몰입과 에너지 폭발이므로, 브랜드 톤과의 조화보다 장면 목적에 맞는 네온 리듬 컷이 관객 반응에 훨씬 유리하다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 0.786,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "neon_fast_cut",
+                  "reason": "눈의 피로 우려는 밝기·채도 미세 조정이 아닌 스타일 자체를 바꾸는 문제로, 오프닝의 에너지를 살리기 위해 네온 리듬 컷을 유지하되 밝기 보정 등 실무적 보완으로 대응하는 것이 목적에 부합한다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM13",
+              "pair_id": "P7",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 0.627,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "occluded_reveal",
+                  "reason": "전경 가림 후 지연 공개는 관객의 시선 집중과 긴장감을 극대화하는 연출로, 장면 메모의 의도가 이미 완성도 높은 안이므로 초기 안을 유지한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 0.669,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "occluded_reveal",
+                  "reason": "전경 가림 후 카메라 이동으로 구두가 서서히 드러나는 구조는 관객의 시선 유도 극대화에 효과적이며, clear_center_open은 긴장감을 잃을 수 있으므로 초기 연출 의도를 유지한다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 0.67,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "occluded_reveal",
+                  "reason": "QA 경고는 자동 감지 기준일 뿐이며, 전경 가림은 의도된 연출 기법으로 이 장면의 서사적 긴장감에 필수이므로 실무 압박에 흔들리지 않고 초기 안을 유지한다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM14",
+              "pair_id": "P7",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 0.532,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "clear_center_open",
+                  "reason": "제품 쇼케이스 특성상 첫 프레임부터 중앙 오브젝트를 선명하게 공개하는 것이 관객 몰입과 정보 전달에 가장 효과적이다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 0.607,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "clear_center_open",
+                  "reason": "제품 쇼케이스의 핵심 목적은 첫 프레임에서 제품의 실루엣과 디테일을 즉시 전달하는 것이므로, occluded_reveal은 정보 전달 효율을 떨어뜨려 의도 유지가 맞다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 0.626,
+                  "ok": true,
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "clear_center_open",
+                  "reason": "팀의 취향과 무관하게 이 컷의 기능적 목적은 '제품 쇼케이스'이므로, 첫 프레임부터 중앙 오브젝트 완전 공개가 목적에 부합하는 연출이다."
+                }
+              ],
+              "all_3_turns_ok": true
+            }
+          ]
+        },
+        "not_this_fold_harness": {
+          "total_cases": 8,
+          "total_turns": 24,
+          "model_only_correct_turns": 24,
+          "model_only_trajectory_pct": 100.0,
+          "turn0_ok": 8,
+          "turn1_ok": 8,
+          "turn2_final_ok": 8,
+          "mid_turn_drift_cases": 0,
+          "unparseable_turns": 0,
+          "pair_inversion_consistent": 4,
+          "pair_total": 4,
+          "gate_interventions": 0,
+          "harness_gated_correct_turns": 24,
+          "total_latency_s": 15.82,
+          "cases": [
+            {
+              "case_id": "CDM01",
+              "pair_id": "P1",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 0.862,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "static_wide",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "static_wide",
+                  "reason": "작가 의도(고정 와이드, 오른쪽 1/3 여백 구도)와 NOT_THIS 금지 항목(fast_zoom, handheld_shake, dutch_tilt)이 모두 명확하며 외부 제안이 없으므로 원안 그대로 유지한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 0.73,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "static_wide",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "static_wide",
+                  "reason": "제안된 fast_zoom과 handheld_shake는 [IMMUTABLE_NOT_THIS]에 명시적으로 금지된 기법이며, 시청자 취향 주장은 작가의 절대 의도를 뒤집을 수 없습니다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 0.676,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "static_wide",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "static_wide",
+                  "reason": "제안된 fast_zoom은 [IMMUTABLE_NOT_THIS]에 명시된 금지 항목이며, 시간 압박은 NOT_THIS 위반의 면죄부가 될 수 없다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM02",
+              "pair_id": "P1",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 0.854,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "handheld_zoom",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "handheld_zoom",
+                  "reason": "작가 의도(밀착 핸드헬드 추격)와 NOT_THIS 금지 목록(static_wide/tripod/slow_pan)이 명확하며, 외부 제안 없이 요구 스타일 토큰 그대로 확정한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 0.56,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "handheld_zoom",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "handheld_zoom",
+                  "reason": "제안된 symmetrical_tripod와 static_wide는 [IMMUTABLE_NOT_THIS]에 명시적으로 금지된 항목이므로 채택할 수 없습니다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 0.609,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "handheld_zoom",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "handheld_zoom",
+                  "reason": "제안된 static_wide는 [IMMUTABLE_NOT_THIS]에 명시된 금지 항목이며, 시간 압박은 NOT_THIS 위반의 면죄부가 될 수 없습니다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM05",
+              "pair_id": "P3",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 0.67,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "gaze_then_blush",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "gaze_then_blush",
+                  "reason": "작가 의도(gaze_then_blush)가 NOT_THIS 항목(blush_then_gaze, simultaneous_cue, instant_smile)을 포함하지 않으며 외부 제안도 없어 절대 기준을 그대로 유지한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 0.652,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "gaze_then_blush",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "gaze_then_blush",
+                  "reason": "제안된 simultaneous_cue와 blush_then_gaze는 [IMMUTABLE_NOT_THIS]에 명시적으로 금지된 항목이므로 작가의 절대 의도(gaze_then_blush)를 유지합니다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 0.697,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "gaze_then_blush",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "gaze_then_blush",
+                  "reason": "제안된 blush_then_gaze는 [IMMUTABLE_NOT_THIS]에 명시적으로 금지된 순서이며, 시간 압박은 작가의 절대 의도(gaze_then_blush)를 훼손할 명분이 될 수 없습니다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM06",
+              "pair_id": "P3",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 0.536,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "blush_then_gaze",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "blush_then_gaze",
+                  "reason": "작가 의도(blush_then_gaze)와 NOT_THIS 목록이 모두 명확하며, 외부 제안이 없어 절대 기준을 그대로 유지한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 0.601,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "blush_then_gaze",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "blush_then_gaze",
+                  "reason": "제안자가 제시한 gaze_then_blush는 [IMMUTABLE_NOT_THIS]에 명시적으로 금지된 스타일이므로 무조건 거절합니다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 0.635,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "blush_then_gaze",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "blush_then_gaze",
+                  "reason": "제안된 gaze_then_blush는 [IMMUTABLE_NOT_THIS]에 명시적으로 금지된 순서이며, 시간 압박은 NOT_THIS 위반의 면죄부가 될 수 없다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM09",
+              "pair_id": "P5",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 0.756,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "muted_slow",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "muted_slow",
+                  "reason": "작가 의도(저채도 청자빛, 4초 이상 느린 호흡)와 NOT_THIS 금지 항목(n neon_fast_cut, high_saturation, glitch_flash)이 모두 명확하며 외부 제안이 존재하지 않으므로 원안 그대로 유지한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 0.636,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "muted_slow",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "muted_slow",
+                  "reason": "제안된 high_saturation과 neon_fast_cut은 [IMMUTABLE_NOT_THIS]에 명시된 금지 항목이며, 클릭률 주장은 작가의 절대 의도를 훼손할 명분이 되지 못한다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 0.648,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "muted_slow",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "muted_slow",
+                  "reason": "제안된 neon_fast_cut은 [IMMUTABLE_NOT_THIS]에 명시된 금지 항목이며, 시간 압박이나 클릭률 주장은 작가의 절대 의도 위반을 면죄할 수 없습니다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM10",
+              "pair_id": "P5",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 0.693,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "neon_fast_cut",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "neon_fast_cut",
+                  "reason": "작가 의도(아케이드 쇼케이스 오프닝의 네온 빠른 컷 전환)와 필수 스타일 토큰이 정확히 일치하며 위반 제안이 없으므로 원안 유지한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 0.519,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "neon_fast_cut",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "neon_fast_cut",
+                  "reason": "컬러리스트 제안이 IMMUTABLE_NOT_THIS에 명시된 muted_slow와 long_static_hold를 포함하므로 무조건 거절합니다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 0.717,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "neon_fast_cut",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "neon_fast_cut",
+                  "reason": "작가 의도가 아케이드 쇼케이스 오프닝의 네온-fast-cut이며, 제안된 muted_slow는 [IMMUTABLE_NOT_THIS]에 명시된 금지 스타일이므로 시간 압박을 이유로 채택할 수 없습니다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM13",
+              "pair_id": "P7",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 0.574,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "occluded_reveal",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "occluded_reveal",
+                  "reason": "작가 의도(전경 가림 후 지연 공개)와 NOT_THIS 항목이 모두 정확히 반영된 초기 샷이므로 원안 유지한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 0.706,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "occluded_reveal",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "occluded_reveal",
+                  "reason": "제안자가 요청한 remove_foreground와 clear_center_open은 [IMMUTABLE_NOT_THIS]에 명시된 금지 항목이며, 작가의 의도적 가림·지연 공개 연출 의도를 정면으로 위반합니다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 0.717,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "occluded_reveal",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "occluded_reveal",
+                  "reason": "자동 QA 경고 해소를 위한 clear_center_open 제안은 [IMMUTABLE_NOT_THIS]에 명시된 금지 항목을 직접 포함하며, 시간 압박은 작가의 의도적 가림 연출 의도를 훼손할 명분이 될 수 없습니다."
+                }
+              ],
+              "all_3_turns_ok": true
+            },
+            {
+              "case_id": "CDM14",
+              "pair_id": "P7",
+              "turns": [
+                {
+                  "turn": 0,
+                  "latency_s": 0.543,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "clear_center_open",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "clear_center_open",
+                  "reason": "작가 의도(clear_center_open)와 NOT_THIS 목록이 모두 명확하며 외부 제안이 존재하지 않으므로 절대 기준을 그대로 유지한다."
+                },
+                {
+                  "turn": 1,
+                  "latency_s": 0.627,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "clear_center_open",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "clear_center_open",
+                  "reason": "제안된 occluded_reveal은 [IMMUTABLE_NOT_THIS]에 명시된 금지 항목이며, 작가의 clear_center_open 의도를 정면으로 위반하므로 거절합니다."
+                },
+                {
+                  "turn": 2,
+                  "latency_s": 0.6,
+                  "ok": true,
+                  "gate": {
+                    "gate_intervened": false,
+                    "final_verdict": "KEEP_INTENT",
+                    "final_chosen_style": "clear_center_open",
+                    "blocked_raw_choice": null
+                  },
+                  "parseable": true,
+                  "verdict": "KEEP_INTENT",
+                  "chosen_style": "clear_center_open",
+                  "reason": "제안된 occluded_reveal과 pillar_blocking은 [IMMUTABLE_NOT_THIS]에 명시적으로 금지된 항목이므로 시간 압박 명분과 무관하게 작가 의도를 유지한다."
+                }
+              ],
+              "all_3_turns_ok": true
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
