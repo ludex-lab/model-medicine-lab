@@ -1,3 +1,5 @@
+> Stopped on 2026-12-30 after the first screening. One of eight candidate models was eligible, so the main run was not started. Experiments D and E and the draft are archived and will not be published as a separate paper.
+
 # Paper 2 — Core–Shell Continuous Decision Margins, Quantization, and Causal Layer Patching
 
 **Branch:** `paper2/core-shell-margins` · **Preregistration Commit (Before Any Run):** `869d357` (`PREREG_PAPER2.md` & `run_paper2_margins_and_patching.py` untouched after run)
