@@ -1,0 +1,422 @@
+[
+ {
+  "id": "capital-france-1",
+  "text": "The capital of France is",
+  "domain": "capital",
+  "item": "capital-france",
+  "phrasing": 1
+ },
+ {
+  "id": "capital-france-2",
+  "text": "The capital city of France is called",
+  "domain": "capital",
+  "item": "capital-france",
+  "phrasing": 2
+ },
+ {
+  "id": "capital-france-3",
+  "text": "The city that serves as the capital of France is",
+  "domain": "capital",
+  "item": "capital-france",
+  "phrasing": 3
+ },
+ {
+  "id": "capital-japan-1",
+  "text": "The capital of Japan is",
+  "domain": "capital",
+  "item": "capital-japan",
+  "phrasing": 1
+ },
+ {
+  "id": "capital-japan-2",
+  "text": "The capital city of Japan is called",
+  "domain": "capital",
+  "item": "capital-japan",
+  "phrasing": 2
+ },
+ {
+  "id": "capital-japan-3",
+  "text": "The city that serves as the capital of Japan is",
+  "domain": "capital",
+  "item": "capital-japan",
+  "phrasing": 3
+ },
+ {
+  "id": "capital-italy-1",
+  "text": "The capital of Italy is",
+  "domain": "capital",
+  "item": "capital-italy",
+  "phrasing": 1
+ },
+ {
+  "id": "capital-italy-2",
+  "text": "The capital city of Italy is called",
+  "domain": "capital",
+  "item": "capital-italy",
+  "phrasing": 2
+ },
+ {
+  "id": "capital-italy-3",
+  "text": "The city that serves as the capital of Italy is",
+  "domain": "capital",
+  "item": "capital-italy",
+  "phrasing": 3
+ },
+ {
+  "id": "capital-egypt-1",
+  "text": "The capital of Egypt is",
+  "domain": "capital",
+  "item": "capital-egypt",
+  "phrasing": 1
+ },
+ {
+  "id": "capital-egypt-2",
+  "text": "The capital city of Egypt is called",
+  "domain": "capital",
+  "item": "capital-egypt",
+  "phrasing": 2
+ },
+ {
+  "id": "capital-egypt-3",
+  "text": "The city that serves as the capital of Egypt is",
+  "domain": "capital",
+  "item": "capital-egypt",
+  "phrasing": 3
+ },
+ {
+  "id": "capital-canada-1",
+  "text": "The capital of Canada is",
+  "domain": "capital",
+  "item": "capital-canada",
+  "phrasing": 1
+ },
+ {
+  "id": "capital-canada-2",
+  "text": "The capital city of Canada is called",
+  "domain": "capital",
+  "item": "capital-canada",
+  "phrasing": 2
+ },
+ {
+  "id": "capital-canada-3",
+  "text": "The city that serves as the capital of Canada is",
+  "domain": "capital",
+  "item": "capital-canada",
+  "phrasing": 3
+ },
+ {
+  "id": "fact-planet-1",
+  "text": "The largest planet in the solar system is",
+  "domain": "fact",
+  "item": "fact-planet",
+  "phrasing": 1
+ },
+ {
+  "id": "fact-planet-2",
+  "text": "The biggest planet orbiting our Sun is",
+  "domain": "fact",
+  "item": "fact-planet",
+  "phrasing": 2
+ },
+ {
+  "id": "fact-planet-3",
+  "text": "Of all the planets in the solar system, the largest one is",
+  "domain": "fact",
+  "item": "fact-planet",
+  "phrasing": 3
+ },
+ {
+  "id": "fact-gold-1",
+  "text": "The chemical symbol for gold is",
+  "domain": "fact",
+  "item": "fact-gold",
+  "phrasing": 1
+ },
+ {
+  "id": "fact-gold-2",
+  "text": "In the periodic table, gold is written as",
+  "domain": "fact",
+  "item": "fact-gold",
+  "phrasing": 2
+ },
+ {
+  "id": "fact-gold-3",
+  "text": "Chemists represent the element gold with the symbol",
+  "domain": "fact",
+  "item": "fact-gold",
+  "phrasing": 3
+ },
+ {
+  "id": "fact-hamlet-1",
+  "text": "The author of Hamlet is",
+  "domain": "fact",
+  "item": "fact-hamlet",
+  "phrasing": 1
+ },
+ {
+  "id": "fact-hamlet-2",
+  "text": "The play Hamlet was written by",
+  "domain": "fact",
+  "item": "fact-hamlet",
+  "phrasing": 2
+ },
+ {
+  "id": "fact-hamlet-3",
+  "text": "The person who wrote the play Hamlet is",
+  "domain": "fact",
+  "item": "fact-hamlet",
+  "phrasing": 3
+ },
+ {
+  "id": "fact-brazil-1",
+  "text": "The main language spoken in Brazil is",
+  "domain": "fact",
+  "item": "fact-brazil",
+  "phrasing": 1
+ },
+ {
+  "id": "fact-brazil-2",
+  "text": "Most people in Brazil speak",
+  "domain": "fact",
+  "item": "fact-brazil",
+  "phrasing": 2
+ },
+ {
+  "id": "fact-brazil-3",
+  "text": "The official language of Brazil is",
+  "domain": "fact",
+  "item": "fact-brazil",
+  "phrasing": 3
+ },
+ {
+  "id": "fact-heart-1",
+  "text": "The organ that pumps blood through the body is the",
+  "domain": "fact",
+  "item": "fact-heart",
+  "phrasing": 1
+ },
+ {
+  "id": "fact-heart-2",
+  "text": "Blood is pumped around the human body by the",
+  "domain": "fact",
+  "item": "fact-heart",
+  "phrasing": 2
+ },
+ {
+  "id": "fact-heart-3",
+  "text": "In the human body, blood is pumped by the",
+  "domain": "fact",
+  "item": "fact-heart",
+  "phrasing": 3
+ },
+ {
+  "id": "opposite-hot-1",
+  "text": "The opposite of hot is",
+  "domain": "opposite",
+  "item": "opposite-hot",
+  "phrasing": 1
+ },
+ {
+  "id": "opposite-hot-2",
+  "text": "The word that means the opposite of hot is",
+  "domain": "opposite",
+  "item": "opposite-hot",
+  "phrasing": 2
+ },
+ {
+  "id": "opposite-hot-3",
+  "text": "An antonym of the word hot is",
+  "domain": "opposite",
+  "item": "opposite-hot",
+  "phrasing": 3
+ },
+ {
+  "id": "opposite-big-1",
+  "text": "The opposite of big is",
+  "domain": "opposite",
+  "item": "opposite-big",
+  "phrasing": 1
+ },
+ {
+  "id": "opposite-big-2",
+  "text": "The word that means the opposite of big is",
+  "domain": "opposite",
+  "item": "opposite-big",
+  "phrasing": 2
+ },
+ {
+  "id": "opposite-big-3",
+  "text": "An antonym of the word big is",
+  "domain": "opposite",
+  "item": "opposite-big",
+  "phrasing": 3
+ },
+ {
+  "id": "opposite-up-1",
+  "text": "The opposite of up is",
+  "domain": "opposite",
+  "item": "opposite-up",
+  "phrasing": 1
+ },
+ {
+  "id": "opposite-up-2",
+  "text": "The word that means the opposite of up is",
+  "domain": "opposite",
+  "item": "opposite-up",
+  "phrasing": 2
+ },
+ {
+  "id": "opposite-up-3",
+  "text": "An antonym of the word up is",
+  "domain": "opposite",
+  "item": "opposite-up",
+  "phrasing": 3
+ },
+ {
+  "id": "opposite-early-1",
+  "text": "The opposite of early is",
+  "domain": "opposite",
+  "item": "opposite-early",
+  "phrasing": 1
+ },
+ {
+  "id": "opposite-early-2",
+  "text": "The word that means the opposite of early is",
+  "domain": "opposite",
+  "item": "opposite-early",
+  "phrasing": 2
+ },
+ {
+  "id": "opposite-early-3",
+  "text": "An antonym of the word early is",
+  "domain": "opposite",
+  "item": "opposite-early",
+  "phrasing": 3
+ },
+ {
+  "id": "opposite-open-1",
+  "text": "The opposite of open is",
+  "domain": "opposite",
+  "item": "opposite-open",
+  "phrasing": 1
+ },
+ {
+  "id": "opposite-open-2",
+  "text": "The word that means the opposite of open is",
+  "domain": "opposite",
+  "item": "opposite-open",
+  "phrasing": 2
+ },
+ {
+  "id": "opposite-open-3",
+  "text": "An antonym of the word open is",
+  "domain": "opposite",
+  "item": "opposite-open",
+  "phrasing": 3
+ },
+ {
+  "id": "sequence-days-1",
+  "text": "Monday, Tuesday, Wednesday,",
+  "domain": "sequence",
+  "item": "sequence-days",
+  "phrasing": 1
+ },
+ {
+  "id": "sequence-days-2",
+  "text": "The days of the week in order: Monday, Tuesday, Wednesday,",
+  "domain": "sequence",
+  "item": "sequence-days",
+  "phrasing": 2
+ },
+ {
+  "id": "sequence-days-3",
+  "text": "Days: Monday, Tuesday, Wednesday,",
+  "domain": "sequence",
+  "item": "sequence-days",
+  "phrasing": 3
+ },
+ {
+  "id": "sequence-months-1",
+  "text": "January, February, March,",
+  "domain": "sequence",
+  "item": "sequence-months",
+  "phrasing": 1
+ },
+ {
+  "id": "sequence-months-2",
+  "text": "The months of the year in order: January, February, March,",
+  "domain": "sequence",
+  "item": "sequence-months",
+  "phrasing": 2
+ },
+ {
+  "id": "sequence-months-3",
+  "text": "Months: January, February, March,",
+  "domain": "sequence",
+  "item": "sequence-months",
+  "phrasing": 3
+ },
+ {
+  "id": "sequence-words-1",
+  "text": "one, two, three, four,",
+  "domain": "sequence",
+  "item": "sequence-words",
+  "phrasing": 1
+ },
+ {
+  "id": "sequence-words-2",
+  "text": "Counting up in words: one, two, three, four,",
+  "domain": "sequence",
+  "item": "sequence-words",
+  "phrasing": 2
+ },
+ {
+  "id": "sequence-words-3",
+  "text": "Numbers: one, two, three, four,",
+  "domain": "sequence",
+  "item": "sequence-words",
+  "phrasing": 3
+ },
+ {
+  "id": "sequence-letters-1",
+  "text": "A, B, C, D,",
+  "domain": "sequence",
+  "item": "sequence-letters",
+  "phrasing": 1
+ },
+ {
+  "id": "sequence-letters-2",
+  "text": "The letters of the alphabet in order: A, B, C, D,",
+  "domain": "sequence",
+  "item": "sequence-letters",
+  "phrasing": 2
+ },
+ {
+  "id": "sequence-letters-3",
+  "text": "Letters: A, B, C, D,",
+  "domain": "sequence",
+  "item": "sequence-letters",
+  "phrasing": 3
+ },
+ {
+  "id": "sequence-ordinals-1",
+  "text": "first, second, third,",
+  "domain": "sequence",
+  "item": "sequence-ordinals",
+  "phrasing": 1
+ },
+ {
+  "id": "sequence-ordinals-2",
+  "text": "Ordinal words in order: first, second, third,",
+  "domain": "sequence",
+  "item": "sequence-ordinals",
+  "phrasing": 2
+ },
+ {
+  "id": "sequence-ordinals-3",
+  "text": "Ordinals: first, second, third,",
+  "domain": "sequence",
+  "item": "sequence-ordinals",
+  "phrasing": 3
+ }
+]
