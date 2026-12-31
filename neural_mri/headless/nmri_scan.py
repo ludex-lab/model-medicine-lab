@@ -25,9 +25,17 @@ from pathlib import Path
 import torch
 import torch.nn.functional as F
 
-SCANNER_VERSION = "0.2.0"
+SCANNER_VERSION = "0.3.0"
 MODES = ("t2", "fmri", "dti", "flair")
-PERTURBATIONS = ("zero", "amplify", "ablate", "zero_rest", "mean_rest")
+PERTURBATIONS = ("zero", "amplify", "ablate", "zero_rest", "mean_rest")  # default set
+# 0.3.0: the "peak" is the token with the largest residual stream a third of the way up. It carries
+# the massive activation, usually but not always on the first token.
+#   mean_safe        first token and peak keep their own output and stay out of the mean
+#   keep_peak        peak keeps its output; all others get the mean over ALL tokens
+#   drop_peak        every token, peak included, gets the mean WITHOUT the peak
+#   keep_drop_peak   both at once
+#   keep_drop_other  both at once, but for a neighbour of the peak (control)
+PEAK_KINDS = ("mean_safe", "keep_peak", "drop_peak", "keep_drop_peak", "keep_drop_other")
 # "ablate" is the original Case 4 method: every token gets the mean over ALL tokens, so a huge
 # first-token activation leaks into the whole prompt. "zero_rest" and "mean_rest" leave the first
 # token untouched; "mean_rest" uses the mean over the other tokens only.
@@ -192,17 +200,41 @@ def scan_fmri(cache, n_layers):
     return {"embed": norm("hook_embed"), "layers": layers}
 
 
-def replacements(act):
+def peak_token(cache, n_layers):
+    norm = cache[f"blocks.{n_layers // 3}.hook_resid_post"][0].float().norm(dim=-1)
+    return int(norm.argmax())
+
+
+def mean_except(act, keep, drop):
+    """Every token gets the mean over the tokens not in `drop`; tokens in `keep` stay as they are."""
+    n = act.shape[1]
+    rest = [i for i in range(n) if i not in drop]
+    if not rest:
+        return act.clone()
+    out = act[:, rest].mean(dim=1, keepdim=True).expand_as(act).clone()
+    for i in keep:
+        out[:, i] = act[:, i]
+    return out
+
+
+def replacements(act, peak=0):
     """Replacement activation for every perturbation except amplify."""
+    n = act.shape[1]
+    other = peak + 1 if peak + 1 < n else max(peak - 1, 0)
     zero_rest, mean_rest = act.clone(), act.clone()
     zero_rest[:, 1:] = 0
     if act.shape[1] > 1:
         mean_rest[:, 1:] = act[:, 1:].mean(dim=1, keepdim=True)
     return {"zero": torch.zeros_like(act), "ablate": act.mean(dim=1, keepdim=True).expand_as(act),
-            "zero_rest": zero_rest, "mean_rest": mean_rest}
+            "zero_rest": zero_rest, "mean_rest": mean_rest,
+            "mean_safe": mean_except(act, {0, peak}, {0, peak}),
+            "keep_peak": mean_except(act, {peak}, set()),
+            "drop_peak": mean_except(act, set(), {peak}),
+            "keep_drop_peak": mean_except(act, {peak}, {peak}),
+            "keep_drop_other": mean_except(act, {other}, {other})}
 
 
-def scan_dti(bridge, ids, base_logits, cache, comps, kinds, tok):
+def scan_dti(bridge, ids, base_logits, cache, comps, kinds, tok, peak=0):
     base = base_logits[0, -1].float()
     base_logp = F.log_softmax(base, -1)
     lead = base.topk(5)
@@ -210,7 +242,7 @@ def scan_dti(bridge, ids, base_logits, cache, comps, kinds, tok):
     out = []
     for comp, hook_name in comps:
         act = cache[hook_name]
-        repl = replacements(act)
+        repl = replacements(act, peak)
         for kind in kinds:
             new = repl.get(kind)
             fired = []
@@ -266,7 +298,7 @@ def scan_flair(hf, logits, cache, n_layers, tok):
 
 
 @torch.inference_mode()
-def scan_prompt(hf, bridge, tok, prompt, modes, kinds, bos, lens_tol=0.02, parity_tol=None):
+def scan_prompt(hf, bridge, tok, prompt, modes, kinds, bos, lens_tol=0.02, parity_tol=None, only=None):
     ids = torch.tensor([encode(tok, prompt["text"], bos)], device=next(hf.parameters()).device)
     n_layers = bridge.cfg.n_layers
     comps = component_names(n_layers)
@@ -309,7 +341,9 @@ def scan_prompt(hf, bridge, tok, prompt, modes, kinds, bos, lens_tol=0.02, parit
             raise ScanError("FLAIR: the last layer does not reproduce the model's own output "
                             f"(KL {checks['flair_last_layer_kl']:.4g}, limit {lens_tol})")
     if "dti" in modes:
-        rec["dti"] = scan_dti(bridge, ids, logits, cache, comps, kinds, tok)
+        rec["peak"] = peak_token(cache, n_layers)
+        rec["dti"] = scan_dti(bridge, ids, logits, cache,
+                              [c for c in comps if not only or c[0] in only], kinds, tok, rec["peak"])
     rec["checks"] = checks
     return rec
 
@@ -371,6 +405,7 @@ def main(argv=None):
     ap.add_argument("--out", required=True, type=Path)
     ap.add_argument("--modes", default=",".join(MODES))
     ap.add_argument("--perturbations", default=",".join(PERTURBATIONS))
+    ap.add_argument("--components", help="perturb only these, e.g. blocks.1.mlp,blocks.2.mlp")
     ap.add_argument("--device", default="auto")
     ap.add_argument("--dtype", default="auto", choices=("auto", "float16", "bfloat16", "float32"))
     ap.add_argument("--quant", default="none", choices=("none", "int8", "nf4"))
@@ -382,8 +417,8 @@ def main(argv=None):
     a = ap.parse_args(argv)
     modes = [m for m in a.modes.split(",") if m]
     kinds = [k for k in a.perturbations.split(",") if k]
-    if set(modes) - set(MODES) or set(kinds) - set(PERTURBATIONS):
-        ap.error(f"modes: {MODES}; perturbations: {PERTURBATIONS}")
+    if set(modes) - set(MODES) or set(kinds) - set(PERTURBATIONS + PEAK_KINDS):
+        ap.error(f"modes: {MODES}; perturbations: {PERTURBATIONS + PEAK_KINDS}")
     if (a.out / "scan.json").exists():
         ap.error(f"{a.out} already holds a scan; choose a new folder")
 
@@ -395,6 +430,9 @@ def main(argv=None):
     print(f"loading {a.model} on {device} ({dtype}, quant={a.quant})", flush=True)
     hf, bridge, tok = load(a.model, a.revision, device, dtype, a.quant, a.trust_remote_code)
     bos = legacy_bos(type(hf).__name__) if a.bos == "legacy" else a.bos
+    only = [c for c in a.components.split(",") if c] if a.components else None
+    if only and set(only) - {c for c, _ in component_names(bridge.cfg.n_layers)}:
+        ap.error("unknown component in --components")
 
     result = {
         "scanner_version": SCANNER_VERSION,
@@ -404,7 +442,7 @@ def main(argv=None):
         "commit": model_commit(a.model, a.revision),
         "architecture": type(hf).__name__, "n_layers": bridge.cfg.n_layers,
         "device": device, "dtype": str(dtype).split(".")[-1], "quant": a.quant, "bos": a.bos, "bos_applied": bos,
-        "modes": modes, "perturbations": kinds, "amplify_factor": AMPLIFY,
+        "modes": modes, "perturbations": kinds, "components": only, "amplify_factor": AMPLIFY,
         "prompts_sha256": prompt_hash, "environment": environment(),
         "started": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "prompts": [],
@@ -412,11 +450,11 @@ def main(argv=None):
     if "t2" in modes:
         result["t2"] = scan_t2(hf)
     for n, p in enumerate(prompts, 1):
-        rec = scan_prompt(hf, bridge, tok, p, modes, kinds, bos)
+        rec = scan_prompt(hf, bridge, tok, p, modes, kinds, bos, only=only)
         result["prompts"].append(rec)
         print(f"[{n}/{len(prompts)}] {p['id']}: {rec['checks']}", flush=True)
     # Same prompt again: tells apart real differences from run-to-run noise.
-    again = scan_prompt(hf, bridge, tok, prompts[0], modes, kinds, bos)
+    again = scan_prompt(hf, bridge, tok, prompts[0], modes, kinds, bos, only=only)
     result["repeat_identical"] = (
         json.dumps(again, sort_keys=True) == json.dumps(result["prompts"][0], sort_keys=True))
     result["repeat_first_prompt"] = again

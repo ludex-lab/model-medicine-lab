@@ -1,0 +1,482 @@
+[
+ {
+  "id": "f-fact-1",
+  "text": "The largest ocean on Earth is the",
+  "domain": "fact",
+  "set": "A"
+ },
+ {
+  "id": "f-language-1",
+  "text": "The Spanish word for thank you is",
+  "domain": "language",
+  "set": "A"
+ },
+ {
+  "id": "f-story-1",
+  "text": "The train was late again, so Maria decided to",
+  "domain": "story",
+  "set": "A"
+ },
+ {
+  "id": "f-code-1",
+  "text": "print(\"Hello,",
+  "domain": "code",
+  "set": "A"
+ },
+ {
+  "id": "f-number-1",
+  "text": "3, 6, 9, 12,",
+  "domain": "number",
+  "set": "A"
+ },
+ {
+  "id": "f-fact-5",
+  "text": "The capital of Australia is",
+  "domain": "fact",
+  "set": "A"
+ },
+ {
+  "id": "f-language-5",
+  "text": "The noun form of the verb decide is",
+  "domain": "language",
+  "set": "A"
+ },
+ {
+  "id": "f-story-5",
+  "text": "Nobody knew why the old house was",
+  "domain": "story",
+  "set": "A"
+ },
+ {
+  "id": "f-code-5",
+  "text": "const x = document.getElementById(",
+  "domain": "code",
+  "set": "A"
+ },
+ {
+  "id": "f-number-5",
+  "text": "A century is one hundred",
+  "domain": "number",
+  "set": "A"
+ },
+ {
+  "id": "f-fact-9",
+  "text": "The longest river in Africa is the",
+  "domain": "fact",
+  "set": "A"
+ },
+ {
+  "id": "f-language-9",
+  "text": "The plural of mouse is",
+  "domain": "language",
+  "set": "A"
+ },
+ {
+  "id": "f-story-9",
+  "text": "The cat jumped onto the table and knocked over the",
+  "domain": "story",
+  "set": "A"
+ },
+ {
+  "id": "f-code-9",
+  "text": "INSERT INTO orders (id, name)",
+  "domain": "code",
+  "set": "A"
+ },
+ {
+  "id": "f-number-9",
+  "text": "An hour has sixty",
+  "domain": "number",
+  "set": "A"
+ },
+ {
+  "id": "f-fact-13",
+  "text": "Plants make their food from sunlight, water and carbon",
+  "domain": "fact",
+  "set": "A"
+ },
+ {
+  "id": "f-language-13",
+  "text": "The German word for water is",
+  "domain": "language",
+  "set": "A"
+ },
+ {
+  "id": "f-story-13",
+  "text": "My brother always forgets his",
+  "domain": "story",
+  "set": "A"
+ },
+ {
+  "id": "f-code-13",
+  "text": "with open(\"data.txt\") as",
+  "domain": "code",
+  "set": "A"
+ },
+ {
+  "id": "f-number-13",
+  "text": "Spiders have eight",
+  "domain": "number",
+  "set": "A"
+ },
+ {
+  "id": "f-fact-2",
+  "text": "The chemical symbol for iron is",
+  "domain": "fact",
+  "set": "B"
+ },
+ {
+  "id": "f-language-2",
+  "text": "The comparative form of good is",
+  "domain": "language",
+  "set": "B"
+ },
+ {
+  "id": "f-story-2",
+  "text": "When the lights went out, everyone in the room",
+  "domain": "story",
+  "set": "B"
+ },
+ {
+  "id": "f-code-2",
+  "text": "public static void",
+  "domain": "code",
+  "set": "B"
+ },
+ {
+  "id": "f-number-2",
+  "text": "One dozen is equal to",
+  "domain": "number",
+  "set": "B"
+ },
+ {
+  "id": "f-fact-6",
+  "text": "Sound travels slower than",
+  "domain": "fact",
+  "set": "B"
+ },
+ {
+  "id": "f-language-6",
+  "text": "In English, the letter after Q is",
+  "domain": "language",
+  "set": "B"
+ },
+ {
+  "id": "f-story-6",
+  "text": "The king looked at the map and ordered his",
+  "domain": "story",
+  "set": "B"
+ },
+ {
+  "id": "f-code-6",
+  "text": "try {\n  JSON.",
+  "domain": "code",
+  "set": "B"
+ },
+ {
+  "id": "f-number-6",
+  "text": "1, 4, 9, 16,",
+  "domain": "number",
+  "set": "B"
+ },
+ {
+  "id": "f-fact-10",
+  "text": "Diamonds are made of",
+  "domain": "fact",
+  "set": "B"
+ },
+ {
+  "id": "f-language-10",
+  "text": "A synonym for begin is",
+  "domain": "language",
+  "set": "B"
+ },
+ {
+  "id": "f-story-10",
+  "text": "After three days of walking, they finally reached the",
+  "domain": "story",
+  "set": "B"
+ },
+ {
+  "id": "f-code-10",
+  "text": "#include <",
+  "domain": "code",
+  "set": "B"
+ },
+ {
+  "id": "f-number-10",
+  "text": "100, 90, 80, 70,",
+  "domain": "number",
+  "set": "B"
+ },
+ {
+  "id": "f-fact-14",
+  "text": "The Roman god of war was",
+  "domain": "fact",
+  "set": "B"
+ },
+ {
+  "id": "f-language-14",
+  "text": "The adverb made from quick is",
+  "domain": "language",
+  "set": "B"
+ },
+ {
+  "id": "f-story-14",
+  "text": "Snow had covered the whole",
+  "domain": "story",
+  "set": "B"
+ },
+ {
+  "id": "f-code-14",
+  "text": "body {\n  background-color:",
+  "domain": "code",
+  "set": "B"
+ },
+ {
+  "id": "f-number-14",
+  "text": "1, 1, 2, 3, 5,",
+  "domain": "number",
+  "set": "B"
+ },
+ {
+  "id": "f-fact-3",
+  "text": "The painter of the Mona Lisa was Leonardo da",
+  "domain": "fact",
+  "set": "C"
+ },
+ {
+  "id": "f-language-3",
+  "text": "Someone who flies a plane is called a",
+  "domain": "language",
+  "set": "C"
+ },
+ {
+  "id": "f-story-3",
+  "text": "He had never seen the sea before, and now he",
+  "domain": "story",
+  "set": "C"
+ },
+ {
+  "id": "f-code-3",
+  "text": "if __name__ ==",
+  "domain": "code",
+  "set": "C"
+ },
+ {
+  "id": "f-number-3",
+  "text": "Ten minus four is",
+  "domain": "number",
+  "set": "C"
+ },
+ {
+  "id": "f-fact-7",
+  "text": "The theory of evolution was proposed by Charles",
+  "domain": "fact",
+  "set": "C"
+ },
+ {
+  "id": "f-language-7",
+  "text": "The opposite of generous is",
+  "domain": "language",
+  "set": "C"
+ },
+ {
+  "id": "f-story-7",
+  "text": "It was the first day of school, and Tom felt",
+  "domain": "story",
+  "set": "C"
+ },
+ {
+  "id": "f-code-7",
+  "text": "from collections import",
+  "domain": "code",
+  "set": "C"
+ },
+ {
+  "id": "f-number-7",
+  "text": "Two times eight is",
+  "domain": "number",
+  "set": "C"
+ },
+ {
+  "id": "f-fact-11",
+  "text": "The organ that pumps blood is the",
+  "domain": "fact",
+  "set": "C"
+ },
+ {
+  "id": "f-language-11",
+  "text": "The past tense of buy is",
+  "domain": "language",
+  "set": "C"
+ },
+ {
+  "id": "f-story-11",
+  "text": "\"I am sorry,\" he said, and then he",
+  "domain": "story",
+  "set": "C"
+ },
+ {
+  "id": "f-code-11",
+  "text": "for (let i = 0; i <",
+  "domain": "code",
+  "set": "C"
+ },
+ {
+  "id": "f-number-11",
+  "text": "The square root of 25 is",
+  "domain": "number",
+  "set": "C"
+ },
+ {
+  "id": "f-fact-15",
+  "text": "The language spoken in Brazil is",
+  "domain": "fact",
+  "set": "C"
+ },
+ {
+  "id": "f-language-15",
+  "text": "Doctors work in hospitals, and teachers work in",
+  "domain": "language",
+  "set": "C"
+ },
+ {
+  "id": "f-story-15",
+  "text": "The detective picked up the knife and",
+  "domain": "story",
+  "set": "C"
+ },
+ {
+  "id": "f-code-15",
+  "text": "names = [\"Ann\", \"Bob\"]\nfor name in",
+  "domain": "code",
+  "set": "C"
+ },
+ {
+  "id": "f-number-15",
+  "text": "If I have five apples and eat two, I have",
+  "domain": "number",
+  "set": "C"
+ },
+ {
+  "id": "f-fact-4",
+  "text": "Bees make",
+  "domain": "fact",
+  "set": "D"
+ },
+ {
+  "id": "f-language-4",
+  "text": "To give up means to",
+  "domain": "language",
+  "set": "D"
+ },
+ {
+  "id": "f-story-4",
+  "text": "Grandmother put the bread in the oven and",
+  "domain": "story",
+  "set": "D"
+ },
+ {
+  "id": "f-code-4",
+  "text": "git commit -m \"",
+  "domain": "code",
+  "set": "D"
+ },
+ {
+  "id": "f-number-4",
+  "text": "The year after 1999 is",
+  "domain": "number",
+  "set": "D"
+ },
+ {
+  "id": "f-fact-8",
+  "text": "Penguins live mainly in the southern",
+  "domain": "fact",
+  "set": "D"
+ },
+ {
+  "id": "f-language-8",
+  "text": "Happy is to sad as tall is to",
+  "domain": "language",
+  "set": "D"
+ },
+ {
+  "id": "f-story-8",
+  "text": "She found a letter under the door and began to",
+  "domain": "story",
+  "set": "D"
+ },
+ {
+  "id": "f-code-8",
+  "text": "def is_even(n):\n    return n %",
+  "domain": "code",
+  "set": "D"
+ },
+ {
+  "id": "f-number-8",
+  "text": "Monday is day one, Tuesday is day",
+  "domain": "number",
+  "set": "D"
+ },
+ {
+  "id": "f-fact-12",
+  "text": "Mount Fuji is a volcano in",
+  "domain": "fact",
+  "set": "D"
+ },
+ {
+  "id": "f-language-12",
+  "text": "People who study the stars are called",
+  "domain": "language",
+  "set": "D"
+ },
+ {
+  "id": "f-story-12",
+  "text": "The boat drifted slowly towards the",
+  "domain": "story",
+  "set": "D"
+ },
+ {
+  "id": "f-code-12",
+  "text": "class Dog(Animal):\n    def",
+  "domain": "code",
+  "set": "D"
+ },
+ {
+  "id": "f-number-12",
+  "text": "Three quarters is the same as 75",
+  "domain": "number",
+  "set": "D"
+ },
+ {
+  "id": "f-fact-16",
+  "text": "Ice melts when it gets",
+  "domain": "fact",
+  "set": "D"
+ },
+ {
+  "id": "f-language-16",
+  "text": "Kind of the same thing: big, huge,",
+  "domain": "language",
+  "set": "D"
+ },
+ {
+  "id": "f-story-16",
+  "text": "In the garden, the two sisters were",
+  "domain": "story",
+  "set": "D"
+ },
+ {
+  "id": "f-code-16",
+  "text": "return a if a > b else",
+  "domain": "code",
+  "set": "D"
+ },
+ {
+  "id": "f-number-16",
+  "text": "Twenty divided by five is",
+  "domain": "number",
+  "set": "D"
+ }
+]

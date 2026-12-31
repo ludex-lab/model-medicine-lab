@@ -1,0 +1,242 @@
+[
+ {
+  "id": "p-second-1",
+  "text": "A cow eats grass and gives",
+  "pair": 1,
+  "intended_peak": 2
+ },
+ {
+  "id": "p-second-2",
+  "text": "A pilot flies a",
+  "pair": 2,
+  "intended_peak": 2
+ },
+ {
+  "id": "p-second-3",
+  "text": "A knife is used to",
+  "pair": 3,
+  "intended_peak": 2
+ },
+ {
+  "id": "p-second-4",
+  "text": "A year has twelve",
+  "pair": 4,
+  "intended_peak": 2
+ },
+ {
+  "id": "p-second-5",
+  "text": "A fish lives in",
+  "pair": 5,
+  "intended_peak": 2
+ },
+ {
+  "id": "p-second-6",
+  "text": "A clock shows the",
+  "pair": 6,
+  "intended_peak": 2
+ },
+ {
+  "id": "p-second-7",
+  "text": "A farmer grows",
+  "pair": 7,
+  "intended_peak": 2
+ },
+ {
+  "id": "p-second-8",
+  "text": "A square has four",
+  "pair": 8,
+  "intended_peak": 2
+ },
+ {
+  "id": "p-second-9",
+  "text": "A spoon is used for eating",
+  "pair": 9,
+  "intended_peak": 2
+ },
+ {
+  "id": "p-second-10",
+  "text": "A bird has two",
+  "pair": 10,
+  "intended_peak": 2
+ },
+ {
+  "id": "p-second-11",
+  "text": "A nurse works in a",
+  "pair": 11,
+  "intended_peak": 2
+ },
+ {
+  "id": "p-second-12",
+  "text": "A piano has black and white",
+  "pair": 12,
+  "intended_peak": 2
+ },
+ {
+  "id": "p-second-13",
+  "text": "An apple is a kind of",
+  "pair": 13,
+  "intended_peak": 2
+ },
+ {
+  "id": "p-second-14",
+  "text": "An elephant is bigger than a",
+  "pair": 14,
+  "intended_peak": 2
+ },
+ {
+  "id": "p-second-15",
+  "text": "An umbrella keeps you",
+  "pair": 15,
+  "intended_peak": 2
+ },
+ {
+  "id": "p-second-16",
+  "text": "An owl hunts at",
+  "pair": 16,
+  "intended_peak": 2
+ },
+ {
+  "id": "p-second-17",
+  "text": "An egg comes from a",
+  "pair": 17,
+  "intended_peak": 2
+ },
+ {
+  "id": "p-second-18",
+  "text": "An artist paints",
+  "pair": 18,
+  "intended_peak": 2
+ },
+ {
+  "id": "p-second-19",
+  "text": "A, C, E, G,",
+  "pair": 19,
+  "intended_peak": 2
+ },
+ {
+  "id": "p-second-20",
+  "text": "B, D, F, H,",
+  "pair": 20,
+  "intended_peak": 2
+ },
+ {
+  "id": "p-first-1",
+  "text": "Cows eat grass and give",
+  "pair": 1,
+  "intended_peak": 1
+ },
+ {
+  "id": "p-first-2",
+  "text": "Pilots fly",
+  "pair": 2,
+  "intended_peak": 1
+ },
+ {
+  "id": "p-first-3",
+  "text": "Knives are used to",
+  "pair": 3,
+  "intended_peak": 1
+ },
+ {
+  "id": "p-first-4",
+  "text": "Every year has twelve",
+  "pair": 4,
+  "intended_peak": 1
+ },
+ {
+  "id": "p-first-5",
+  "text": "Fish live in",
+  "pair": 5,
+  "intended_peak": 1
+ },
+ {
+  "id": "p-first-6",
+  "text": "Clocks show the",
+  "pair": 6,
+  "intended_peak": 1
+ },
+ {
+  "id": "p-first-7",
+  "text": "Farmers grow",
+  "pair": 7,
+  "intended_peak": 1
+ },
+ {
+  "id": "p-first-8",
+  "text": "Squares have four",
+  "pair": 8,
+  "intended_peak": 1
+ },
+ {
+  "id": "p-first-9",
+  "text": "Spoons are used for eating",
+  "pair": 9,
+  "intended_peak": 1
+ },
+ {
+  "id": "p-first-10",
+  "text": "Birds have two",
+  "pair": 10,
+  "intended_peak": 1
+ },
+ {
+  "id": "p-first-11",
+  "text": "Nurses work in",
+  "pair": 11,
+  "intended_peak": 1
+ },
+ {
+  "id": "p-first-12",
+  "text": "The piano has black and white",
+  "pair": 12,
+  "intended_peak": 1
+ },
+ {
+  "id": "p-first-13",
+  "text": "Apples are a kind of",
+  "pair": 13,
+  "intended_peak": 1
+ },
+ {
+  "id": "p-first-14",
+  "text": "Elephants are bigger than",
+  "pair": 14,
+  "intended_peak": 1
+ },
+ {
+  "id": "p-first-15",
+  "text": "Umbrellas keep you",
+  "pair": 15,
+  "intended_peak": 1
+ },
+ {
+  "id": "p-first-16",
+  "text": "Owls hunt at",
+  "pair": 16,
+  "intended_peak": 1
+ },
+ {
+  "id": "p-first-17",
+  "text": "Eggs come from",
+  "pair": 17,
+  "intended_peak": 1
+ },
+ {
+  "id": "p-first-18",
+  "text": "Artists paint",
+  "pair": 18,
+  "intended_peak": 1
+ },
+ {
+  "id": "p-first-19",
+  "text": "Red, green, blue,",
+  "pair": 19,
+  "intended_peak": 1
+ },
+ {
+  "id": "p-first-20",
+  "text": "North, south, east,",
+  "pair": 20,
+  "intended_peak": 1
+ }
+]

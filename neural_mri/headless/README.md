@@ -9,10 +9,24 @@ python -m venv .venv
 # Windows: .venv\Scripts\activate    Mac: source .venv/bin/activate
 pip install torch            # Windows GPU는 CUDA용 PyTorch를 먼저 설치
 pip install -r requirements.txt
-python -m pytest -q tests    # 34 passed (1–2분)
+python -m pytest -q tests    # 42 passed (1–2분)
 ```
 
-## 확인 실험 (사전등록 커밋 뒤에만)
+## 마지막 실험 (사전등록 커밋 뒤에만)
+질문과 판정 기준은 `PREREG_FINAL.md`에 있어요. 등록 전에는 시험까지만 해주세요.
+```
+python nmri_scan.py --model MODEL --prompts prompts/final.json --bos tokenizer --dtype float16 --modes fmri,dti,flair --perturbations zero,mean_safe --out runs/final/VILLAGE/NAME
+```
+바탕은 Qwen2.5 두 모델을 아래 조건으로도 찍어요(짧아요).
+```
+python nmri_scan.py --model MODEL --prompts prompts/peak.json --bos tokenizer --dtype float16 --modes dti --perturbations zero,ablate,keep_peak,drop_peak,keep_drop_peak,keep_drop_other --components blocks.1.mlp,blocks.2.mlp,blocks.3.mlp,blocks.28.mlp,blocks.30.mlp --out runs/final/batang/peak-NAME
+```
+14개가 모두 모인 뒤 분석해요. SHA-256은 어느 컴퓨터에서나 같아야 해요.
+```
+python -I analyze_final.py runs/final --out final_report.json
+```
+
+## 확인 실험 (끝남)
 질문과 판정 기준은 `PREREG_CONFIRM.md`에 있어요. 등록 전에는 시험까지만 해주세요.
 ```
 python nmri_scan.py --model MODEL --prompts prompts/confirm.json --bos tokenizer --dtype float16 --modes fmri,dti,flair --perturbations zero,mean_rest --out runs/confirm/VILLAGE/NAME

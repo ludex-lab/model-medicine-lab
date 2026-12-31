@@ -204,3 +204,28 @@ def test_model_commit_is_read_from_the_cache(tmp_path, monkeypatch):
     monkeypatch.setattr(huggingface_hub, "try_to_load_from_cache", lambda *a, **k: None)
     with pytest.raises(S.ScanError, match="commit"):
         S.model_commit("a/b")
+
+
+def test_peak_perturbations():
+    a = torch.tensor([[[1.], [90.], [2.], [3.], [6.]]])
+    r = {k: v[0, :, 0].tolist() for k, v in S.replacements(a, peak=1).items()}
+    assert r["ablate"] == pytest.approx([20.4] * 5)
+    assert r["keep_peak"] == pytest.approx([20.4, 90, 20.4, 20.4, 20.4])
+    assert r["drop_peak"] == pytest.approx([3.0] * 5)
+    assert r["keep_drop_peak"] == pytest.approx([3, 90, 3, 3, 3])
+    assert r["keep_drop_other"] == pytest.approx([25, 25, 2, 25, 25])
+    assert r["mean_safe"] == pytest.approx([1, 90, 11 / 3, 11 / 3, 11 / 3])
+    b = S.replacements(a, peak=0)
+    assert torch.equal(b["mean_safe"], b["mean_rest"])
+    assert S.replacements(a, peak=4)["keep_drop_other"][0, 3, 0] == 3
+
+
+def test_component_filter_and_same_values(paths, tmp_path):
+    common = ["--model", paths("qwen2"), "--prompts", str(prompt_file(tmp_path)), "--device", "cpu", "--modes", "dti"]
+    full = S.main(common + ["--out", str(tmp_path / "f"), "--perturbations", "zero,mean_safe"])
+    part = S.main(common + ["--out", str(tmp_path / "p"), "--perturbations", "zero,mean_safe",
+                            "--components", "blocks.1.mlp,blocks.3.mlp"])
+    want = [r for r in full["prompts"][0]["dti"]["results"] if r["component"] in ("blocks.1.mlp", "blocks.3.mlp")]
+    assert part["prompts"][0]["dti"]["results"] == want and len(want) == 4
+    with pytest.raises(SystemExit):
+        S.main(common + ["--out", str(tmp_path / "x"), "--components", "blocks.99.mlp"])
