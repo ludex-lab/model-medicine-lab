@@ -1,0 +1,857 @@
+{
+ "confirm": {
+  "modes": {
+   "FLAIR distance": {
+    "beyond_shared_depth_curve": {
+     "Llama-3.2-3B": 0.869,
+     "Llama-3.2-3B-Instruct": 0.859,
+     "OLMo-2-0425-1B": 0.934,
+     "OLMo-2-0425-1B-Instruct": 0.664,
+     "Qwen2.5-3B": 0.741,
+     "Qwen2.5-3B-Instruct": 0.627,
+     "Qwen3-1.7B": 0.791,
+     "Qwen3-1.7B-Base": 0.41,
+     "SmolLM3-3B": 0.878,
+     "SmolLM3-3B-Base": 0.927,
+     "gemma-2-2b": 0.936,
+     "gemma-2-2b-it": 0.923
+    },
+    "curve": {
+     "1": [
+      0.341,
+      0.623,
+      0.821
+     ],
+     "2": [
+      0.542,
+      0.761,
+      0.91
+     ],
+     "5": [
+      0.702,
+      0.869,
+      0.966
+     ],
+     "10": [
+      0.822,
+      0.922,
+      0.983
+     ]
+    },
+    "lowest_set_agreement": {
+     "Llama-3.2-3B": 0.98,
+     "Llama-3.2-3B-Instruct": 0.978,
+     "OLMo-2-0425-1B": 0.65,
+     "OLMo-2-0425-1B-Instruct": 0.921,
+     "Qwen2.5-3B": 0.876,
+     "Qwen2.5-3B-Instruct": 0.861,
+     "Qwen3-1.7B": 0.965,
+     "Qwen3-1.7B-Base": 0.938,
+     "SmolLM3-3B": 0.8,
+     "SmolLM3-3B-Base": 0.811,
+     "gemma-2-2b": 0.925,
+     "gemma-2-2b-it": 0.944
+    },
+    "n_reliable": 11,
+    "n_told": 3,
+    "similarity": {
+     "other": 0.893,
+     "same": 0.982,
+     "sibling": 0.979
+    },
+    "told_apart": {
+     "Llama-3.2-3B": 5,
+     "OLMo-2-0425-1B": 8,
+     "Qwen2.5-3B": 5,
+     "Qwen3-1.7B-Base": 7,
+     "SmolLM3-3B-Base": 6,
+     "gemma-2-2b": 7
+    }
+   },
+   "FLAIR entropy": {
+    "beyond_shared_depth_curve": {
+     "Llama-3.2-3B": 0.96,
+     "Llama-3.2-3B-Instruct": 0.964,
+     "OLMo-2-0425-1B": 0.79,
+     "OLMo-2-0425-1B-Instruct": 0.953,
+     "Qwen2.5-3B": 0.492,
+     "Qwen2.5-3B-Instruct": 0.482,
+     "Qwen3-1.7B": 0.823,
+     "Qwen3-1.7B-Base": 0.814,
+     "SmolLM3-3B": 0.961,
+     "SmolLM3-3B-Base": 0.961,
+     "gemma-2-2b": 0.965,
+     "gemma-2-2b-it": 0.976
+    },
+    "curve": {
+     "1": [
+      0.116,
+      0.379,
+      0.78
+     ],
+     "2": [
+      0.198,
+      0.517,
+      0.87
+     ],
+     "5": [
+      0.394,
+      0.665,
+      0.939
+     ],
+     "10": [
+      0.561,
+      0.761,
+      0.952
+     ]
+    },
+    "lowest_set_agreement": {
+     "Llama-3.2-3B": 0.934,
+     "Llama-3.2-3B-Instruct": 0.947,
+     "OLMo-2-0425-1B": 0.509,
+     "OLMo-2-0425-1B-Instruct": 0.709,
+     "Qwen2.5-3B": 0.617,
+     "Qwen2.5-3B-Instruct": 0.618,
+     "Qwen3-1.7B": 0.773,
+     "Qwen3-1.7B-Base": 0.726,
+     "SmolLM3-3B": 0.504,
+     "SmolLM3-3B-Base": 0.576,
+     "gemma-2-2b": 0.245,
+     "gemma-2-2b-it": 0.517
+    },
+    "n_reliable": 2,
+    "n_told": 3,
+    "similarity": {
+     "other": 0.359,
+     "same": 0.895,
+     "sibling": 0.865
+    },
+    "told_apart": {
+     "Llama-3.2-3B": 7,
+     "OLMo-2-0425-1B": 8,
+     "Qwen2.5-3B": 6,
+     "Qwen3-1.7B-Base": 6,
+     "SmolLM3-3B-Base": 5,
+     "gemma-2-2b": 8
+    }
+   },
+   "fMRI MLP": {
+    "beyond_shared_depth_curve": {
+     "Llama-3.2-3B": 0.987,
+     "Llama-3.2-3B-Instruct": 0.983,
+     "OLMo-2-0425-1B": 0.989,
+     "OLMo-2-0425-1B-Instruct": 0.986,
+     "Qwen2.5-3B": 0.886,
+     "Qwen2.5-3B-Instruct": 0.88,
+     "Qwen3-1.7B": 0.964,
+     "Qwen3-1.7B-Base": 0.978,
+     "SmolLM3-3B": 0.936,
+     "SmolLM3-3B-Base": 0.965,
+     "gemma-2-2b": 0.982,
+     "gemma-2-2b-it": 0.984
+    },
+    "curve": {
+     "1": [
+      0.639,
+      0.845,
+      0.966
+     ],
+     "2": [
+      0.575,
+      0.869,
+      0.978
+     ],
+     "5": [
+      0.637,
+      0.912,
+      0.989
+     ],
+     "10": [
+      0.754,
+      0.942,
+      0.993
+     ]
+    },
+    "lowest_set_agreement": {
+     "Llama-3.2-3B": 0.993,
+     "Llama-3.2-3B-Instruct": 0.993,
+     "OLMo-2-0425-1B": 0.947,
+     "OLMo-2-0425-1B-Instruct": 0.876,
+     "Qwen2.5-3B": 0.587,
+     "Qwen2.5-3B-Instruct": 0.552,
+     "Qwen3-1.7B": 0.978,
+     "Qwen3-1.7B-Base": 0.979,
+     "SmolLM3-3B": 0.994,
+     "SmolLM3-3B-Base": 0.991,
+     "gemma-2-2b": 0.986,
+     "gemma-2-2b-it": 0.99
+    },
+    "n_reliable": 10,
+    "n_told": 5,
+    "similarity": {
+     "other": 0.413,
+     "same": 0.977,
+     "sibling": 0.87
+    },
+    "told_apart": {
+     "Llama-3.2-3B": 8,
+     "OLMo-2-0425-1B": 8,
+     "Qwen2.5-3B": 5,
+     "Qwen3-1.7B-Base": 8,
+     "SmolLM3-3B-Base": 8,
+     "gemma-2-2b": 8
+    }
+   },
+   "fMRI attention": {
+    "beyond_shared_depth_curve": {
+     "Llama-3.2-3B": 0.984,
+     "Llama-3.2-3B-Instruct": 0.98,
+     "OLMo-2-0425-1B": 0.99,
+     "OLMo-2-0425-1B-Instruct": 0.964,
+     "Qwen2.5-3B": 0.941,
+     "Qwen2.5-3B-Instruct": 0.939,
+     "Qwen3-1.7B": 0.922,
+     "Qwen3-1.7B-Base": 0.922,
+     "SmolLM3-3B": 0.991,
+     "SmolLM3-3B-Base": 0.992,
+     "gemma-2-2b": 0.993,
+     "gemma-2-2b-it": 0.995
+    },
+    "curve": {
+     "1": [
+      0.626,
+      0.865,
+      0.941
+     ],
+     "2": [
+      0.554,
+      0.881,
+      0.966
+     ],
+     "5": [
+      0.737,
+      0.937,
+      0.984
+     ],
+     "10": [
+      0.859,
+      0.966,
+      0.992
+     ]
+    },
+    "lowest_set_agreement": {
+     "Llama-3.2-3B": 0.976,
+     "Llama-3.2-3B-Instruct": 0.989,
+     "OLMo-2-0425-1B": 0.985,
+     "OLMo-2-0425-1B-Instruct": 0.971,
+     "Qwen2.5-3B": 0.869,
+     "Qwen2.5-3B-Instruct": 0.884,
+     "Qwen3-1.7B": 0.95,
+     "Qwen3-1.7B-Base": 0.943,
+     "SmolLM3-3B": 0.993,
+     "SmolLM3-3B-Base": 0.99,
+     "gemma-2-2b": 0.971,
+     "gemma-2-2b-it": 0.977
+    },
+    "n_reliable": 12,
+    "n_told": 5,
+    "similarity": {
+     "other": 0.739,
+     "same": 0.99,
+     "sibling": 0.954
+    },
+    "told_apart": {
+     "Llama-3.2-3B": 7,
+     "OLMo-2-0425-1B": 8,
+     "Qwen2.5-3B": 4,
+     "Qwen3-1.7B-Base": 7,
+     "SmolLM3-3B-Base": 8,
+     "gemma-2-2b": 8
+    }
+   },
+   "fMRI residual": {
+    "beyond_shared_depth_curve": {
+     "Llama-3.2-3B": 0.993,
+     "Llama-3.2-3B-Instruct": 0.989,
+     "OLMo-2-0425-1B": 0.996,
+     "OLMo-2-0425-1B-Instruct": 0.997,
+     "Qwen2.5-3B": 0.852,
+     "Qwen2.5-3B-Instruct": 0.851,
+     "Qwen3-1.7B": 1.0,
+     "Qwen3-1.7B-Base": 1.0,
+     "SmolLM3-3B": 0.997,
+     "SmolLM3-3B-Base": 0.995,
+     "gemma-2-2b": 0.991,
+     "gemma-2-2b-it": 0.991
+    },
+    "curve": {
+     "1": [
+      0.874,
+      0.978,
+      1.0
+     ],
+     "2": [
+      0.932,
+      0.989,
+      1.0
+     ],
+     "5": [
+      0.991,
+      0.998,
+      1.0
+     ],
+     "10": [
+      0.999,
+      1.0,
+      1.0
+     ]
+    },
+    "lowest_set_agreement": {
+     "Llama-3.2-3B": 1.0,
+     "Llama-3.2-3B-Instruct": 1.0,
+     "OLMo-2-0425-1B": 1.0,
+     "OLMo-2-0425-1B-Instruct": 1.0,
+     "Qwen2.5-3B": 0.999,
+     "Qwen2.5-3B-Instruct": 0.999,
+     "Qwen3-1.7B": 0.999,
+     "Qwen3-1.7B-Base": 1.0,
+     "SmolLM3-3B": 0.999,
+     "SmolLM3-3B-Base": 0.999,
+     "gemma-2-2b": 0.999,
+     "gemma-2-2b-it": 0.999
+    },
+    "n_reliable": 12,
+    "n_told": 5,
+    "similarity": {
+     "other": 0.966,
+     "same": 0.998,
+     "sibling": 0.995
+    },
+    "told_apart": {
+     "Llama-3.2-3B": 8,
+     "OLMo-2-0425-1B": 8,
+     "Qwen2.5-3B": 4,
+     "Qwen3-1.7B-Base": 8,
+     "SmolLM3-3B-Base": 8,
+     "gemma-2-2b": 8
+    }
+   },
+   "lesion mean_rest": {
+    "beyond_shared_depth_curve": {
+     "Llama-3.2-3B": 0.892,
+     "Llama-3.2-3B-Instruct": 0.876,
+     "OLMo-2-0425-1B": 0.885,
+     "OLMo-2-0425-1B-Instruct": 0.88,
+     "Qwen2.5-3B": 0.921,
+     "Qwen2.5-3B-Instruct": 0.91,
+     "Qwen3-1.7B": 0.899,
+     "Qwen3-1.7B-Base": 0.909,
+     "SmolLM3-3B": 0.892,
+     "SmolLM3-3B-Base": 0.891,
+     "gemma-2-2b": 0.886,
+     "gemma-2-2b-it": 0.885
+    },
+    "curve": {
+     "1": [
+      0.483,
+      0.579,
+      0.683
+     ],
+     "2": [
+      0.642,
+      0.727,
+      0.799
+     ],
+     "5": [
+      0.815,
+      0.857,
+      0.9
+     ],
+     "10": [
+      0.895,
+      0.914,
+      0.945
+     ]
+    },
+    "lowest_set_agreement": {
+     "Llama-3.2-3B": 0.907,
+     "Llama-3.2-3B-Instruct": 0.88,
+     "OLMo-2-0425-1B": 0.855,
+     "OLMo-2-0425-1B-Instruct": 0.89,
+     "Qwen2.5-3B": 0.898,
+     "Qwen2.5-3B-Instruct": 0.897,
+     "Qwen3-1.7B": 0.901,
+     "Qwen3-1.7B-Base": 0.955,
+     "SmolLM3-3B": 0.938,
+     "SmolLM3-3B-Base": 0.92,
+     "gemma-2-2b": 0.887,
+     "gemma-2-2b-it": 0.895
+    },
+    "n_reliable": 12,
+    "n_told": 3,
+    "similarity": {
+     "other": 0.736,
+     "same": 0.96,
+     "sibling": 0.933
+    },
+    "told_apart": {
+     "Llama-3.2-3B": 4,
+     "OLMo-2-0425-1B": 7,
+     "Qwen2.5-3B": 4,
+     "Qwen3-1.7B-Base": 8,
+     "SmolLM3-3B-Base": 4,
+     "gemma-2-2b": 7
+    }
+   },
+   "lesion zero": {
+    "beyond_shared_depth_curve": {
+     "Llama-3.2-3B": 0.925,
+     "Llama-3.2-3B-Instruct": 0.929,
+     "OLMo-2-0425-1B": 0.817,
+     "OLMo-2-0425-1B-Instruct": 0.796,
+     "Qwen2.5-3B": 0.939,
+     "Qwen2.5-3B-Instruct": 0.912,
+     "Qwen3-1.7B": 0.867,
+     "Qwen3-1.7B-Base": 0.882,
+     "SmolLM3-3B": 0.915,
+     "SmolLM3-3B-Base": 0.925,
+     "gemma-2-2b": 0.955,
+     "gemma-2-2b-it": 0.951
+    },
+    "curve": {
+     "1": [
+      0.358,
+      0.556,
+      0.676
+     ],
+     "2": [
+      0.518,
+      0.695,
+      0.783
+     ],
+     "5": [
+      0.732,
+      0.838,
+      0.881
+     ],
+     "10": [
+      0.839,
+      0.906,
+      0.929
+     ]
+    },
+    "lowest_set_agreement": {
+     "Llama-3.2-3B": 0.934,
+     "Llama-3.2-3B-Instruct": 0.902,
+     "OLMo-2-0425-1B": 0.817,
+     "OLMo-2-0425-1B-Instruct": 0.857,
+     "Qwen2.5-3B": 0.928,
+     "Qwen2.5-3B-Instruct": 0.904,
+     "Qwen3-1.7B": 0.877,
+     "Qwen3-1.7B-Base": 0.906,
+     "SmolLM3-3B": 0.897,
+     "SmolLM3-3B-Base": 0.928,
+     "gemma-2-2b": 0.865,
+     "gemma-2-2b-it": 0.82
+    },
+    "n_reliable": 12,
+    "n_told": 3,
+    "similarity": {
+     "other": 0.691,
+     "same": 0.958,
+     "sibling": 0.928
+    },
+    "told_apart": {
+     "Llama-3.2-3B": 5,
+     "OLMo-2-0425-1B": 7,
+     "Qwen2.5-3B": 4,
+     "Qwen3-1.7B-Base": 8,
+     "SmolLM3-3B-Base": 5,
+     "gemma-2-2b": 7
+    }
+   }
+  },
+  "n_models": 12,
+  "set_sizes": {
+   "A": 10,
+   "B": 10,
+   "C": 10,
+   "D": 10
+  }
+ },
+ "stage2": {
+  "modes": {
+   "FLAIR distance": {
+    "beyond_shared_depth_curve": {
+     "Llama-3.2-3B": 0.841,
+     "Llama-3.2-3B-Instruct": 0.892,
+     "Qwen2.5-3B": 0.97,
+     "Qwen2.5-3B-Instruct": 0.964,
+     "gemma-2-2b": 0.971,
+     "gemma-2-2b-it": 0.949
+    },
+    "curve": {
+     "1": [
+      0.575,
+      0.74,
+      0.858
+     ],
+     "2": [
+      0.72,
+      0.834,
+      0.904
+     ],
+     "5": [
+      0.853,
+      0.914,
+      0.952
+     ],
+     "10": [
+      0.902,
+      0.948,
+      0.975
+     ]
+    },
+    "lowest_set_agreement": {
+     "Llama-3.2-3B": 0.951,
+     "Llama-3.2-3B-Instruct": 0.962,
+     "Qwen2.5-3B": 0.867,
+     "Qwen2.5-3B-Instruct": 0.864,
+     "gemma-2-2b": 0.903,
+     "gemma-2-2b-it": 0.925
+    },
+    "n_reliable": 6,
+    "n_told": 0,
+    "similarity": {
+     "other": 0.9,
+     "same": 0.991,
+     "sibling": 0.991
+    },
+    "told_apart": {
+     "Llama-3.2-3B": 6,
+     "Qwen2.5-3B": 5,
+     "gemma-2-2b": 6
+    }
+   },
+   "FLAIR entropy": {
+    "beyond_shared_depth_curve": {
+     "Llama-3.2-3B": 0.984,
+     "Llama-3.2-3B-Instruct": 0.986,
+     "Qwen2.5-3B": 0.694,
+     "Qwen2.5-3B-Instruct": 0.57,
+     "gemma-2-2b": 0.994,
+     "gemma-2-2b-it": 0.991
+    },
+    "curve": {
+     "1": [
+      0.276,
+      0.565,
+      0.783
+     ],
+     "2": [
+      0.344,
+      0.636,
+      0.846
+     ],
+     "5": [
+      0.524,
+      0.757,
+      0.89
+     ],
+     "10": [
+      0.617,
+      0.826,
+      0.927
+     ]
+    },
+    "lowest_set_agreement": {
+     "Llama-3.2-3B": 0.951,
+     "Llama-3.2-3B-Instruct": 0.949,
+     "Qwen2.5-3B": 0.929,
+     "Qwen2.5-3B-Instruct": 0.905,
+     "gemma-2-2b": 0.61,
+     "gemma-2-2b-it": 0.619
+    },
+    "n_reliable": 4,
+    "n_told": 1,
+    "similarity": {
+     "other": 0.22,
+     "same": 0.956,
+     "sibling": 0.937
+    },
+    "told_apart": {
+     "Llama-3.2-3B": 6,
+     "Qwen2.5-3B": 4,
+     "gemma-2-2b": 8
+    }
+   },
+   "fMRI MLP": {
+    "beyond_shared_depth_curve": {
+     "Llama-3.2-3B": 0.983,
+     "Llama-3.2-3B-Instruct": 0.981,
+     "Qwen2.5-3B": 0.959,
+     "Qwen2.5-3B-Instruct": 0.957,
+     "gemma-2-2b": 0.978,
+     "gemma-2-2b-it": 0.976
+    },
+    "curve": {
+     "1": [
+      0.695,
+      0.875,
+      0.978
+     ],
+     "2": [
+      0.744,
+      0.902,
+      0.987
+     ],
+     "5": [
+      0.822,
+      0.936,
+      0.993
+     ],
+     "10": [
+      0.867,
+      0.953,
+      0.996
+     ]
+    },
+    "lowest_set_agreement": {
+     "Llama-3.2-3B": 0.997,
+     "Llama-3.2-3B-Instruct": 0.995,
+     "Qwen2.5-3B": 0.868,
+     "Qwen2.5-3B-Instruct": 0.839,
+     "gemma-2-2b": 0.984,
+     "gemma-2-2b-it": 0.994
+    },
+    "n_reliable": 6,
+    "n_told": 2,
+    "similarity": {
+     "other": 0.416,
+     "same": 0.984,
+     "sibling": 0.943
+    },
+    "told_apart": {
+     "Llama-3.2-3B": 8,
+     "Qwen2.5-3B": 4,
+     "gemma-2-2b": 8
+    }
+   },
+   "fMRI attention": {
+    "beyond_shared_depth_curve": {
+     "Llama-3.2-3B": 0.988,
+     "Llama-3.2-3B-Instruct": 0.987,
+     "Qwen2.5-3B": 0.981,
+     "Qwen2.5-3B-Instruct": 0.981,
+     "gemma-2-2b": 0.99,
+     "gemma-2-2b-it": 0.991
+    },
+    "curve": {
+     "1": [
+      0.593,
+      0.822,
+      0.955
+     ],
+     "2": [
+      0.642,
+      0.857,
+      0.972
+     ],
+     "5": [
+      0.826,
+      0.933,
+      0.987
+     ],
+     "10": [
+      0.889,
+      0.958,
+      0.991
+     ]
+    },
+    "lowest_set_agreement": {
+     "Llama-3.2-3B": 0.991,
+     "Llama-3.2-3B-Instruct": 0.986,
+     "Qwen2.5-3B": 0.952,
+     "Qwen2.5-3B-Instruct": 0.949,
+     "gemma-2-2b": 0.988,
+     "gemma-2-2b-it": 0.988
+    },
+    "n_reliable": 6,
+    "n_told": 2,
+    "similarity": {
+     "other": 0.647,
+     "same": 0.994,
+     "sibling": 0.988
+    },
+    "told_apart": {
+     "Llama-3.2-3B": 8,
+     "Qwen2.5-3B": 5,
+     "gemma-2-2b": 8
+    }
+   },
+   "fMRI residual": {
+    "beyond_shared_depth_curve": {
+     "Llama-3.2-3B": 0.975,
+     "Llama-3.2-3B-Instruct": 0.977,
+     "Qwen2.5-3B": 0.905,
+     "Qwen2.5-3B-Instruct": 0.901,
+     "gemma-2-2b": 0.978,
+     "gemma-2-2b-it": 0.982
+    },
+    "curve": {
+     "1": [
+      0.828,
+      0.945,
+      1.0
+     ],
+     "2": [
+      0.976,
+      0.992,
+      1.0
+     ],
+     "5": [
+      0.993,
+      0.998,
+      1.0
+     ],
+     "10": [
+      0.999,
+      1.0,
+      1.0
+     ]
+    },
+    "lowest_set_agreement": {
+     "Llama-3.2-3B": 1.0,
+     "Llama-3.2-3B-Instruct": 1.0,
+     "Qwen2.5-3B": 0.999,
+     "Qwen2.5-3B-Instruct": 1.0,
+     "gemma-2-2b": 0.999,
+     "gemma-2-2b-it": 1.0
+    },
+    "n_reliable": 6,
+    "n_told": 2,
+    "similarity": {
+     "other": 0.967,
+     "same": 0.998,
+     "sibling": 0.995
+    },
+    "told_apart": {
+     "Llama-3.2-3B": 8,
+     "Qwen2.5-3B": 5,
+     "gemma-2-2b": 8
+    }
+   },
+   "lesion mean_rest": {
+    "beyond_shared_depth_curve": {
+     "Llama-3.2-3B": 0.884,
+     "Llama-3.2-3B-Instruct": 0.887,
+     "Qwen2.5-3B": 0.957,
+     "Qwen2.5-3B-Instruct": 0.948,
+     "gemma-2-2b": 0.942,
+     "gemma-2-2b-it": 0.928
+    },
+    "curve": {
+     "1": [
+      0.407,
+      0.557,
+      0.626
+     ],
+     "2": [
+      0.58,
+      0.7,
+      0.755
+     ],
+     "5": [
+      0.782,
+      0.845,
+      0.878
+     ],
+     "10": [
+      0.881,
+      0.906,
+      0.927
+     ]
+    },
+    "lowest_set_agreement": {
+     "Llama-3.2-3B": 0.906,
+     "Llama-3.2-3B-Instruct": 0.915,
+     "Qwen2.5-3B": 0.933,
+     "Qwen2.5-3B-Instruct": 0.936,
+     "gemma-2-2b": 0.91,
+     "gemma-2-2b-it": 0.886
+    },
+    "n_reliable": 6,
+    "n_told": 2,
+    "similarity": {
+     "other": 0.672,
+     "same": 0.964,
+     "sibling": 0.943
+    },
+    "told_apart": {
+     "Llama-3.2-3B": 6,
+     "Qwen2.5-3B": 7,
+     "gemma-2-2b": 8
+    }
+   },
+   "lesion zero": {
+    "beyond_shared_depth_curve": {
+     "Llama-3.2-3B": 0.961,
+     "Llama-3.2-3B-Instruct": 0.966,
+     "Qwen2.5-3B": 0.95,
+     "Qwen2.5-3B-Instruct": 0.945,
+     "gemma-2-2b": 0.97,
+     "gemma-2-2b-it": 0.969
+    },
+    "curve": {
+     "1": [
+      0.382,
+      0.555,
+      0.653
+     ],
+     "2": [
+      0.544,
+      0.693,
+      0.774
+     ],
+     "5": [
+      0.743,
+      0.841,
+      0.894
+     ],
+     "10": [
+      0.846,
+      0.906,
+      0.94
+     ]
+    },
+    "lowest_set_agreement": {
+     "Llama-3.2-3B": 0.946,
+     "Llama-3.2-3B-Instruct": 0.922,
+     "Qwen2.5-3B": 0.951,
+     "Qwen2.5-3B-Instruct": 0.943,
+     "gemma-2-2b": 0.896,
+     "gemma-2-2b-it": 0.867
+    },
+    "n_reliable": 6,
+    "n_told": 3,
+    "similarity": {
+     "other": 0.508,
+     "same": 0.968,
+     "sibling": 0.883
+    },
+    "told_apart": {
+     "Llama-3.2-3B": 8,
+     "Qwen2.5-3B": 8,
+     "gemma-2-2b": 8
+    }
+   }
+  },
+  "n_models": 6,
+  "set_sizes": {
+   "A": 15,
+   "B": 15,
+   "C": 15,
+   "D": 15
+  }
+ }
+}
