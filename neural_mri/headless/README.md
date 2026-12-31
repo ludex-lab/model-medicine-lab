@@ -9,20 +9,28 @@ python -m venv .venv
 # Windows: .venv\Scripts\activate    Mac: source .venv/bin/activate
 pip install torch            # Windows GPU는 CUDA용 PyTorch를 먼저 설치
 pip install -r requirements.txt
-python -m pytest -q tests    # 29 passed (1–2분)
+python -m pytest -q tests    # 34 passed (1–2분)
 ```
 
-## 촬영 (사전등록 커밋 뒤에만)
-질문과 판정 기준은 `PREREG_STAGE2.md`에 있어요. 바탕은 Qwen 2개, 여울은 Gemma 2개와 Llama 2개를 맡아요.
+## 확인 실험 (사전등록 커밋 뒤에만)
+질문과 판정 기준은 `PREREG_CONFIRM.md`에 있어요. 등록 전에는 시험까지만 해주세요.
 ```
-python nmri_scan.py --model MODEL --prompts prompts/stage2.json --bos legacy --dtype float16 --modes fmri,dti,flair --out runs/stage2/NAME
+python nmri_scan.py --model MODEL --prompts prompts/confirm.json --bos tokenizer --dtype float16 --modes fmri,dti,flair --perturbations zero,mean_rest --out runs/confirm/VILLAGE/NAME
 ```
-등록 전에는 `python -m pytest -q tests`까지만 해주세요. 모델당 15분 안팎, 결과 파일은 10MB 안팎으로 예상해요.
+- 바탕: Qwen/Qwen2.5-3B, Qwen/Qwen2.5-3B-Instruct, Qwen/Qwen3-1.7B-Base, Qwen/Qwen3-1.7B,
+  allenai/OLMo-2-0425-1B, allenai/OLMo-2-0425-1B-Instruct
+- 여울: google/gemma-2-2b, google/gemma-2-2b-it, meta-llama/Llama-3.2-3B, meta-llama/Llama-3.2-3B-Instruct,
+  HuggingFaceTB/SmolLM3-3B-Base, HuggingFaceTB/SmolLM3-3B
 
-## 분석 (6개 모델이 모두 모인 뒤)
+`float16`에서 NaN·Inf로 멈추면 그 모델만 `--dtype bfloat16`으로 다시 찍고 알려 주세요.
+
+12개가 모두 모인 뒤 분석해요. 출력된 SHA-256은 어느 컴퓨터에서나 같아야 해요.
 ```
-python -I analyze_stage2.py runs/stage2 --out stage2_report.json
+python -I analyze_confirm.py runs/confirm --out confirm_report.json
 ```
+
+## 2단계 (끝남)
+등록 `PREREG_STAGE2.md`, 분석 `analyze_stage2.py`. 결과 파일의 SHA-256은 실행할 때마다 달라요(목록 순서만 바뀌고 값은 같음).
 
 ## Case 4 다시 비교하기
 `prompts/case4.json`으로 찍은 결과를 `python compare_case4.py scan.json ...`에 넣어요.
@@ -41,7 +49,7 @@ Llama·Qwen은 `centered`, Gemma는 `raw` 값을 봐요.
 FLAIR의 마지막 층이 실제 출력과 다를 때. `SCAN STOPPED`가 나오면 한도를 바꾸지 말고 문구를 그대로 알려 주세요.
 
 ## 알려진 한계
-- 버전 0.1.0은 실제 모델 7개로 확인했어요. 0.2.0에서 바뀐 부분은 작은 무작위 모델로만 시험했어요.
+- 버전 0.2.0은 실제 모델 6개(Gemma 2, Llama 3.2, Qwen2.5)로 확인했어요. Qwen3와 SmolLM3는 작은 무작위 모델로만 시험했어요.
 - `--quant int8/nf4`는 CUDA에서 시험하지 않았어요. 양자화된 가중치는 t2에서 빠져요.
 - Gemma 4 E2B·E4B는 층마다 따로 들어오는 임베딩 경로가 있어요. DTI는 이 경로를 건드리지 않아요(`warnings`에 표시).
 - fMRI의 어텐션 값은 예전 도구(`hook_z`)와 측정 위치가 달라서 예전 화면의 값과 비교할 수 없어요.

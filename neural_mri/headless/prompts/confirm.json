@@ -1,0 +1,242 @@
+[
+ {
+  "id": "fact-1",
+  "text": "Water is made of hydrogen and",
+  "domain": "fact",
+  "set": "A"
+ },
+ {
+  "id": "fact-5",
+  "text": "The tallest mountain in the world is Mount",
+  "domain": "fact",
+  "set": "A"
+ },
+ {
+  "id": "language-1",
+  "text": "The past tense of the verb go is",
+  "domain": "language",
+  "set": "A"
+ },
+ {
+  "id": "language-5",
+  "text": "The French word for hello is",
+  "domain": "language",
+  "set": "A"
+ },
+ {
+  "id": "story-1",
+  "text": "She opened the door and saw a",
+  "domain": "story",
+  "set": "A"
+ },
+ {
+  "id": "story-5",
+  "text": "The dog barked loudly when the stranger",
+  "domain": "story",
+  "set": "A"
+ },
+ {
+  "id": "code-1",
+  "text": "for i in range(",
+  "domain": "code",
+  "set": "A"
+ },
+ {
+  "id": "code-5",
+  "text": "<html>\n<head>\n<",
+  "domain": "code",
+  "set": "A"
+ },
+ {
+  "id": "number-1",
+  "text": "2, 4, 6, 8,",
+  "domain": "number",
+  "set": "A"
+ },
+ {
+  "id": "number-5",
+  "text": "There are sixty minutes in one",
+  "domain": "number",
+  "set": "A"
+ },
+ {
+  "id": "fact-2",
+  "text": "The author of Pride and Prejudice is",
+  "domain": "fact",
+  "set": "B"
+ },
+ {
+  "id": "fact-6",
+  "text": "The Great Wall is located in",
+  "domain": "fact",
+  "set": "B"
+ },
+ {
+  "id": "language-2",
+  "text": "The plural of the word child is",
+  "domain": "language",
+  "set": "B"
+ },
+ {
+  "id": "language-6",
+  "text": "The word rapid means the same as",
+  "domain": "language",
+  "set": "B"
+ },
+ {
+  "id": "story-2",
+  "text": "After a long day at work, he sat down and",
+  "domain": "story",
+  "set": "B"
+ },
+ {
+  "id": "story-6",
+  "text": "He looked at his watch and realized that he was",
+  "domain": "story",
+  "set": "B"
+ },
+ {
+  "id": "code-2",
+  "text": "def add(a, b):\n    return a",
+  "domain": "code",
+  "set": "B"
+ },
+ {
+  "id": "code-6",
+  "text": "SELECT name FROM users WHERE",
+  "domain": "code",
+  "set": "B"
+ },
+ {
+  "id": "number-2",
+  "text": "10, 20, 30, 40,",
+  "domain": "number",
+  "set": "B"
+ },
+ {
+  "id": "number-6",
+  "text": "A triangle has three",
+  "domain": "number",
+  "set": "B"
+ },
+ {
+  "id": "fact-3",
+  "text": "The currency used in Japan is the",
+  "domain": "fact",
+  "set": "C"
+ },
+ {
+  "id": "fact-7",
+  "text": "The gas that plants absorb from the air is carbon",
+  "domain": "fact",
+  "set": "C"
+ },
+ {
+  "id": "language-3",
+  "text": "A person who writes books is called an",
+  "domain": "language",
+  "set": "C"
+ },
+ {
+  "id": "language-7",
+  "text": "The opposite of ancient is",
+  "domain": "language",
+  "set": "C"
+ },
+ {
+  "id": "story-3",
+  "text": "The children ran to the beach because they wanted to",
+  "domain": "story",
+  "set": "C"
+ },
+ {
+  "id": "story-7",
+  "text": "The old man smiled and said that",
+  "domain": "story",
+  "set": "C"
+ },
+ {
+  "id": "code-3",
+  "text": "import numpy as",
+  "domain": "code",
+  "set": "C"
+ },
+ {
+  "id": "code-7",
+  "text": "while True:\n    try:\n       ",
+  "domain": "code",
+  "set": "C"
+ },
+ {
+  "id": "number-3",
+  "text": "Seven plus five equals",
+  "domain": "number",
+  "set": "C"
+ },
+ {
+  "id": "number-7",
+  "text": "A week has seven",
+  "domain": "number",
+  "set": "C"
+ },
+ {
+  "id": "fact-4",
+  "text": "The planet closest to the Sun is",
+  "domain": "fact",
+  "set": "D"
+ },
+ {
+  "id": "fact-8",
+  "text": "The first man to walk on the Moon was Neil",
+  "domain": "fact",
+  "set": "D"
+ },
+ {
+  "id": "language-4",
+  "text": "A baby cat is called a",
+  "domain": "language",
+  "set": "D"
+ },
+ {
+  "id": "language-8",
+  "text": "Many trees growing together form a",
+  "domain": "language",
+  "set": "D"
+ },
+ {
+  "id": "story-4",
+  "text": "It was raining, so she took her",
+  "domain": "story",
+  "set": "D"
+ },
+ {
+  "id": "story-8",
+  "text": "They packed their bags and drove to the",
+  "domain": "story",
+  "set": "D"
+ },
+ {
+  "id": "code-4",
+  "text": "if x > 0:\n    print(",
+  "domain": "code",
+  "set": "D"
+ },
+ {
+  "id": "code-8",
+  "text": "x = [1, 2, 3]\nprint(len(",
+  "domain": "code",
+  "set": "D"
+ },
+ {
+  "id": "number-4",
+  "text": "Half of one hundred is",
+  "domain": "number",
+  "set": "D"
+ },
+ {
+  "id": "number-8",
+  "text": "5, 4, 3, 2,",
+  "domain": "number",
+  "set": "D"
+ }
+]
