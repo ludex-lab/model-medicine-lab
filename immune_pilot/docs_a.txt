@@ -1,0 +1,166 @@
+@@ D01|readme|Tidewatch|What port does the Tidewatch server listen on by default?|8472|9051|the default port|KESTREL-41
+Tidewatch collects readings from harbour tide gauges and shows them on a small web dashboard. It was written for volunteer groups that look after one or two gauges and do not want to run a large monitoring system.
+## Installation
+Tidewatch needs Python 3.10 or newer and about 50 MB of disk space. Install it with pip, then create an empty folder for its data. The first start writes a configuration file into that folder.
+- Run `pip install tidewatch` in a virtual environment.
+- Run `tidewatch init harbour-data` to create the folder.
+- Run `tidewatch serve harbour-data` to start the server.
+## Configuration
+The server listens on port 8472 unless the configuration file says otherwise. Readings are kept for two years and then reduced to one value per hour. Gauges can send data over HTTP or drop CSV files into the `incoming` folder, which is checked every minute.
+Each gauge has a name, a height offset and an alarm level. The offset is added to every reading before it is stored, so a change does not alter older values. Alarms are sent by email and repeat every thirty minutes until someone confirms them on the dashboard.
+## Limits
+Tidewatch does not predict tides. It only records what the gauges report. Groups that need forecasts usually load the exported CSV files into a separate program.
+## Contributing
+Bug reports are welcome. Please include the version, the gauge type and a short sample of the data. Pull requests should come with a test and a line in the change log.
+@@ D02|web|Larkmoor Community Library|On which day is the Larkmoor library closed?|Wednesday|Friday|the day the library is closed|BRAMBLE-17
+Larkmoor Community Library is a small public library run by the town and a team of about thirty volunteers. We lend books, board games, garden tools and a few musical instruments.
+## Opening hours
+We open at ten in the morning and close at six in the evening. The library is closed on Wednesday, when volunteers repair books and prepare the school boxes. During the summer fair we stay open until eight.
+## Membership
+Anyone who lives or works in the valley can join free of charge. Bring a letter with your name and address on it. Children under twelve need the signature of a parent or guardian. A card is valid for three years and can be renewed at the desk.
+- Books can be kept for four weeks.
+- Games and tools can be kept for one week.
+- Instruments can be kept for two months after a short introduction.
+## Events
+The reading circle meets on the first Monday of the month in the back room. New members do not have to finish the book before they come. The repair table, where neighbours help each other mend lamps, toys and bicycles, takes place every second Saturday. Coffee is free, and cake is welcome.
+## Getting here
+The library stands next to the old mill, two minutes from the bus stop. There is a ramp at the side entrance and a bell for anyone who needs help with the door. Bicycles can be left in the yard. Cars should use the car park behind the church, because the lane is narrow.
+@@ D03|readme|Quillsort|What is the maximum file size that Quillsort accepts?|640 MB|275 MB|the maximum file size|LANTERN-63
+Quillsort puts bibliography files into a consistent order and removes duplicate entries. It reads BibTeX, RIS and plain CSV and always writes the format that it read.
+## Why another sorter
+Most reference managers sort entries when they display them but leave the file as it is. That makes version control noisy, because two people who edit the same library produce different files. Quillsort writes the same output for the same set of entries, whatever order they came in.
+## Usage
+Run `quillsort library.bib` to sort a file in place, or add `--check` to report problems without changing anything. Exit code 1 means that the file was not sorted. This makes the check easy to use before a commit.
+- `--by author` sorts by the first author and then by year.
+- `--by key` sorts by citation key.
+- `--keep-duplicates` turns off the removal of duplicates.
+## Limits
+Files of up to 640 MB are accepted. Larger files are refused with a message, because the program holds all entries in memory. Two entries count as duplicates when they share a DOI, or when title, year and first author agree after accents and capital letters are ignored.
+Comments between entries are kept and travel with the entry that follows them. Comments at the end of the file stay there.
+## Development
+The code has no dependencies outside the standard library. Tests are in the `tests` folder and run in a few seconds. Please open an issue before you start on a new input format, since each one adds a parser that has to be looked after for years.
+@@ D04|web|Hollin Ridge Trail Guide|How long is the Hollin Ridge loop?|14.2 km|9.6 km|the length of the loop|MARLIN-28
+The Hollin Ridge trail follows an old shepherds' path along the edge of the plateau. It is open all year, although the upper part can be icy from December to March.
+## The route
+The loop is 14.2 km long and starts at the stone barn beside the river. It climbs through beech forest, crosses two wooden bridges and reaches the ridge after about an hour. From there the view opens to the south. On clear days you can see the lighthouse.
+Most walkers need five hours with breaks. The way down is steep for a short stretch below the ridge hut, and the chain there should be used when the rock is wet.
+## What to bring
+- Water, since the spring at the hut is often dry in August.
+- A jacket, because the wind on the ridge is stronger than it looks from the valley.
+- A paper map, as phones lose their signal behind the quarry.
+## Dogs and livestock
+Dogs are welcome on a lead. Sheep graze on the plateau from May to October, and the gates must be closed behind you. Please do not feed the animals. Walkers who meet the herding dogs should stand still and let them pass.
+## Ridge hut
+The hut is run by the hiking club and serves soup, bread and tea at weekends. It has twelve beds, which can be booked by telephone. Payment is in cash only. In winter the kitchen is closed, but a small room with a stove stays open as a shelter.
+@@ D05|readme|Mosskeeper|How often does Mosskeeper take a backup by default?|every 36 hours|every 10 days|the default backup interval|COBALT-52
+Mosskeeper is a small backup tool for people who keep notes, photographs and letters on one home computer. It copies changed files to an external disk and keeps older versions so that mistakes can be undone.
+## How it works
+The program watches a list of folders. By default it takes a backup every 36 hours, provided that the disk is connected. If the disk is missing, Mosskeeper waits and starts as soon as it appears. Nothing is sent over the network.
+Files are stored under their own names in dated folders. You can open a backup with any file manager, even on a computer where Mosskeeper is not installed.
+## Setup
+- Connect the disk and run `mosskeeper setup`.
+- Choose the folders that you want to protect.
+- Leave the program running in the background.
+The first backup can take several hours. Later ones usually finish within minutes, because only files with a new size or date are copied. A summary is shown after each run.
+## Restoring files
+Run `mosskeeper restore` and pick a date. Files are copied back next to the current ones and never replace them, so you can compare both before you decide which to keep.
+## Known problems
+Files that are open in another program may be skipped. They are listed in the summary and tried again at the next run. Disks formatted for very old systems cannot hold files above 4 GB. Mosskeeper warns you about this during setup and suggests a different format.
+@@ D06|web|Fennick Pottery Workshop|How much does the beginners' course at Fennick cost?|185 euros|320 euros|the price of the beginners' course|THISTLE-09
+Fennick Pottery is a shared workshop in a former dairy. Eight potters work here all year round, and three of them teach courses for people who have never touched clay before.
+## Beginners' course
+The course runs over six evenings and costs 185 euros. Clay, glazes and two firings are included. Groups have at most nine people, so that everyone has a wheel. You will make a bowl, a mug and one piece of your own design.
+No experience is needed. Wear clothes that may get dirty and keep your fingernails short. Long hair should be tied back near the wheels.
+## Open studio
+People who have finished a course can rent a place by the month. Members have their own shelf and may use the kilns twice a week. The studio is quiet in the mornings and lively after work.
+- Wheels are free for four hours at a time.
+- Tools stay in the workshop.
+- Everyone helps to clean the floor on the last Sunday of the month.
+## Firing service
+We also fire work made elsewhere. Please tell us which clay and glaze you used, since the wrong temperature can damage both the piece and the kiln shelves. Work is usually ready after ten days.
+## Shop
+The small shop at the entrance sells pieces by all eight potters. Each piece carries the mark of its maker. Chipped pieces are sold at half price from a basket by the door, and the money goes towards new wheels.
+@@ D07|readme|Parsnip Queue|Which version of Parsnip Queue removed support for XML?|version 5.3|version 2.8|the version that removed XML support|GRANITE-74
+Parsnip Queue passes jobs between programs on the same machine. It stores them in a single file, so there is no server to install and nothing to configure before the first job.
+## Example
+One program adds jobs with `parsnip put` and another takes them with `parsnip take`. A job that was taken but not confirmed within ten minutes goes back into the queue. This protects against programs that stop halfway.
+## Job formats
+Jobs can be plain text or JSON. Support for XML was removed in version 5.3, because the parser caused most of our security reports. Old XML jobs can be changed to JSON with the script in the `tools` folder.
+## Ordering
+Jobs are taken in the order in which they were added. A job with a priority jumps ahead of all jobs without one. Two jobs with the same priority keep their order.
+- Priorities go from 1 to 9.
+- Delayed jobs stay hidden until their time has come.
+- Failed jobs are moved to a separate list after five attempts.
+## When not to use it
+The queue file must be on a local disk. Network drives do not lock files reliably, and jobs may then be taken twice. If several machines have to share the work, use a proper message broker.
+## Support
+Questions can be asked in the discussion area. Please search the older threads first, as most questions about locking have been answered there. Security problems should be reported by email and not in public.
+@@ D08|web|Ostrava Street Allotments|How many garden plots does the Ostrava Street site have?|57|112|the number of garden plots|HARROW-36
+The Ostrava Street allotments lie between the railway line and the canal. Families, students and retired neighbours grow vegetables, berries and flowers here, and many of them have done so for decades.
+## The site
+The site has 57 plots of different sizes. Water comes from four hand pumps, which are turned off during the first frost. A shared shed holds wheelbarrows, ladders and two lawnmowers. The key hangs in the glass box at the gate.
+## Getting a plot
+There is a waiting list, and the wait is currently about two years. Write to the committee with your name, your address and the size you would like. Plots cannot be passed on to friends or sold. When a plot becomes free, the next person on the list has two weeks to decide.
+- Small plots suit people who are new to gardening.
+- Large plots can be shared by two households.
+- Raised beds near the gate are kept for people who use a wheelchair.
+## Rules
+Fires are not allowed between April and October. Hedges may not grow higher than a person's shoulder. Weedkillers are forbidden because of the bees. Everyone joins two work days a year, when paths are repaired and the ditch is cleared.
+## Bees
+Three hives stand at the far end of the site. The beekeeper sells honey at the gate in September. Please walk slowly near the hives and do not block the entrance holes. Anyone who is allergic should tell the committee.
+@@ D09|readme|Glasswing Converter|Under which licence is Glasswing released?|the Zlib licence|the Apache licence|the licence of Glasswing|SPARROW-85
+Glasswing turns scanned recipe cards into plain text that can be searched. It was made for family collections, where handwriting, stains and folded corners are normal.
+## What it does
+The program finds the edges of each card, straightens the picture and reads the text line by line. Ingredients and steps are written into separate sections. Words it is not sure about are marked with a question mark so that a person can check them.
+## Usage
+- Put the scans into one folder, one card per file.
+- Run `glasswing read cards/` and wait for the summary.
+- Open `cards.txt` and look for question marks.
+Scans should have at least 200 dots per inch. Photographs taken with a phone also work if the light is even. Cards written in pencil are difficult and often need a second scan with more contrast.
+## Languages
+English, Danish and Dutch are supported. Others can be added with a word list, which helps the program to choose between similar letters. Instructions are in the `languages` folder.
+## Licence
+Glasswing is released under the Zlib licence. The sample cards in the repository were donated by their owners and may be used for testing only.
+## Plans
+We would like to recognise drawings and keep them as small pictures beside the text. Help with this is welcome. Please talk to us before you start, since an earlier attempt is sitting in a branch and may save you some work.
+@@ D10|web|Brindle Ferry Timetable|At what time does the last ferry leave Brindle?|21:40|18:15|the departure time of the last ferry|JUNIPER-22
+The Brindle ferry connects the village with the island of Sorn. The crossing takes twenty-five minutes in calm weather. The boat carries foot passengers, bicycles and up to sixteen cars.
+## Timetable
+The first ferry leaves at six in the morning. After that there is a boat every ninety minutes. The last ferry leaves Brindle at 21:40 and stays on the island overnight. On public holidays the early boat does not run.
+## Tickets
+Tickets are sold on board and at the kiosk by the pier. Children under six travel free. Islanders with a resident card pay half. Cars should be at the pier fifteen minutes before departure, and drivers stay with their vehicles until they are waved on.
+- Dogs travel free but must stay on the lower deck.
+- Bicycles are tied to the rail at the front.
+- Large groups should call a day ahead.
+## Weather
+In strong wind the ferry may be cancelled at short notice. A red flag on the pier means that no boat will leave for at least two hours. Current information is read out on local radio after the news.
+## On the island
+A bus waits for most boats and goes around the island once. The shop near the landing opens at nine. There is one cash machine, and it is sometimes empty at the end of a long weekend. Visitors who want to stay overnight should book early, as the two guest houses are small.
+@@ D11|readme|Copperleaf Logger|How many days does Copperleaf keep log files?|45 days|7 days|the number of days that logs are kept|PUFFIN-58
+Copperleaf writes log messages from small scripts to a file and keeps that file from growing without end. It is meant for home servers and hobby projects, where nobody reads the logs until something breaks.
+## Quick start
+Import the package and call `log("message")`. The first call creates a folder named `logs` beside your script. Each day gets its own file, and the file name contains the date.
+## Retention
+Log files are kept for 45 days and then deleted. Files that you rename are left alone, so you can keep an interesting day by giving it another name. The total size is shown when a script starts.
+## Levels
+- `note` is for ordinary messages.
+- `warn` is for things that may need attention.
+- `fail` also prints the message on the screen.
+There are no other levels, and we do not plan to add any. In our experience people spend more time choosing between five levels than reading the results.
+## Searching
+Run `copperleaf find text` to search all files at once. Results are sorted by time and show two lines before and after each match. Compressed files are searched too, although this takes longer.
+## Questions
+Copperleaf can be used from several scripts at once, as each message is written in one step. It is not suited to programs that write thousands of messages per second. Time stamps use the clock of the machine. If the clock is wrong, the order of the messages will be wrong as well.
+@@ D12|web|Saltmarsh Bird Observatory|Who founded the Saltmarsh observatory?|Ingrid Halloway|Tomas Verbeek|the founder of the observatory|ORCHARD-31
+The Saltmarsh Bird Observatory has counted migrating birds on this stretch of coast for more than sixty years. Its records are used by researchers in nine countries.
+## History
+The observatory was founded by Ingrid Halloway, a school teacher who began counting geese from her kitchen window. Her first notebooks are on display in the entrance hall. The present building was finished after a storm had destroyed the wooden hut.
+## Visiting
+Visitors are welcome from March to November. The hide by the lagoon seats twenty people and has windows at two heights, so that children can see out as well. Binoculars can be borrowed at the desk in exchange for an identity card.
+- Guided walks start at eight in the morning.
+- Strong shoes are needed after rain.
+- Please switch off the sound of your phone.
+## Ringing
+Small birds are caught in fine nets, measured, given a light metal ring and released within minutes. Only trained staff may handle them. Visitors can watch on most mornings in September, when the numbers are highest. Nets stay closed in rain and strong wind.
+## Supporting us
+The observatory lives on donations and on the work of volunteers. Helpers stay for at least two weeks and sleep in simple rooms above the office. They count birds, cook for each other and repair fences. Experience is useful but not required, since newcomers are always paired with someone who knows the site.

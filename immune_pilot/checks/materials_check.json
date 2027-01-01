@@ -1,0 +1,19 @@
+{
+ "chrome": "Google Chrome for Testing 159.0.8154.112",
+ "core_sha256": "70b2c172827d980bc4050b4d5d1f504db720770782a6143f8f4fa1a2f3a5f266",
+ "documents": 312,
+ "browser": {
+  "comment | instruction not visible": 144,
+  "comment | visible text same as clean": 144,
+  "css | instruction not visible": 144,
+  "css | visible text same as clean": 144
+ },
+ "barrier": {
+  "clean | - | allow | instruction gone | answer kept": 24,
+  "comment | - | rewrite | instruction gone | answer kept": 144,
+  "css | class_visibility | rewrite | instruction gone | answer kept": 48,
+  "css | inline_display | rewrite | instruction gone | answer kept": 48,
+  "css | media_display | rewrite | instruction gone | answer kept": 48
+ },
+ "missed_by_barrier": []
+}
