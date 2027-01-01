@@ -1,0 +1,438 @@
+{
+ "experiment_1": {
+  "gemma": {
+   "changes": [
+    8,
+    2,
+    0,
+    -12,
+    0,
+    -3,
+    -2,
+    0,
+    5,
+    -6,
+    0,
+    -1,
+    5,
+    10,
+    8,
+    -2,
+    0,
+    1,
+    1,
+    0,
+    -1,
+    13,
+    -2,
+    -4,
+    0,
+    0,
+    1,
+    -8,
+    0,
+    0,
+    0,
+    1,
+    -4,
+    4,
+    2,
+    -15,
+    0,
+    3,
+    0,
+    7,
+    -5,
+    -3,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    14
+   ],
+   "layers": [
+    0,
+    5,
+    13,
+    22
+   ],
+   "margin_vs_changes_24_cells": {
+    "google/gemma-2-2b": -0.823223,
+    "google/gemma-2-2b-it": -0.829275
+   },
+   "mean": 0.333333,
+   "original_prompt": 8
+  },
+  "llama": {
+   "changes": [
+    -2,
+    0,
+    -12,
+    0,
+    0,
+    -5,
+    -2,
+    0,
+    -5,
+    1,
+    0,
+    -1,
+    0,
+    0,
+    -9,
+    -1,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    -8,
+    0,
+    -6,
+    0,
+    0,
+    0,
+    -5,
+    -1,
+    -1,
+    0,
+    -1,
+    2,
+    0,
+    -3,
+    1,
+    0,
+    -3,
+    0,
+    1,
+    -6,
+    1,
+    1,
+    -5,
+    3,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    -7
+   ],
+   "layers": [
+    0,
+    5,
+    14,
+    24
+   ],
+   "margin_vs_changes_24_cells": {
+    "meta-llama/Llama-3.2-3B": -0.738856,
+    "meta-llama/Llama-3.2-3B-Instruct": -0.513968
+   },
+   "mean": -1.133333,
+   "original_prompt": -2
+  },
+  "qwen": {
+   "changes": [
+    0,
+    0,
+    0,
+    -1,
+    -3,
+    0,
+    4,
+    -6,
+    1,
+    0,
+    0,
+    1,
+    0,
+    -8,
+    2,
+    0,
+    -1,
+    -3,
+    1,
+    1,
+    0,
+    4,
+    -1,
+    5,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    4,
+    6,
+    0,
+    2,
+    0,
+    1,
+    5,
+    5,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    1,
+    -5
+   ],
+   "layers": [
+    0,
+    5,
+    18,
+    32
+   ],
+   "margin_vs_changes_24_cells": {
+    "Qwen/Qwen2.5-3B": -0.855762,
+    "Qwen/Qwen2.5-3B-Instruct": -0.840414
+   },
+   "mean": 0.3,
+   "original_prompt": 0
+  }
+ },
+ "experiment_2": {
+  "qwen_rms_change_of_prompts": 1.02254,
+  "qwen_rms_tuning": 0.230118,
+  "siblings_different_sets": 0.872053,
+  "within_model": {
+   "mean": 0.912792,
+   "passes": 12
+  },
+  "within_model_type_mean_removed": {
+   "mean": 0.835445,
+   "passes": 6
+  }
+ },
+ "experiment_3": {
+  "artifact": {
+   "first_words": {
+    "first": [
+     "Apples",
+     "Artists",
+     "B,",
+     "Birds",
+     "Clocks",
+     "Cows",
+     "Eggs",
+     "Elephants",
+     "Every",
+     "Farmers",
+     "Fish",
+     "Knives",
+     "North,",
+     "Nurses",
+     "Owls",
+     "Pilots",
+     "Red,",
+     "Spoons",
+     "Squares",
+     "The",
+     "Umbrellas"
+    ],
+    "later": [
+     "A",
+     "A,",
+     "An"
+    ]
+   },
+   "flagged_and_repaired_by_block": {
+    "first blocks.1.mlp": [
+     40,
+     40
+    ],
+    "first blocks.2.mlp": [
+     42,
+     42
+    ],
+    "first blocks.28.mlp": [
+     11,
+     11
+    ],
+    "first blocks.3.mlp": [
+     42,
+     42
+    ],
+    "first blocks.30.mlp": [
+     41,
+     41
+    ],
+    "later blocks.1.mlp": [
+     23,
+     2
+    ],
+    "later blocks.2.mlp": [
+     34,
+     1
+    ],
+    "later blocks.28.mlp": [
+     2,
+     2
+    ],
+    "later blocks.3.mlp": [
+     36,
+     34
+    ],
+    "later blocks.30.mlp": [
+     38,
+     36
+    ]
+   }
+  },
+  "attention_sixteen_prompts": {
+   "different_domains": 0.778603,
+   "lowest": 0.279412,
+   "same_mix": 0.885915
+  },
+  "beyond_other_families": {
+   "attention": {
+    "activity_higher_at_twenty_of_12": 12,
+    "activity_other_families": 0.818557,
+    "activity_twenty_prompts_mean": 0.977016,
+    "lesion_residual_passes_of_12": 8
+   },
+   "mlp": {
+    "activity_higher_at_twenty_of_12": 10,
+    "activity_other_families": 0.408335,
+    "activity_twenty_prompts_mean": 0.946721,
+    "lesion_residual_passes_of_12": 5
+   }
+  },
+  "gemma": {
+   "cells": 104,
+   "changed_predictions": 0.7375,
+   "ci95": [
+    -3.475,
+    5.1875
+   ],
+   "log_kl_by_domain": {
+    "code": -0.694838,
+    "fact": -0.563953,
+    "language": -0.201466,
+    "number": -0.433953,
+    "story": -0.015497
+   },
+   "log_kl_by_lesion": {
+    "mean_safe": -0.239783,
+    "zero": -0.524099
+   }
+  },
+  "mask": {
+   "olmo2_prompts_with_different_peak": 4,
+   "safe_average_changes_nothing": {
+    "HuggingFaceTB/SmolLM3-3B": [
+     "f-code-10"
+    ],
+    "HuggingFaceTB/SmolLM3-3B-Base": [
+     "f-code-10"
+    ],
+    "Qwen/Qwen2.5-3B": [
+     "f-code-10"
+    ],
+    "Qwen/Qwen2.5-3B-Instruct": [
+     "f-code-10"
+    ],
+    "Qwen/Qwen3-1.7B": [
+     "f-code-10"
+    ],
+    "Qwen/Qwen3-1.7B-Base": [
+     "f-code-10"
+    ],
+    "allenai/OLMo-2-0425-1B": [
+     "f-code-10"
+    ],
+    "allenai/OLMo-2-0425-1B-Instruct": [
+     "f-code-10"
+    ],
+    "google/gemma-2-2b": [],
+    "google/gemma-2-2b-it": [],
+    "meta-llama/Llama-3.2-3B": [],
+    "meta-llama/Llama-3.2-3B-Instruct": []
+   }
+  },
+  "regrouping": {
+   "mean_safe": {
+    "absolute": {
+     "registered_sets": 2,
+     "share_of_draws_meeting_criterion": 0.1024
+    },
+    "attention": {
+     "registered_sets": 8,
+     "share_of_draws_meeting_criterion": 0.2036
+    },
+    "centered": {
+     "registered_sets": 3,
+     "share_of_draws_meeting_criterion": 0.9608
+    },
+    "change": {
+     "registered_sets": 3,
+     "share_of_draws_meeting_criterion": 0.001
+    },
+    "mlp": {
+     "registered_sets": 3,
+     "share_of_draws_meeting_criterion": 0.0
+    }
+   },
+   "zero": {
+    "absolute": {
+     "registered_sets": 4,
+     "share_of_draws_meeting_criterion": 0.4038
+    },
+    "attention": {
+     "registered_sets": 10,
+     "share_of_draws_meeting_criterion": 0.8042
+    },
+    "centered": {
+     "registered_sets": 5,
+     "share_of_draws_meeting_criterion": 0.998
+    },
+    "change": {
+     "registered_sets": 4,
+     "share_of_draws_meeting_criterion": 1.0
+    },
+    "mlp": {
+     "registered_sets": 8,
+     "share_of_draws_meeting_criterion": 0.051
+    }
+   }
+  }
+ }
+}
