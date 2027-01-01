@@ -2,7 +2,7 @@
 
 Jihoon 'JJ' Jeong (DGIST; ModuLabs)
 
-Draft v0.5, 2026-12-31. Revised after two rounds of AI review.
+Version 1.0, January 2027. Revised after two rounds of AI review.
 Repository: https://github.com/ludex-lab/model-medicine-lab
 
 ## Abstract
@@ -129,7 +129,7 @@ The original case removed, doubled or averaged each of eight blocks (attention a
 
 **Figure 1. One prompt against sixty.** Bars: change after tuning for each of the 60 prompts of Experiment 1, in the 24 original cells of each family. Diamond: the original prompt. Dot and line: mean over 20 items with the interval of Table 3.
 
-**Gemma.** The increase that was read as damage by tuning was not supported. A small increase remains possible. The average hides large differences: for single prompts the change ranges from -15 to +14, five prompts show +8 or more and three show -8 or less. With the original prompt, the base model predicts " a" and the tuned model hesitates between " Paris" and ":". On a different outcome, mean log KL over all blocks, tuned Gemma was disturbed *less* than its base model in Experiment 2. Section 7.4 tests this on new prompts. It is not a reversal of the count, which showed no clear change.
+**Gemma.** The increase that was read as damage by tuning was not supported. A small increase remains possible. The average hides large differences: for single prompts the change ranges from -15 to +14, five prompts show +8 or more and three show -8 or less. With the original prompt, the base model predicts " a" and the tuned model hesitates between " Paris" and ":". On a different outcome, mean log KL over all blocks, tuned Gemma was disturbed *less* than its base model in Experiment 2. Section 7.4 tests this on new prompts. It is a different outcome from the count, which showed no clear change.
 
 **Llama.** Tuning lowered the count, so this part of the original pattern met its registered criterion. The mean log KL shows no clear change. The tuned model also has a larger gap between its two most likely tokens, so its decisions may simply be less close. This is plausible but not established.
 
@@ -185,7 +185,7 @@ All reviewers asked whether this score reflects the individual model. Three chec
 - **Depth.** Maps from different families correlate at 0.68 (switch off) and 0.80 (average) after alignment. An agreement of 0.80 is therefore not evidence of an individual signature.
 - **What remains.** With the shared curve removed, the agreement still averages 0.75 to 0.90 across models for switching off. There is structure beyond a cross-family average. It may still be shared by the two models of a family.
 
-Ten prompts give a repeatable outline. The order of blocks within one type needed about twenty in this sample. Section 7.1 tests this on new prompts.
+Ten prompts give a repeatable outline. Agreement within each component type improved when twenty prompts were averaged instead of ten. Section 7.1 tests this on new prompts.
 
 ### 5.3 Tuning
 
@@ -313,7 +313,7 @@ Two limits apply. All 19 prompts with the extreme value on the second token begi
 
 **Activity.** Measured at the last token and within one component type, activity agreed better between single prompts than switching off in all twelve models for attention (mean 0.79 against 0.43) and in ten for MLP (0.69 against 0.36). The exceptions were the MLP blocks of both OLMo 2 models (Figure 2c). The same holds for maps of twenty prompts, in 12 and 10 models (after review). For attention, however, activity maps also agree at 0.82 between families, against 0.30 for lesion maps. Much of what repeats there is common to all models. For MLP blocks the value is 0.41.
 
-**Gemma.** Removing parts changed the output distribution of tuned Gemma less than that of its base model: mean log KL over all blocks and both lesions differed by -0.38 (95% interval -0.57 to -0.19). The sign is the same for each lesion, and the difference is large for code (-0.69) and nearly absent for story openings (-0.02; after review). The number of changed predictions on the same scans shows no clear difference: +0.74 of 104 (-3.5 to 5.2, after review). The outcome used in Case 4 therefore did not reverse. What one reads about the robustness of Gemma depends on the prompt and on the outcome.
+**Gemma.** Removing parts changed the output distribution of tuned Gemma less than that of its base model: mean log KL over all blocks and both lesions differed by -0.38 (95% interval -0.57 to -0.19). The sign is the same for each lesion, and the difference is large for code (-0.69) and nearly absent for story openings (-0.02; after review). The number of changed predictions on the same scans shows no clear difference: +0.74 of 104 (-3.5 to 5.2, after review). We found no clear evidence of a reversal in the outcome used in Case 4. What one reads about the robustness of Gemma depends on the prompt and on the outcome.
 
 The other families, described without a verdict, went both ways: SmolLM3 +0.56 (0.40 to 0.73), Qwen3 +0.19 (-0.01 to 0.37), Qwen2.5 +0.12 (0.04 to 0.19), Llama 3.2 -0.09 (-0.25 to 0.06) and OLMo 2 -0.18 (-0.42 to 0.03). We see no common direction in which tuning moves this measure.
 
@@ -363,7 +363,7 @@ A scan from one prompt gave a clear story about instruction tuning. The story de
 
 ## Data, Code and AI Disclosure
 
-The scanner, prompts, registrations, scans and analysis scripts are at <https://github.com/ludex-lab/model-medicine-lab> under `neural_mri/`. Experiment 1: branch `neural-mri/stage2` (scans `5fa050c`, `198958f`). Experiment 2: `neural-mri/confirm` (scans `3d8c0e9`, `91aebd2`). Experiment 3: `neural-mri/final` (scans `2982a9e`, `d6a25b8`). The rescan of the original case is in commits `0ac3b20` and `f512334`, which also include float32 scans. In the original data, one of the 24 interventions on tuned Llama had timed out; the rescan completes it without a change of the answer. The registered analysis of Experiment 2 was repeated on a second machine with an identical report (SHA-256 `ada547b8…1178`). The report of Experiment 3 has SHA-256 `674ee43e…b63af`, and two AI reviewers who reran the analysis obtained the same value. Exploratory results come from `neural_mri/paper/explore.py` (report `371f7059…d574`), checks after review from `robustness.py` (report `4297d6a1…011e`) and figures from `figures.py` in the same folder.
+The scanner, prompts, registrations, scans and analysis scripts are at <https://github.com/ludex-lab/model-medicine-lab> under `neural_mri/`. Experiment 1: branch `neural-mri/stage2` (scans `5fa050c`, `198958f`). Experiment 2: `neural-mri/confirm` (scans `3d8c0e9`, `91aebd2`). Experiment 3: `neural-mri/final` (scans `2982a9e`, `d6a25b8`). The rescan of the original case is in commits `0ac3b20` and `f512334`, which also include float32 scans. In the original data, one of the 24 interventions on tuned Llama had timed out; the rescan completes it without a change of the answer. The registered analyses of Experiments 2 and 3 were repeated on a second machine with identical reports (SHA-256 `ada547b8…1178` and `674ee43e…b63af`), as were the exploratory analyses below. Exploratory results come from `neural_mri/paper/explore.py` (report `371f7059…d574`), checks after review from `robustness.py` (report `4297d6a1…011e`) and figures from `figures.py` in the same folder.
 
 The scanner, the registrations and the analyses were written with Claude, which also drafted this manuscript. Two AI agents based on Gemini 4 Neon ran the scans and repeated analyses. Drafts were reviewed by Gemini, Claude and GPT models. The reviewers found errors that we corrected, among them a rounding error in a threshold, the incomplete explanation in Section 4.3 and a figure drawn with the wrong layers. Gemma, one of the model families studied here, comes from the same developer as Gemini. The author directed the work and is responsible for the content.
 
