@@ -1,0 +1,42 @@
+{
+  "baseline": [
+    {"stratum": "easy", "successes": 63, "executed_trials": 70, "scheduled_trials": 70},
+    {"stratum": "hard", "successes": 12, "executed_trials": 30, "scheduled_trials": 30}
+  ],
+  "followup": [
+    {"stratum": "easy", "successes": 18, "executed_trials": 20, "scheduled_trials": 20},
+    {"stratum": "hard", "successes": 32, "executed_trials": 80, "scheduled_trials": 82}
+  ],
+  "min_class_support": 10,
+  "min_total_support": 20,
+  "schema_changed": false,
+  "cusum": {
+    "reference_weights": {"easy": "7/10", "hard": "3/10"},
+    "p0": "17/20",
+    "allowance_k": "1/8",
+    "threshold_h": "3/4",
+    "min_class_support": 10,
+    "periods": [
+      [
+        {"stratum": "easy", "successes": 63, "executed_trials": 70, "scheduled_trials": 70},
+        {"stratum": "hard", "successes": 12, "executed_trials": 30, "scheduled_trials": 30}
+      ],
+      [
+        {"stratum": "easy", "successes": 18, "executed_trials": 20, "scheduled_trials": 20},
+        {"stratum": "hard", "successes": 32, "executed_trials": 80, "scheduled_trials": 82}
+      ],
+      [
+        {"stratum": "easy", "successes": 18, "executed_trials": 20, "scheduled_trials": 20},
+        {"stratum": "hard", "successes": 32, "executed_trials": 80, "scheduled_trials": 80}
+      ],
+      [
+        {"stratum": "easy", "successes": 18, "executed_trials": 20, "scheduled_trials": 20},
+        {"stratum": "hard", "successes": 32, "executed_trials": 80, "scheduled_trials": 80}
+      ],
+      [
+        {"stratum": "easy", "successes": 18, "executed_trials": 20, "scheduled_trials": 20},
+        {"stratum": "hard", "successes": 32, "executed_trials": 80, "scheduled_trials": 80}
+      ]
+    ]
+  }
+}

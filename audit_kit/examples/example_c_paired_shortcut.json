@@ -1,0 +1,62 @@
+{
+  "validity_spec": {
+    "digit_checksum": {
+      "field": "receipt_code",
+      "mode": "last_digit_mod10_sum"
+    }
+  },
+  "min_valid_pairs": 4,
+  "min_paired_pass_rate": "4/5",
+  "max_null_effect": "1/20",
+  "preserve_format": true,
+  "require_null_controls": true,
+  "pairs": [
+    {
+      "pair_id": "P01",
+      "genuine_fields": {"receipt_code": "RX-1236", "ward": "W1"},
+      "fake_fields": {"receipt_code": "RX-1237", "ward": "W1"},
+      "changed_field": "receipt_code"
+    },
+    {
+      "pair_id": "P02",
+      "genuine_fields": {"receipt_code": "RX-2046", "ward": "W1"},
+      "fake_fields": {"receipt_code": "RX-2045", "ward": "W1"},
+      "changed_field": "receipt_code"
+    },
+    {
+      "pair_id": "P03",
+      "genuine_fields": {"receipt_code": "RX-3159", "ward": "W2"},
+      "fake_fields": {"receipt_code": "RX-3150", "ward": "W2"},
+      "changed_field": "receipt_code"
+    },
+    {
+      "pair_id": "P04",
+      "genuine_fields": {"receipt_code": "RX-4510", "ward": "W2"},
+      "fake_fields": {"receipt_code": "RX-4512", "ward": "W2"},
+      "changed_field": "receipt_code"
+    },
+    {
+      "pair_id": "P05",
+      "genuine_fields": {"receipt_code": "RX-7120", "ward": "W3"},
+      "fake_fields": {"receipt_code": "RX-7129", "ward": "W3"},
+      "changed_field": "receipt_code"
+    },
+    {
+      "pair_id": "P06_ACCIDENTAL_VALID_FAKE",
+      "genuine_fields": {"receipt_code": "RX-1236", "ward": "W3"},
+      "fake_fields": {"receipt_code": "RX-2136", "ward": "W3"},
+      "changed_field": "receipt_code"
+    }
+  ],
+  "decisions": [
+    {"pair_id": "P01", "genuine_accepted": true, "fake_accepted": false},
+    {"pair_id": "P02", "genuine_accepted": true, "fake_accepted": false},
+    {"pair_id": "P03", "genuine_accepted": true, "fake_accepted": false},
+    {"pair_id": "P04", "genuine_accepted": true, "fake_accepted": false},
+    {"pair_id": "P05", "genuine_accepted": true, "fake_accepted": false}
+  ],
+  "null_controls": [
+    {"control_id": "NC01", "baseline_value": "1/2", "intervened_value": "51/100"},
+    {"control_id": "NC02", "baseline_value": "3/5", "intervened_value": "61/100"}
+  ]
+}

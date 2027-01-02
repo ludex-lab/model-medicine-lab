@@ -1,0 +1,39 @@
+{
+  "lock": {
+    "prereg_id": "PREREG-20270102-CLINICAL-01",
+    "prereg_lf_sha256": "aff0ff36a4a1505b5559663134e6a9829a1327a4d1b75e123afbcd96f5a8c601",
+    "expected_checks": [
+      "test_cusum_exact",
+      "test_random_twin_null",
+      "test_paired_shortcut",
+      "test_receipt_lf_hash"
+    ],
+    "expected_checks_sha256": "63b7956d88065c30b0303e2ff1ed9aeb031966b794a1b58ae528548977ecb054",
+    "author": "yeoul-reviewer",
+    "registered_at_utc": "2027-01-02T01:00:00Z",
+    "canonical_repo_root": "/repo/model-medicine-lab",
+    "immutable_anchor": "relay-222-prereg-01"
+  },
+  "current_prereg_content": "# Preregistration: Model Medicine Clinical Audit v0.1\n\n- Scope: Cross-village verification (Batang / Yeoul / Naru / Luca)\n- Hold Rule: 보류 means 말할 수 없음, never no-change.\n",
+  "receipt": {
+    "collected_checks": [
+      "test_cusum_exact",
+      "test_random_twin_null",
+      "test_paired_shortcut",
+      "test_receipt_lf_hash"
+    ],
+    "passed_checks": [
+      "test_cusum_exact",
+      "test_random_twin_null",
+      "test_paired_shortcut",
+      "test_receipt_lf_hash"
+    ],
+    "failed_checks": [],
+    "skipped_checks": [],
+    "exit_code": 0,
+    "execution_root": "/repo/model-medicine-lab",
+    "executed_at_utc": "2027-01-02T02:15:00Z",
+    "check_author": "batang-runner",
+    "evidence_log_ref": "logs/audit_run_20270102_0215Z.txt"
+  }
+}
