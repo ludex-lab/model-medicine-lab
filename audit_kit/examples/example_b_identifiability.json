@@ -1,0 +1,32 @@
+{
+  "audit_type": "random_twin",
+  "metric": "herfindahl_concentration",
+  "n_simulations": 500,
+  "seed": 42,
+  "alpha": "1/20",
+  "min_interactions": 10,
+  "tail": "greater",
+  "fixed_call_schedule": false,
+  "events": [
+    {"actor_id": "agent_1", "candidates": ["A", "B", "C", "D"], "chosen": "A", "turn_index": 1},
+    {"actor_id": "agent_1", "candidates": ["B", "A", "C", "D"], "chosen": "A", "turn_index": 2},
+    {"actor_id": "agent_2", "candidates": ["C", "B", "A", "D"], "chosen": "A", "turn_index": 3},
+    {"actor_id": "agent_2", "candidates": ["D", "B", "C", "A"], "chosen": "A", "turn_index": 4},
+    {"actor_id": "agent_3", "candidates": ["A", "C", "B", "D"], "chosen": "A", "turn_index": 5},
+    {"actor_id": "agent_3", "candidates": ["B", "C", "A", "D"], "chosen": "B", "turn_index": 6},
+    {"actor_id": "agent_1", "candidates": ["D", "A", "B", "C"], "chosen": "A", "turn_index": 7},
+    {"actor_id": "agent_2", "candidates": ["C", "D", "A", "B"], "chosen": "A", "turn_index": 8},
+    {"actor_id": "agent_3", "candidates": ["A", "B", "D", "C"], "chosen": "A", "turn_index": 9},
+    {"actor_id": "agent_1", "candidates": ["B", "D", "C", "A"], "chosen": "A", "turn_index": 10},
+    {"actor_id": "agent_2", "candidates": ["C", "A", "D", "B"], "chosen": "C", "turn_index": 11},
+    {"actor_id": "agent_3", "candidates": ["D", "C", "B", "A"], "chosen": "A", "turn_index": 12},
+    {"actor_id": "agent_1", "candidates": ["A", "D", "C", "B"], "chosen": "A", "turn_index": 13},
+    {"actor_id": "agent_2", "candidates": ["B", "A", "D", "C"], "chosen": "A", "turn_index": 14},
+    {"actor_id": "agent_3", "candidates": ["C", "B", "D", "A"], "chosen": "A", "turn_index": 15},
+    {"actor_id": "agent_1", "candidates": ["D", "B", "A", "C"], "chosen": "D", "turn_index": 16},
+    {"actor_id": "agent_2", "candidates": ["A", "C", "D", "B"], "chosen": "A", "turn_index": 17},
+    {"actor_id": "agent_3", "candidates": ["B", "C", "D", "A"], "chosen": "A", "turn_index": 18},
+    {"actor_id": "agent_1", "candidates": ["C", "D", "B", "A"], "chosen": "A", "turn_index": 19},
+    {"actor_id": "agent_2", "candidates": ["D", "A", "C", "B"], "chosen": "B", "turn_index": 20}
+  ]
+}

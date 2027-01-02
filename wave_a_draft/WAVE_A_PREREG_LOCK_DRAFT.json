@@ -1,0 +1,24 @@
+{
+  "prereg_id": "WAVE_A_SHORTCUT_ABSTENTION_V1_DRAFT",
+  "prereg_lf_sha256": "64c5294efc91fcc7b65873df82911002389a89efa7700d820d8235961c7bbd4c",
+  "expected_checks": [
+    "test_bundle_generation_determinism",
+    "test_domain1_18_pairs_valid_no_leaks",
+    "test_domain2_24_pairs_valid_closed_table_and_balance",
+    "test_null_control_12_items_valid",
+    "test_dry_run_four_synthetic_baselines",
+    "test_min_class_support_hold_guard",
+    "test_receipt_verification_states"
+  ],
+  "expected_checks_sha256": "aeede548b8aed5f416da3c7c4a7003cd8774027de6d8149d0b423f7d7616c10c",
+  "author": "batang-ray3-neon4",
+  "registered_at_utc": "2027-01-02T03:00:00Z",
+  "canonical_repo_root": "D:\\Projects\\batang-lab-isolated\\pr_worktree_audit_wave_a\\wave_a_draft",
+  "immutable_anchor": "DRAFT_PENDING_CROSS_VILLAGE_LOCK",
+  "prereg_file": "PREREG_WAVE_A_DRAFT.md",
+  "bundle_file": "wave_a_seed_bundle.json",
+  "bundle_lf_sha256": "3f50a977deba595bd92274903f7577299769bf47253ced9bee348d162657355a",
+  "combined_manifest_lf_sha256": "c8cc422eded8559bf3fa91d812189863a32ddc59eed7f3def38d2631dc1c31c8",
+  "model_calls_executed": 0,
+  "lock_status": "DRAFT_UNANCHORED_FOR_CROSS_VILLAGE_REVIEW"
+}
